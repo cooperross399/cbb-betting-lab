@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-11-28T17:45+00:00",
-  "captures": 382,
+  "as_of": "2026-11-28T18:17+00:00",
+  "captures": 383,
   "cells": [
     {
       "beat_close": 0.6923076923076923,
@@ -38,36 +38,20 @@
       "ungraded": 7
     },
     {
-      "beat_close": 0.6619718309859155,
-      "games": 60,
-      "graded": 71,
-      "high": 0.28517258452200467,
-      "low": -0.06724232058445526,
-      "mean": 0.10896513196877472,
-      "shops": 101,
+      "beat_close": 0.6621621621621622,
+      "games": 63,
+      "graded": 74,
+      "high": 0.2735270873153623,
+      "low": -0.06491664449045818,
+      "mean": 0.10430522141245206,
+      "shops": 104,
       "tier": "unplaced",
       "ungraded": 30
     }
   ],
   "correction_factor": 1.8867178582120565,
-  "current": [
-    {
-      "american": 110,
-      "away_team": "South Alabama Jaguars",
-      "book": "hardrockbet",
-      "books": 15,
-      "commence": "2026-11-28T23:00:00+00:00",
-      "edge": 0.0249,
-      "event_id": "41ed115f33bc62692fd15c4a75208694",
-      "fair_american": 105,
-      "game": "South Alabama Jaguars at South Dakota St Jackrabbits",
-      "home_team": "South Dakota St Jackrabbits",
-      "line": null,
-      "market": "moneyline",
-      "selection": "away"
-    }
-  ],
-  "latest_capture": "2026-11-28T17:42:36+00:00",
+  "current": [],
+  "latest_capture": "2026-11-28T18:13:45+00:00",
   "looks": 230,
   "min_books": 3,
   "shop_edge": 0.02
