@@ -1,24 +1,8 @@
 {
   "alert_edge": 0.03,
-  "alerts": [
-    {
-      "american": 220,
-      "away_team": "North Dakota St Bison",
-      "book": "hardrockbet",
-      "books": 18,
-      "commence": "2026-11-28T23:00:00+00:00",
-      "edge": 0.0471,
-      "event_id": "154f6ed9e99356bd23a0acd542c26f5c",
-      "fair_american": 206,
-      "game": "North Dakota St Bison at Drake Bulldogs",
-      "home_team": "Drake Bulldogs",
-      "line": null,
-      "market": "moneyline",
-      "selection": "away"
-    }
-  ],
-  "as_of": "2026-11-28T16:53+00:00",
-  "captures": 380,
+  "alerts": [],
+  "as_of": "2026-11-28T17:37+00:00",
+  "captures": 381,
   "cells": [
     {
       "beat_close": 0.6923076923076923,
@@ -54,36 +38,20 @@
       "ungraded": 7
     },
     {
-      "beat_close": 0.6714285714285714,
-      "games": 59,
-      "graded": 70,
-      "high": 0.2894239671571051,
-      "low": -0.06787958594463334,
-      "mean": 0.11077219060623589,
-      "shops": 99,
+      "beat_close": 0.6619718309859155,
+      "games": 60,
+      "graded": 71,
+      "high": 0.28517258452200467,
+      "low": -0.06724232058445526,
+      "mean": 0.10896513196877472,
+      "shops": 101,
       "tier": "unplaced",
-      "ungraded": 29
+      "ungraded": 30
     }
   ],
   "correction_factor": 1.8867178582120565,
-  "current": [
-    {
-      "american": 220,
-      "away_team": "North Dakota St Bison",
-      "book": "hardrockbet",
-      "books": 18,
-      "commence": "2026-11-28T23:00:00+00:00",
-      "edge": 0.0471,
-      "event_id": "154f6ed9e99356bd23a0acd542c26f5c",
-      "fair_american": 206,
-      "game": "North Dakota St Bison at Drake Bulldogs",
-      "home_team": "Drake Bulldogs",
-      "line": null,
-      "market": "moneyline",
-      "selection": "away"
-    }
-  ],
-  "latest_capture": "2026-11-28T16:50:39+00:00",
+  "current": [],
+  "latest_capture": "2026-11-28T17:34:28+00:00",
   "looks": 230,
   "min_books": 3,
   "shop_edge": 0.02
