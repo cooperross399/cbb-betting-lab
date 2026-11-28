@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-11-28T20:16+00:00",
-  "captures": 385,
+  "as_of": "2026-11-28T21:16+00:00",
+  "captures": 386,
   "cells": [
     {
       "beat_close": 0.6923076923076923,
@@ -38,20 +38,20 @@
       "ungraded": 7
     },
     {
-      "beat_close": 0.6708860759493671,
-      "games": 67,
-      "graded": 79,
-      "high": 0.25995824508907917,
-      "low": -0.05723080072370207,
-      "mean": 0.10136372218268855,
-      "shops": 111,
+      "beat_close": 0.6829268292682927,
+      "games": 70,
+      "graded": 82,
+      "high": 0.2530616054069824,
+      "low": -0.05247220709676778,
+      "mean": 0.10029469915510733,
+      "shops": 115,
       "tier": "unplaced",
-      "ungraded": 32
+      "ungraded": 33
     }
   ],
   "correction_factor": 1.8867178582120565,
   "current": [],
-  "latest_capture": "2026-11-28T20:13:39+00:00",
+  "latest_capture": "2026-11-28T21:13:42+00:00",
   "looks": 230,
   "min_books": 3,
   "shop_edge": 0.02
