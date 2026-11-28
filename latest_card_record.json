@@ -1,16 +1,16 @@
 {
  "as_of": "2026-11-28",
- "picks": 506,
+ "picks": 508,
  "comments_read": 1,
  "outcomes": {
   "lost": 309,
-  "pending": 13,
-  "won": 184
+  "pending": 14,
+  "won": 185
  },
  "clv": {
-  "picks": 272,
-  "mean": -0.0016,
-  "beatClosePct": 49.3
+  "picks": 273,
+  "mean": -0.0015,
+  "beatClosePct": 49.5
  },
  "rows": [
   {
@@ -10900,8 +10900,8 @@
    "tier": "low_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.5,
-   "clv": -0.037
+   "closeProbability": 0.5497,
+   "clv": 0.0127
   },
   {
    "date": "2026-11-28",
@@ -10922,8 +10922,8 @@
    "tier": "mid_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.7377,
-   "clv": 0.0276
+   "closeProbability": 0.7073,
+   "clv": -0.0029
   },
   {
    "date": "2026-11-28",
@@ -10944,8 +10944,8 @@
    "tier": "mid_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.7807,
-   "clv": -0.0181
+   "closeProbability": 0.8061,
+   "clv": 0.0073
   },
   {
    "date": "2026-11-28",
@@ -10966,8 +10966,8 @@
    "tier": "low_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.569,
-   "clv": 0.0
+   "closeProbability": 0.5564,
+   "clv": -0.0126
   },
   {
    "date": "2026-11-28",
@@ -10988,8 +10988,8 @@
    "tier": "low_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.7934,
-   "clv": 0.0156
+   "closeProbability": 0.8183,
+   "clv": 0.0406
   },
   {
    "date": "2026-11-28",
@@ -11010,8 +11010,8 @@
    "tier": "low_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.2476,
-   "clv": 0.0253
+   "closeProbability": 0.2617,
+   "clv": 0.0395
   },
   {
    "date": "2026-11-28",
@@ -11032,8 +11032,8 @@
    "tier": "low_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.6003,
-   "clv": 0.0313
+   "closeProbability": 0.5427,
+   "clv": -0.0262
   },
   {
    "date": "2026-11-28",
@@ -11076,8 +11076,8 @@
    "tier": "low_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.3908,
-   "clv": 0.0204
+   "closeProbability": 0.3218,
+   "clv": -0.0485
   },
   {
    "date": "2026-11-28",
@@ -11098,8 +11098,8 @@
    "tier": "mid_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.5982,
-   "clv": -0.0096
+   "closeProbability": 0.6408,
+   "clv": 0.033
   },
   {
    "date": "2026-11-28",
@@ -11118,10 +11118,10 @@
    "model": 0.8236000699493718,
    "edge": 0.05325403392072503,
    "tier": "low_major",
-   "outcome": "pending",
-   "result": null,
-   "closeProbability": 0.5264,
-   "clv": -0.0426
+   "outcome": "won",
+   "result": "win",
+   "closeProbability": 0.6057,
+   "clv": 0.0368
   },
   {
    "date": "2026-11-28",
@@ -11142,8 +11142,52 @@
    "tier": "low_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.5562,
-   "clv": -0.009
+   "closeProbability": 0.5325,
+   "clv": -0.0327
+  },
+  {
+   "date": "2026-11-28",
+   "slot": "evening",
+   "eventId": "c70f9b950cddeb76de0d3c88022fc5b6",
+   "home": "Pennsylvania Quakers",
+   "away": "Bucknell Bison",
+   "market": "spread_h1",
+   "segment": "h1",
+   "category": "ATS",
+   "selection": "away",
+   "line": 7.5,
+   "price": 120.0,
+   "betDownTo": 118.0,
+   "book": "bovada",
+   "model": 0.6515129126823619,
+   "edge": 0.050663196754380246,
+   "tier": "mid_major",
+   "outcome": "pending",
+   "result": null,
+   "closeProbability": null,
+   "clv": null
+  },
+  {
+   "date": "2026-11-28",
+   "slot": "evening",
+   "eventId": "89d7f45fe31e4356f1089f7590e2f644",
+   "home": "Duquesne Dukes",
+   "away": "South Carolina St Bulldogs",
+   "market": "spread_h1",
+   "segment": "h1",
+   "category": "ATS",
+   "selection": "away",
+   "line": 10.5,
+   "price": 105.0,
+   "betDownTo": -109.0,
+   "book": "bovada",
+   "model": 0.6792299278441901,
+   "edge": 0.114147054662608,
+   "tier": "mid_major",
+   "outcome": "pending",
+   "result": null,
+   "closeProbability": null,
+   "clv": null
   }
  ],
  "notes": [
