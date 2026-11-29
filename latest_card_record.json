@@ -1,16 +1,16 @@
 {
  "as_of": "2026-11-29",
- "picks": 518,
+ "picks": 519,
  "comments_read": 1,
  "outcomes": {
   "lost": 316,
-  "pending": 11,
-  "won": 191
+  "pending": 10,
+  "won": 193
  },
  "clv": {
-  "picks": 283,
-  "mean": -0.0013,
-  "beatClosePct": 49.8
+  "picks": 285,
+  "mean": -0.0012,
+  "beatClosePct": 50.2
  },
  "rows": [
   {
@@ -11206,10 +11206,10 @@
    "model": 0.5888184042900665,
    "edge": 0.045306978565415656,
    "tier": "low_major",
-   "outcome": "pending",
-   "result": null,
-   "closeProbability": 0.5498,
-   "clv": 0.062
+   "outcome": "won",
+   "result": "win",
+   "closeProbability": 0.5108,
+   "clv": 0.023
   },
   {
    "date": "2026-11-29",
@@ -11230,8 +11230,8 @@
    "tier": "mid_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.7444,
-   "clv": -0.0152
+   "closeProbability": 0.7664,
+   "clv": 0.0067
   },
   {
    "date": "2026-11-29",
@@ -11252,8 +11252,8 @@
    "tier": "low_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.4638,
-   "clv": -0.0362
+   "closeProbability": 0.5362,
+   "clv": 0.0362
   },
   {
    "date": "2026-11-29",
@@ -11274,8 +11274,8 @@
    "tier": "low_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.5,
-   "clv": 0.0122
+   "closeProbability": 0.4819,
+   "clv": -0.0059
   },
   {
    "date": "2026-11-29",
@@ -11296,8 +11296,8 @@
    "tier": "high_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.5,
-   "clv": -0.0238
+   "closeProbability": 0.5744,
+   "clv": 0.0506
   },
   {
    "date": "2026-11-29",
@@ -11316,10 +11316,10 @@
    "model": 0.48427976041721504,
    "edge": 0.029998013461128847,
    "tier": "low_major",
-   "outcome": "pending",
-   "result": null,
-   "closeProbability": 0.4948,
-   "clv": 0.0186
+   "outcome": "won",
+   "result": "win",
+   "closeProbability": 0.4935,
+   "clv": 0.0173
   },
   {
    "date": "2026-11-29",
@@ -11340,8 +11340,8 @@
    "tier": "mid_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.4436,
-   "clv": -0.0008
+   "closeProbability": 0.4573,
+   "clv": 0.0128
   },
   {
    "date": "2026-11-29",
@@ -11362,8 +11362,8 @@
    "tier": "mid_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.4474,
-   "clv": -0.0071
+   "closeProbability": 0.5325,
+   "clv": 0.0779
   },
   {
    "date": "2026-11-29",
@@ -11408,6 +11408,28 @@
    "result": null,
    "closeProbability": null,
    "clv": null
+  },
+  {
+   "date": "2026-11-29",
+   "slot": "evening",
+   "eventId": "b7e390fab133d61c3b77dc3d080068c1",
+   "home": "Grand Canyon Antelopes",
+   "away": "Incarnate Word Cardinals",
+   "market": "alternate_spread",
+   "segment": "game",
+   "category": "ATS",
+   "selection": "away",
+   "line": 25.5,
+   "price": 195.0,
+   "betDownTo": 193.0,
+   "book": "betrivers",
+   "model": 0.4067703785697944,
+   "edge": 0.06074954890012796,
+   "tier": "mid_major",
+   "outcome": "pending",
+   "result": null,
+   "closeProbability": 0.3247,
+   "clv": -0.0143
   }
  ],
  "notes": [
