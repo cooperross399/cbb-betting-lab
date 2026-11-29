@@ -1,24 +1,8 @@
 {
   "alert_edge": 0.03,
-  "alerts": [
-    {
-      "american": 100,
-      "away_team": "Utah State Aggies",
-      "book": "hardrockbet",
-      "books": 18,
-      "commence": "2026-11-29T19:00:00+00:00",
-      "edge": 0.0703,
-      "event_id": "80408e77ca89916ab5ef55f35855750f",
-      "fair_american": -115,
-      "game": "Utah State Aggies at New Mexico Lobos",
-      "home_team": "New Mexico Lobos",
-      "line": null,
-      "market": "moneyline",
-      "selection": "home"
-    }
-  ],
-  "as_of": "2026-11-29T18:43+00:00",
-  "captures": 398,
+  "alerts": [],
+  "as_of": "2026-11-29T19:19+00:00",
+  "captures": 399,
   "cells": [
     {
       "beat_close": 0.6923076923076923,
@@ -54,51 +38,20 @@
       "ungraded": 9
     },
     {
-      "beat_close": 0.6451612903225806,
-      "games": 51,
-      "graded": 62,
-      "high": 0.3207915257538946,
-      "low": -0.08234217222050824,
-      "mean": 0.11922467676669318,
-      "shops": 87,
+      "beat_close": 0.6461538461538462,
+      "games": 53,
+      "graded": 65,
+      "high": 0.3070287143166988,
+      "low": -0.07802486990179232,
+      "mean": 0.11450192220745324,
+      "shops": 90,
       "tier": "unplaced",
       "ungraded": 25
     }
   ],
   "correction_factor": 1.8867178582120565,
-  "current": [
-    {
-      "american": 100,
-      "away_team": "Utah State Aggies",
-      "book": "hardrockbet",
-      "books": 18,
-      "commence": "2026-11-29T19:00:00+00:00",
-      "edge": 0.0703,
-      "event_id": "80408e77ca89916ab5ef55f35855750f",
-      "fair_american": -115,
-      "game": "Utah State Aggies at New Mexico Lobos",
-      "home_team": "New Mexico Lobos",
-      "line": null,
-      "market": "moneyline",
-      "selection": "home"
-    },
-    {
-      "american": 115,
-      "away_team": "Vermont Catamounts",
-      "book": "circasports",
-      "books": 17,
-      "commence": "2026-11-29T19:30:00+00:00",
-      "edge": 0.0251,
-      "event_id": "58855c553b37f6a546b87f0f77309c30",
-      "fair_american": 110,
-      "game": "Vermont Catamounts at Hofstra Pride",
-      "home_team": "Hofstra Pride",
-      "line": null,
-      "market": "moneyline",
-      "selection": "away"
-    }
-  ],
-  "latest_capture": "2026-11-29T18:40:22+00:00",
+  "current": [],
+  "latest_capture": "2026-11-29T19:16:06+00:00",
   "looks": 230,
   "min_books": 3,
   "shop_edge": 0.02
