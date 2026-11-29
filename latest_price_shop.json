@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-11-29T20:33+00:00",
-  "captures": 400,
+  "as_of": "2026-11-29T21:19+00:00",
+  "captures": 401,
   "cells": [
     {
       "beat_close": 0.6923076923076923,
@@ -38,51 +38,20 @@
       "ungraded": 9
     },
     {
-      "beat_close": 0.6417910447761194,
-      "games": 54,
-      "graded": 67,
-      "high": 0.29790547530186173,
-      "low": -0.07641927208552121,
-      "mean": 0.11074310160817025,
-      "shops": 92,
+      "beat_close": 0.6323529411764706,
+      "games": 55,
+      "graded": 68,
+      "high": 0.2930368600835595,
+      "low": -0.07596995911123587,
+      "mean": 0.10853345048616182,
+      "shops": 95,
       "tier": "unplaced",
-      "ungraded": 25
+      "ungraded": 27
     }
   ],
   "correction_factor": 1.8867178582120565,
-  "current": [
-    {
-      "american": 105,
-      "away_team": "UTSA Roadrunners",
-      "book": "hardrockbet",
-      "books": 9,
-      "commence": "2026-11-29T21:00:00+00:00",
-      "edge": 0.025,
-      "event_id": "da0d55780ff0ae9a85b9823910888c19",
-      "fair_american": 100,
-      "game": "UTSA Roadrunners at SIU-Edwardsville Cougars",
-      "home_team": "SIU-Edwardsville Cougars",
-      "line": -1.5,
-      "market": "spread",
-      "selection": "away"
-    },
-    {
-      "american": 112,
-      "away_team": "UTSA Roadrunners",
-      "book": "courtside",
-      "books": 16,
-      "commence": "2026-11-29T21:00:00+00:00",
-      "edge": 0.0233,
-      "event_id": "da0d55780ff0ae9a85b9823910888c19",
-      "fair_american": 107,
-      "game": "UTSA Roadrunners at SIU-Edwardsville Cougars",
-      "home_team": "SIU-Edwardsville Cougars",
-      "line": null,
-      "market": "moneyline",
-      "selection": "home"
-    }
-  ],
-  "latest_capture": "2026-11-29T20:29:50+00:00",
+  "current": [],
+  "latest_capture": "2026-11-29T21:16:31+00:00",
   "looks": 230,
   "min_books": 3,
   "shop_edge": 0.02
