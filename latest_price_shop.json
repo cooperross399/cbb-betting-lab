@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-11-29T17:46+00:00",
-  "captures": 396,
+  "as_of": "2026-11-29T17:56+00:00",
+  "captures": 397,
   "cells": [
     {
       "beat_close": 0.6923076923076923,
@@ -52,21 +52,6 @@
   "correction_factor": 1.8867178582120565,
   "current": [
     {
-      "american": -325,
-      "away_team": "Howard Bison",
-      "book": "hardrockbet",
-      "books": 17,
-      "commence": "2026-11-29T19:00:00+00:00",
-      "edge": 0.0241,
-      "event_id": "deef3786f2abac69866f66a985112e21",
-      "fair_american": -361,
-      "game": "Howard Bison at Charleston Cougars",
-      "home_team": "Charleston Cougars",
-      "line": null,
-      "market": "moneyline",
-      "selection": "home"
-    },
-    {
       "american": 115,
       "away_team": "Vermont Catamounts",
       "book": "circasports",
@@ -82,7 +67,7 @@
       "selection": "away"
     }
   ],
-  "latest_capture": "2026-11-29T17:42:49+00:00",
+  "latest_capture": "2026-11-29T17:53:42+00:00",
   "looks": 230,
   "min_books": 3,
   "shop_edge": 0.02
