@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-11-29T16:58+00:00",
-  "captures": 395,
+  "as_of": "2026-11-29T17:46+00:00",
+  "captures": 396,
   "cells": [
     {
       "beat_close": 0.6923076923076923,
@@ -38,36 +38,51 @@
       "ungraded": 9
     },
     {
-      "beat_close": 0.6666666666666666,
-      "games": 50,
-      "graded": 60,
-      "high": 0.33194409530800956,
-      "low": -0.08306539210100494,
-      "mean": 0.12443935160350231,
-      "shops": 83,
+      "beat_close": 0.6451612903225806,
+      "games": 51,
+      "graded": 62,
+      "high": 0.3207915257538946,
+      "low": -0.08234217222050824,
+      "mean": 0.11922467676669318,
+      "shops": 87,
       "tier": "unplaced",
-      "ungraded": 23
+      "ungraded": 25
     }
   ],
   "correction_factor": 1.8867178582120565,
   "current": [
     {
-      "american": 109,
-      "away_team": "Maine Black Bears",
-      "book": "lowvig",
-      "books": 16,
-      "commence": "2026-11-29T17:00:00+00:00",
-      "edge": 0.0207,
-      "event_id": "60fe9691991c32d81c4d45707e723701",
-      "fair_american": 105,
-      "game": "Maine Black Bears at Niagara Purple Eagles",
-      "home_team": "Niagara Purple Eagles",
-      "line": 2.5,
-      "market": "spread",
+      "american": -325,
+      "away_team": "Howard Bison",
+      "book": "hardrockbet",
+      "books": 17,
+      "commence": "2026-11-29T19:00:00+00:00",
+      "edge": 0.0241,
+      "event_id": "deef3786f2abac69866f66a985112e21",
+      "fair_american": -361,
+      "game": "Howard Bison at Charleston Cougars",
+      "home_team": "Charleston Cougars",
+      "line": null,
+      "market": "moneyline",
       "selection": "home"
+    },
+    {
+      "american": 115,
+      "away_team": "Vermont Catamounts",
+      "book": "circasports",
+      "books": 17,
+      "commence": "2026-11-29T19:30:00+00:00",
+      "edge": 0.0251,
+      "event_id": "58855c553b37f6a546b87f0f77309c30",
+      "fair_american": 110,
+      "game": "Vermont Catamounts at Hofstra Pride",
+      "home_team": "Hofstra Pride",
+      "line": null,
+      "market": "moneyline",
+      "selection": "away"
     }
   ],
-  "latest_capture": "2026-11-29T16:55:33+00:00",
+  "latest_capture": "2026-11-29T17:42:49+00:00",
   "looks": 230,
   "min_books": 3,
   "shop_edge": 0.02
