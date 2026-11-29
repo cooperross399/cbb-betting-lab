@@ -1,24 +1,8 @@
 {
   "alert_edge": 0.03,
-  "alerts": [
-    {
-      "american": -105,
-      "away_team": "Colgate Raiders",
-      "book": "betmgm",
-      "books": 3,
-      "commence": "2026-11-29T17:00:00+00:00",
-      "edge": 0.0319,
-      "event_id": "bb502e0e547e35d840d2acffd8e4f7dd",
-      "fair_american": -112,
-      "game": "Colgate Raiders at Merrimack Warriors",
-      "home_team": "Merrimack Warriors",
-      "line": 1.5,
-      "market": "spread",
-      "selection": "away"
-    }
-  ],
-  "as_of": "2026-11-29T13:45+00:00",
-  "captures": 393,
+  "alerts": [],
+  "as_of": "2026-11-29T15:35+00:00",
+  "captures": 394,
   "cells": [
     {
       "beat_close": 0.6923076923076923,
@@ -68,52 +52,22 @@
   "correction_factor": 1.8867178582120565,
   "current": [
     {
-      "american": -105,
-      "away_team": "Colgate Raiders",
-      "book": "betmgm",
-      "books": 3,
-      "commence": "2026-11-29T17:00:00+00:00",
-      "edge": 0.0319,
-      "event_id": "bb502e0e547e35d840d2acffd8e4f7dd",
-      "fair_american": -112,
-      "game": "Colgate Raiders at Merrimack Warriors",
-      "home_team": "Merrimack Warriors",
-      "line": 1.5,
-      "market": "spread",
-      "selection": "away"
-    },
-    {
-      "american": 105,
-      "away_team": "Colgate Raiders",
-      "book": "betmgm",
-      "books": 16,
-      "commence": "2026-11-29T17:00:00+00:00",
-      "edge": 0.025,
-      "event_id": "bb502e0e547e35d840d2acffd8e4f7dd",
-      "fair_american": 100,
-      "game": "Colgate Raiders at Merrimack Warriors",
-      "home_team": "Merrimack Warriors",
-      "line": null,
-      "market": "moneyline",
-      "selection": "away"
-    },
-    {
-      "american": 120,
-      "away_team": "Utah State Aggies",
+      "american": 125,
+      "away_team": "South Dakota St Jackrabbits",
       "book": "hardrockbet",
-      "books": 17,
-      "commence": "2026-11-29T19:00:00+00:00",
-      "edge": 0.0214,
-      "event_id": "80408e77ca89916ab5ef55f35855750f",
-      "fair_american": 115,
-      "game": "Utah State Aggies at New Mexico Lobos",
-      "home_team": "New Mexico Lobos",
+      "books": 18,
+      "commence": "2026-11-29T23:00:00+00:00",
+      "edge": 0.0228,
+      "event_id": "bc36d47e7b1529ac7cad7834ff113dfc",
+      "fair_american": 120,
+      "game": "South Dakota St Jackrabbits at Fresno St Bulldogs",
+      "home_team": "Fresno St Bulldogs",
       "line": null,
       "market": "moneyline",
-      "selection": "home"
+      "selection": "away"
     }
   ],
-  "latest_capture": "2026-11-29T13:41:58+00:00",
+  "latest_capture": "2026-11-29T15:33:34+00:00",
   "looks": 230,
   "min_books": 3,
   "shop_edge": 0.02
