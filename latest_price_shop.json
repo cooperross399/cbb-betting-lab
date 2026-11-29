@@ -1,8 +1,39 @@
 {
   "alert_edge": 0.03,
-  "alerts": [],
-  "as_of": "2026-11-29T02:16+00:00",
-  "captures": 391,
+  "alerts": [
+    {
+      "american": -108,
+      "away_team": "Colgate Raiders",
+      "book": "fanduel",
+      "books": 10,
+      "commence": "2026-11-29T17:00:00+00:00",
+      "edge": 0.0674,
+      "event_id": "bb502e0e547e35d840d2acffd8e4f7dd",
+      "fair_american": -124,
+      "game": "Colgate Raiders at Merrimack Warriors",
+      "home_team": "Merrimack Warriors",
+      "line": null,
+      "market": "moneyline",
+      "selection": "away"
+    },
+    {
+      "american": -113,
+      "away_team": "Vermont Catamounts",
+      "book": "fanduel",
+      "books": 7,
+      "commence": "2026-11-29T19:30:00+00:00",
+      "edge": 0.0374,
+      "event_id": "58855c553b37f6a546b87f0f77309c30",
+      "fair_american": -122,
+      "game": "Vermont Catamounts at Hofstra Pride",
+      "home_team": "Hofstra Pride",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    }
+  ],
+  "as_of": "2026-11-29T03:16+00:00",
+  "captures": 392,
   "cells": [
     {
       "beat_close": 0.6923076923076923,
@@ -52,14 +83,44 @@
   "correction_factor": 1.8867178582120565,
   "current": [
     {
-      "american": -122,
+      "american": -108,
+      "away_team": "Colgate Raiders",
+      "book": "fanduel",
+      "books": 10,
+      "commence": "2026-11-29T17:00:00+00:00",
+      "edge": 0.0674,
+      "event_id": "bb502e0e547e35d840d2acffd8e4f7dd",
+      "fair_american": -124,
+      "game": "Colgate Raiders at Merrimack Warriors",
+      "home_team": "Merrimack Warriors",
+      "line": null,
+      "market": "moneyline",
+      "selection": "away"
+    },
+    {
+      "american": 100,
+      "away_team": "Colgate Raiders",
+      "book": "fanduel",
+      "books": 12,
+      "commence": "2026-11-29T17:00:00+00:00",
+      "edge": 0.0208,
+      "event_id": "bb502e0e547e35d840d2acffd8e4f7dd",
+      "fair_american": -104,
+      "game": "Colgate Raiders at Merrimack Warriors",
+      "home_team": "Merrimack Warriors",
+      "line": -1.5,
+      "market": "spread",
+      "selection": "away"
+    },
+    {
+      "american": -113,
       "away_team": "Vermont Catamounts",
       "book": "fanduel",
       "books": 7,
       "commence": "2026-11-29T19:30:00+00:00",
-      "edge": 0.0229,
+      "edge": 0.0374,
       "event_id": "58855c553b37f6a546b87f0f77309c30",
-      "fair_american": -128,
+      "fair_american": -122,
       "game": "Vermont Catamounts at Hofstra Pride",
       "home_team": "Hofstra Pride",
       "line": null,
@@ -67,7 +128,7 @@
       "selection": "home"
     }
   ],
-  "latest_capture": "2026-11-29T02:13:37+00:00",
+  "latest_capture": "2026-11-29T03:13:32+00:00",
   "looks": 230,
   "min_books": 3,
   "shop_edge": 0.02
