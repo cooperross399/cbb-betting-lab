@@ -2964,3 +2964,39 @@ def test_the_reference_book_is_read_apart_and_never_staged_as_a_price(now):
     assert "regions" not in reference_calls[0]
     assert not board.reference_rows.empty
     assert len(board.rows) == len(plain.rows)
+
+
+def test_the_selections_carry_tip_time_in_tip_order_and_a_total_risk_line():
+    """Cooper reads every card for its tip times (Eastern, in tip order) and a
+    total-risk line (2026-11-02, 2026-11-09). Until 2026-11-30 only the
+    delivery routines added them, so a card read straight off card-feed or
+    Drive had neither. The card states both itself now."""
+    def pick(away, home, tip, price, tier="mid_major"):
+        return {
+            "away_team": away, "home_team": home, "commence_time": tip,
+            "market": "moneyline", "segment": "game", "selection": "away",
+            "line": None, "american_odds": price, "bet_down_to": price,
+            "book": "fanduel", "model_probability": 0.5, "edge": 0.03,
+            "push_mass": None, "prior_weight": 0.5, "tier": tier,
+        }
+    run = SimpleNamespace(
+        selections=[
+            pick("Late", "Home A", "2026-12-02T02:00:00Z", 150),
+            pick("Early", "Home B", "2026-12-01T17:30:00Z", 350),
+            pick("Unknown", "Home C", "", -120),
+        ],
+        trust_weights={},
+        competition=CBB,
+        withdrawn_after_pricing=[],
+    )
+    text = "\n".join(GC._selections_section(run))
+    rows = [line for line in text.splitlines() if line.startswith("| ") and " at " in line]
+    assert [r.split("|")[2].strip() for r in rows] == [
+        "Early at Home B", "Late at Home A", "Unknown at Home C",
+    ]
+    assert rows[0].split("|")[1].strip() == "12:30 PM"
+    assert rows[1].split("|")[1].strip() == "9:00 PM"
+    assert rows[2].split("|")[1].strip() == "not found"
+    assert "| Tip (ET) | Game | Market |" in text
+    # 0.6u on +350, the 1u base on +150 and on -120.
+    assert "**Total risk: 2.60u across 3 game(s).**" in text
