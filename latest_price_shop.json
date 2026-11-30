@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-11-30T03:16+00:00",
-  "captures": 407,
+  "as_of": "2026-11-30T13:46+00:00",
+  "captures": 408,
   "cells": [
     {
       "beat_close": 0.6923076923076923,
@@ -50,24 +50,8 @@
     }
   ],
   "correction_factor": 1.8867178582120565,
-  "current": [
-    {
-      "american": -320,
-      "away_team": "Chicago St Cougars",
-      "book": "fanduel",
-      "books": 11,
-      "commence": "2026-12-01T01:00:00+00:00",
-      "edge": 0.0224,
-      "event_id": "449e6258a29d67b2e63f36cf07a15cd9",
-      "fair_american": -352,
-      "game": "Chicago St Cougars at Evansville Purple Aces",
-      "home_team": "Evansville Purple Aces",
-      "line": null,
-      "market": "moneyline",
-      "selection": "home"
-    }
-  ],
-  "latest_capture": "2026-11-30T03:13:37+00:00",
+  "current": [],
+  "latest_capture": "2026-11-30T13:42:55+00:00",
   "looks": 230,
   "min_books": 3,
   "shop_edge": 0.02
