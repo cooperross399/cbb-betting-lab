@@ -2921,20 +2921,26 @@ def _selections_section(run: CardRun) -> list[str]:
             ]
     else:
         lines += [
-            "| Game | Market | Selection | Price | Bet down to | Size | When | Book | Model | Edge | Push mass | Prior weight | Tier |",
-            "|:---|:---|:---|---:|---:|---:|:---|:---|---:|---:|---:|---:|:---|",
+            "| Tip (ET) | Game | Market | Selection | Price | Bet down to | Size | When | Book | Model | Edge | Push mass | Prior weight | Tier |",
+            "|:---|:---|:---|:---|---:|---:|---:|:---|:---|---:|---:|---:|---:|:---|",
         ]
-        for row in run.selections:
+        total_risk = 0.0
+        for row in sorted(run.selections, key=_tip_order):
             push = row.get("push_mass")
             prior = row.get("prior_weight")
             line = "" if row.get("line") is None else f" {float(row['line']):+g}"
+            size = sizing.units(
+                run.trust_weights.get(str(row.get("tier") or "")), row.get("american_odds")
+            ) * float(row.get("size_scale") or 1.0)
+            total_risk += size
             lines.append(
+                f"| {_tip_cell(row.get('commence_time'), run.competition.timezone)} "
                 f"| {row['away_team']} at {row['home_team']} "
                 f"| {row['market']} ({row['segment']}) "
                 f"| {row['selection']}{line} "
                 f"| {float(row['american_odds']):+g} "
                 f"| {_bet_down_to_cell(row)} "
-                f"| {sizing.units(run.trust_weights.get(str(row.get('tier') or '')), row.get('american_odds')) * float(row.get('size_scale') or 1.0):.2f}u "
+                f"| {size:.2f}u "
                 f"| {row.get('timing') or timing.NEAR_TIP} "
                 f"| {row['book']} "
                 f"| {float(row['model_probability']):.1%} "
@@ -2943,7 +2949,14 @@ def _selections_section(run: CardRun) -> list[str]:
                 f"| {'not recorded' if prior is None else f'{float(prior):.0%}'} "
                 f"| {row['tier']} |"
             )
+        games = len({(r.get("away_team"), r.get("home_team")) for r in run.selections})
         lines += [
+            "",
+            f"**Total risk: {total_risk:.2f}u across {games:,} game(s).** "
+            "It is the sum of the Size column, the units to risk on each "
+            "pick. Rows are in tip order, and a tip is the provider's listed "
+            "start time in Eastern; a game whose tip could not be read says "
+            "*not found* and is listed last.",
             "",
             f"**Bet down to** is the worst price at which the wager still "
             f"clears the card's {EDGE_THRESHOLD:.0%} edge bar on the "
@@ -2982,6 +2995,26 @@ def _selections_section(run: CardRun) -> list[str]:
         lines += [f"* {note}" for note in run.tip.withdrawn_after_pricing]
         lines.append("")
     return lines
+
+
+def _tip_order(row: Mapping) -> tuple[int, str]:
+    """Selections in tip order; a row with no readable tip goes last."""
+    try:
+        return (0, pd.Timestamp(row.get("commence_time")).tz_convert("UTC").isoformat())
+    except (ValueError, TypeError):
+        return (1, "")
+
+
+def _tip_cell(stamp: object, zone) -> str:
+    """A tip time as Cooper reads it, '7:00 PM', in the competition's calendar
+    timezone (Eastern here). An unreadable one says so rather than guessing."""
+    try:
+        when = pd.Timestamp(stamp).tz_convert(zone)
+    except (ValueError, TypeError):
+        return "not found"
+    if pd.isna(when):
+        return "not found"
+    return f"{when.hour % 12 or 12}:{when:%M} {'AM' if when.hour < 12 else 'PM'}"
 
 
 def _bet_down_to_cell(row: Mapping) -> str:
