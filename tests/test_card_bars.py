@@ -56,6 +56,17 @@ def test_high_hold_markets_need_five_percent_and_halves_do_not():
     assert _pick(alt, 0.419, CB.Bars(base=0.02, card_slot="morning")) == []
 
 
+def test_first_half_totals_need_five_percent_since_decision_126():
+    bars = CB.Bars(base=0.02, card_slot="morning")
+    h1 = _wager(market="total_points_h1", segment="h1", selection="over", line=70.5, odds=(-110,))
+    assert bars.threshold(h1, -110) == CB.HALF_TOTAL_EDGE
+    # Other halves keep the card's bar.
+    assert bars.threshold(_wager(market="spread_h1", segment="h1", line=-3.5), -110) == 0.02
+    assert bars.threshold(_wager(market="total_points_h2", segment="h2", selection="over", line=70.5), -110) == 0.02
+    assert CB.Bars(base=0.02, card_slot="morning", rules=CB.default_rules() - {"half_total"}).threshold(h1, -110) == 0.02
+    assert CB.Bars(base=0.02, on=False).threshold(h1, -110) == 0.02
+
+
 def test_the_heavy_favourite_bar_is_off_since_decision_120():
     bars = CB.Bars(base=0.02, card_slot="morning")
     fav = _wager(odds=(-200,))

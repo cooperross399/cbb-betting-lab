@@ -74,6 +74,7 @@ RULE_NAMES: dict[str, str] = {
     "long_alt": "7% bar on alt spreads at +200 or longer (decision 120)",
     "rank": "big edges shrunk, moneylines first, for a game's slot (decision 120)",
     "evening_size": "evening new games at half size (decision 120)",
+    "half_total": "5% bar on first-half totals (decision 126)",
 }
 
 

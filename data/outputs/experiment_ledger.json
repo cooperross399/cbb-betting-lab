@@ -3304,6 +3304,48 @@
       "predicted_direction": "higher",
       "stage": "discovery",
       "realised_direction": ""
+    },
+    {
+      "search": "half_total_2026_12_01",
+      "name": "high-major: a 5% edge bar on first-half game totals (models/card_bars.py rule half_total; the card's first-half totals went 20-34 over its first 54 graded picks) raises the return of the card's team selections against the card-time price (forward ledger only)",
+      "tested_on": "2026-12-01",
+      "seasons": [
+        2027,
+        2028,
+        2029
+      ],
+      "outcome": "pending",
+      "predicted_direction": "higher",
+      "stage": "discovery",
+      "realised_direction": ""
+    },
+    {
+      "search": "half_total_2026_12_01",
+      "name": "mid-major: a 5% edge bar on first-half game totals (models/card_bars.py rule half_total; the card's first-half totals went 20-34 over its first 54 graded picks) raises the return of the card's team selections against the card-time price (forward ledger only)",
+      "tested_on": "2026-12-01",
+      "seasons": [
+        2027,
+        2028,
+        2029
+      ],
+      "outcome": "pending",
+      "predicted_direction": "higher",
+      "stage": "discovery",
+      "realised_direction": ""
+    },
+    {
+      "search": "half_total_2026_12_01",
+      "name": "low-major: a 5% edge bar on first-half game totals (models/card_bars.py rule half_total; the card's first-half totals went 20-34 over its first 54 graded picks) raises the return of the card's team selections against the card-time price (forward ledger only)",
+      "tested_on": "2026-12-01",
+      "seasons": [
+        2027,
+        2028,
+        2029
+      ],
+      "outcome": "pending",
+      "predicted_direction": "higher",
+      "stage": "discovery",
+      "realised_direction": ""
     }
   ]
 }

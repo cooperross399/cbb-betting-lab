@@ -33,7 +33,7 @@ Read `docs/what_we_can_and_cannot_claim.md` first. This says what the evidence *
 
 Measured on 175,690 graded bets over 26,622 games and 791 days of the 2021-2026 seasons, across 32 market-and-tier cells.
 
-Every interval is corrected for 230 cumulative distinct hypotheses — the experiment ledger's count at render time, not the count when the backtest ran — which widens each one by x1.89. The correction can only ever get stricter as the search continues, which is the only direction it is allowed to move.
+Every interval is corrected for 233 cumulative distinct hypotheses — the experiment ledger's count at render time, not the count when the backtest ran — which widens each one by x1.89. The correction can only ever get stricter as the search continues, which is the only direction it is allowed to move.
 
 | Tier | Result |
 |:---|:---|
@@ -84,9 +84,9 @@ Each is a rule that needs no model at all. All 3 measured tiers return more than
 
 | Tier | Rows | Model minus raw market | Reading |
 |:---|---:|:---|:---|
-| high-major | 53,844 | -0.01783, corrected -0.02403 to -0.01162 | demonstrated deficit |
-| mid-major | 127,094 | -0.01066, corrected -0.01443 to -0.00690 | demonstrated deficit |
-| low-major | 89,546 | -0.00782, corrected -0.01133 to -0.00431 | demonstrated deficit |
+| high-major | 53,844 | -0.01783, corrected -0.02404 to -0.01162 | demonstrated deficit |
+| mid-major | 127,094 | -0.01066, corrected -0.01443 to -0.00689 | demonstrated deficit |
+| low-major | 89,546 | -0.00782, corrected -0.01134 to -0.00431 | demonstrated deficit |
 
 A **negative** advantage is the model scoring worse than the price it is betting into. The verdict column reads the sign the same way every other interval in this repository does; it is a Brier difference and not a return, and it is never added to one.
 
@@ -102,12 +102,12 @@ In high-major (0.25160 against 0.25000, 53,844 rows) the model's Brier is worse 
   - worst-returning bucket (+2% to +5%): 2,474 bets, **-9.5%**, corrected -19.5% to +0.5% — no demonstrated edge
   - claimed-edge bucket (+5% to +10%): 3,654 bets, **-4.7%**, corrected -15.8% to +6.4% — no demonstrated edge
   - claimed-edge bucket (+10% to +20%): 5,609 bets, **-3.8%**, corrected -12.8% to +5.1% — no demonstrated edge
-  - claimed-edge bucket (+20% and above): 9,559 bets, **-2.9%**, corrected -11.3% to +5.5% — no demonstrated edge
+  - claimed-edge bucket (+20% and above): 9,559 bets, **-2.9%**, corrected -11.3% to +5.6% — no demonstrated edge
 - mid-major: the return falls by **1.4 pp** from the smallest claimed-edge bucket to the largest across 8 usable buckets (46,974 rows in the smallest, 16,132 in the largest), and the two family-corrected intervals **overlap, so the fall is not demonstrated**.
-  - claimed-edge bucket (below -10%): 46,974 bets, **-4.3%**, corrected -8.9% to +0.3% — no demonstrated edge
+  - claimed-edge bucket (below -10%): 46,974 bets, **-4.3%**, corrected -9.0% to +0.3% — no demonstrated edge
   - claimed-edge bucket (-10% to -5%): 13,774 bets, **-1.4%**, corrected -5.7% to +3.0% — no demonstrated edge
   - claimed-edge bucket (-5% to +0%): 14,264 bets, **-4.0%**, corrected -8.7% to +0.7% — no demonstrated edge
-  - claimed-edge bucket (+0% to +2%): 5,177 bets, **-4.8%**, corrected -12.6% to +3.0% — no demonstrated edge
+  - claimed-edge bucket (+0% to +2%): 5,177 bets, **-4.8%**, corrected -12.7% to +3.0% — no demonstrated edge
   - claimed-edge bucket (+2% to +5%): 7,278 bets, **-5.1%**, corrected -12.3% to +2.2% — no demonstrated edge
   - worst-returning bucket (+5% to +10%): 10,038 bets, **-6.2%**, corrected -13.1% to +0.8% — no demonstrated edge
   - claimed-edge bucket (+10% to +20%): 13,457 bets, **-2.7%**, corrected -9.5% to +4.0% — no demonstrated edge
@@ -119,7 +119,7 @@ In high-major (0.25160 against 0.25000, 53,844 rows) the model's Brier is worse 
   - claimed-edge bucket (+0% to +2%): 3,985 bets, **-1.4%**, corrected -9.6% to +6.8% — no demonstrated edge
   - claimed-edge bucket (+2% to +5%): 5,418 bets, **-4.1%**, corrected -11.8% to +3.6% — no demonstrated edge
   - claimed-edge bucket (+5% to +10%): 7,820 bets, **-3.9%**, corrected -10.5% to +2.8% — no demonstrated edge
-  - claimed-edge bucket (+10% to +20%): 10,186 bets, **-5.5%**, corrected -12.9% to +1.8% — no demonstrated edge
+  - claimed-edge bucket (+10% to +20%): 10,186 bets, **-5.5%**, corrected -12.9% to +1.9% — no demonstrated edge
   - worst-returning bucket (+20% and above): 9,225 bets, **-5.8%**, corrected -14.3% to +2.6% — no demonstrated edge
 
 A bucket whose family-corrected interval lies entirely below zero is worse than no edge, not the same as it: in low-major -5% to +0% the model's own claimed edge selected wagers that lost money on the evidence of this run. Each is printed above with the corrected interval this sentence is read off.
