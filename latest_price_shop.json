@@ -1,24 +1,8 @@
 {
   "alert_edge": 0.03,
-  "alerts": [
-    {
-      "american": 100,
-      "away_team": "Belmont Bruins",
-      "book": "espnbet",
-      "books": 5,
-      "commence": "2026-12-02T00:30:00+00:00",
-      "edge": 0.0323,
-      "event_id": "0010231d68508d3fd82deee4974d91d4",
-      "fair_american": -107,
-      "game": "Belmont Bruins at Western Kentucky Hilltoppers",
-      "home_team": "Western Kentucky Hilltoppers",
-      "line": 7.5,
-      "market": "spread",
-      "selection": "away"
-    }
-  ],
-  "as_of": "2026-12-01T02:03+00:00",
-  "captures": 416,
+  "alerts": [],
+  "as_of": "2026-12-01T02:45+00:00",
+  "captures": 417,
   "cells": [
     {
       "beat_close": 0.7,
@@ -68,67 +52,37 @@
   "correction_factor": 1.8867178582120565,
   "current": [
     {
-      "american": 110,
-      "away_team": "Brown Bears",
-      "book": "betrivers",
-      "books": 10,
-      "commence": "2026-12-02T00:00:00+00:00",
-      "edge": 0.0253,
-      "event_id": "346d590d183d18f9374a32640d2accef",
-      "fair_american": 105,
-      "game": "Brown Bears at Rhode Island Rams",
-      "home_team": "Rhode Island Rams",
-      "line": 138.5,
-      "market": "total_points",
-      "selection": "under"
-    },
-    {
-      "american": 100,
-      "away_team": "Belmont Bruins",
+      "american": -105,
+      "away_team": "Portland Pilots",
       "book": "espnbet",
       "books": 5,
-      "commence": "2026-12-02T00:30:00+00:00",
-      "edge": 0.0323,
-      "event_id": "0010231d68508d3fd82deee4974d91d4",
-      "fair_american": -107,
-      "game": "Belmont Bruins at Western Kentucky Hilltoppers",
-      "home_team": "Western Kentucky Hilltoppers",
-      "line": 7.5,
-      "market": "spread",
-      "selection": "away"
-    },
-    {
-      "american": 310,
-      "away_team": "Belmont Bruins",
-      "book": "rebet",
-      "books": 13,
-      "commence": "2026-12-02T00:30:00+00:00",
-      "edge": 0.0232,
-      "event_id": "0010231d68508d3fd82deee4974d91d4",
-      "fair_american": 301,
-      "game": "Belmont Bruins at Western Kentucky Hilltoppers",
-      "home_team": "Western Kentucky Hilltoppers",
-      "line": null,
-      "market": "moneyline",
-      "selection": "away"
-    },
-    {
-      "american": 100,
-      "away_team": "Portland Pilots",
-      "book": "betrivers",
-      "books": 15,
       "commence": "2026-12-02T02:00:00+00:00",
-      "edge": 0.0232,
+      "edge": 0.0257,
       "event_id": "5cec71a3b1047e2820ad4b788c0ff711",
-      "fair_american": -105,
+      "fair_american": -111,
       "game": "Portland Pilots at UC Davis Aggies",
       "home_team": "UC Davis Aggies",
       "line": 150.5,
       "market": "total_points",
-      "selection": "over"
+      "selection": "under"
+    },
+    {
+      "american": -320,
+      "away_team": "UTEP Miners",
+      "book": "fanduel",
+      "books": 16,
+      "commence": "2026-12-02T02:00:00+00:00",
+      "edge": 0.0202,
+      "event_id": "59e5d96a0b390b2e0ee539327347a2cb",
+      "fair_american": -349,
+      "game": "UTEP Miners at Colorado Buffaloes",
+      "home_team": "Colorado Buffaloes",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-01T01:59:42+00:00",
+  "latest_capture": "2026-12-01T02:42:30+00:00",
   "looks": 230,
   "min_books": 3,
   "shop_edge": 0.02
