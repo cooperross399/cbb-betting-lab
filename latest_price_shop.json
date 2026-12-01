@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-01T09:01+00:00",
-  "captures": 424,
+  "as_of": "2026-12-01T13:46+00:00",
+  "captures": 425,
   "cells": [
     {
       "beat_close": 0.7,
@@ -52,14 +52,14 @@
   "correction_factor": 1.8867178582120565,
   "current": [
     {
-      "american": 200,
+      "american": 210,
       "away_team": "Wofford Terriers",
-      "book": "ballybet",
-      "books": 17,
+      "book": "hardrockbet",
+      "books": 16,
       "commence": "2026-12-02T00:00:00+00:00",
-      "edge": 0.0249,
+      "edge": 0.0286,
       "event_id": "19af73ed46e49ec07ac1e25fc7df3b77",
-      "fair_american": 193,
+      "fair_american": 201,
       "game": "Wofford Terriers at La Salle Explorers",
       "home_team": "La Salle Explorers",
       "line": null,
@@ -67,27 +67,12 @@
       "selection": "away"
     },
     {
-      "american": -320,
-      "away_team": "Belmont Bruins",
-      "book": "betus",
-      "books": 17,
-      "commence": "2026-12-02T00:30:00+00:00",
-      "edge": 0.026,
-      "event_id": "0010231d68508d3fd82deee4974d91d4",
-      "fair_american": -358,
-      "game": "Belmont Bruins at Western Kentucky Hilltoppers",
-      "home_team": "Western Kentucky Hilltoppers",
-      "line": null,
-      "market": "moneyline",
-      "selection": "home"
-    },
-    {
       "american": 110,
       "away_team": "North Alabama Lions",
       "book": "hardrockbet",
-      "books": 13,
+      "books": 16,
       "commence": "2026-12-02T01:00:00+00:00",
-      "edge": 0.0253,
+      "edge": 0.0256,
       "event_id": "e91bba954f12d9880658ed930d3190c1",
       "fair_american": 105,
       "game": "North Alabama Lions at DePaul Blue Demons",
@@ -97,7 +82,7 @@
       "selection": "away"
     }
   ],
-  "latest_capture": "2026-12-01T08:57:30+00:00",
+  "latest_capture": "2026-12-01T13:42:19+00:00",
   "looks": 230,
   "min_books": 3,
   "shop_edge": 0.02
