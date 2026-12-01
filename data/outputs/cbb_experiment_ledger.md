@@ -4,11 +4,11 @@
 
 College basketball's large sample makes this **more** urgent, not less. A bigger n narrows every interval, including the intervals of the hypotheses that are wrong. Sample size buys power, never innocence.
 
-**230 distinct hypotheses tested.** Any new 95% interval must be widened by **x1.89** before it means what it says.
+**233 distinct hypotheses tested.** Any new 95% interval must be widened by **x1.89** before it means what it says.
 
 **Alpha budget: 6 new hypotheses a week**, declared 2026-09-01. Six new hypotheses a week, declared before the season opened and before a single price had been measured. Six is what a weekly refit-and-measure can genuinely pre-register with a falsifiable direction for each; the queue that feeds it is `data/manual/weekly_search_queue.json`, which the loop reads and never writes. When that queue is empty the loop spends nothing, which is the steady state — re-measuring a hypothesis already in this ledger on another week's data is the same look, not a new one, and `Hypothesis.key()` makes that structural rather than a promise.
 
-**189 discovery, 41 holdout.** Putting a discovery finding to the holdout is a second look and is counted as one.
+**192 discovery, 41 holdout.** Putting a discovery finding to the holdout is a second look and is counted as one.
 
 | Search | Hypotheses |
 |:---|---:|
@@ -52,6 +52,7 @@ College basketball's large sample makes this **more** urgent, not less. A bigger
 | card_bars_2026_11_26 | 3 |
 | pinnacle_fair_2026_11_26 | 3 |
 | torvik_second_opinion_2026_11_26 | 3 |
+| half_total_2026_12_01 | 3 |
 | november_prior | 2 |
 | reachability | 1 |
 | champion_challenger | 1 |
@@ -290,6 +291,9 @@ College basketball's large sample makes this **more** urgent, not less. A bigger
 | 228 | torvik_second_opinion_2026_11_26 | high-major: adding T-Rank (through the cbbdata API) to the second-opinion consensus the card blends at card_factors.BLEND_WEIGHT lowers the card's walk-forward margin error against final scores and raises the return of the card's team selections against the card-time price (forward ledger only) | discovery | higher | — | 2027, 2028, 2029 | 2026-11-26 | pending |
 | 229 | torvik_second_opinion_2026_11_26 | mid-major: adding T-Rank (through the cbbdata API) to the second-opinion consensus the card blends at card_factors.BLEND_WEIGHT lowers the card's walk-forward margin error against final scores and raises the return of the card's team selections against the card-time price (forward ledger only) | discovery | higher | — | 2027, 2028, 2029 | 2026-11-26 | pending |
 | 230 | torvik_second_opinion_2026_11_26 | low-major: adding T-Rank (through the cbbdata API) to the second-opinion consensus the card blends at card_factors.BLEND_WEIGHT lowers the card's walk-forward margin error against final scores and raises the return of the card's team selections against the card-time price (forward ledger only) | discovery | higher | — | 2027, 2028, 2029 | 2026-11-26 | pending |
+| 231 | half_total_2026_12_01 | high-major: a 5% edge bar on first-half game totals (models/card_bars.py rule half_total; the card's first-half totals went 20-34 over its first 54 graded picks) raises the return of the card's team selections against the card-time price (forward ledger only) | discovery | higher | — | 2027, 2028, 2029 | 2026-12-01 | pending |
+| 232 | half_total_2026_12_01 | mid-major: a 5% edge bar on first-half game totals (models/card_bars.py rule half_total; the card's first-half totals went 20-34 over its first 54 graded picks) raises the return of the card's team selections against the card-time price (forward ledger only) | discovery | higher | — | 2027, 2028, 2029 | 2026-12-01 | pending |
+| 233 | half_total_2026_12_01 | low-major: a 5% edge bar on first-half game totals (models/card_bars.py rule half_total; the card's first-half totals went 20-34 over its first 54 graded picks) raises the return of the card's team selections against the card-time price (forward ledger only) | discovery | higher | — | 2027, 2028, 2029 | 2026-12-01 | pending |
 
 ## 7 quantities declared descriptive-only
 
