@@ -1,15 +1,15 @@
 {
  "as_of": "2026-12-01",
- "picks": 523,
+ "picks": 525,
  "comments_read": 1,
  "outcomes": {
-  "lost": 317,
-  "pending": 5,
-  "won": 201
+  "lost": 320,
+  "pending": 3,
+  "won": 202
  },
  "clv": {
-  "picks": 292,
-  "mean": -0.0006,
+  "picks": 294,
+  "mean": -0.0005,
   "beatClosePct": 50.7
  },
  "rows": [
@@ -11448,8 +11448,8 @@
    "model": 0.6853578687745907,
    "edge": 0.06695176698313965,
    "tier": "high_major",
-   "outcome": "pending",
-   "result": null,
+   "outcome": "lost",
+   "result": "loss",
    "closeProbability": null,
    "clv": null
   },
@@ -11470,8 +11470,8 @@
    "model": 0.6456215719597344,
    "edge": 0.02255913825966105,
    "tier": "low_major",
-   "outcome": "pending",
-   "result": null,
+   "outcome": "won",
+   "result": "win",
    "closeProbability": 0.5,
    "clv": -0.0122
   },
@@ -11492,8 +11492,8 @@
    "model": 0.674120931188153,
    "edge": 0.04459287443702342,
    "tier": "high_major",
-   "outcome": "pending",
-   "result": null,
+   "outcome": "lost",
+   "result": "loss",
    "closeProbability": null,
    "clv": null
   },
@@ -11514,10 +11514,54 @@
    "model": 0.44941658803669854,
    "edge": 0.024497690805675543,
    "tier": "mid_major",
-   "outcome": "pending",
-   "result": null,
+   "outcome": "lost",
+   "result": "loss",
    "closeProbability": 0.5362,
    "clv": 0.0264
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "evening",
+   "eventId": "f6e78da5e4040da7af412274d1eb3792",
+   "home": "UCF Knights",
+   "away": "Jacksonville Dolphins",
+   "market": "spread_h1",
+   "segment": "h1",
+   "category": "ATS",
+   "selection": "away",
+   "line": 10.5,
+   "price": 115.0,
+   "betDownTo": 108.0,
+   "book": "bovada",
+   "model": 0.46919947828764075,
+   "edge": 0.07499999999999996,
+   "tier": "high_major",
+   "outcome": "pending",
+   "result": null,
+   "closeProbability": null,
+   "clv": null
+  },
+  {
+   "date": "2026-12-01",
+   "slot": "evening",
+   "eventId": "718b2ae9548204e07b7a2d704bb2acf3",
+   "home": "Delaware St Hornets",
+   "away": "New Haven Chargers",
+   "market": "team_total",
+   "segment": "game",
+   "category": "Team totals",
+   "selection": "home_under",
+   "line": 64.5,
+   "price": 100.0,
+   "betDownTo": -102.0,
+   "book": "williamhill_us",
+   "model": 0.7340236701187081,
+   "edge": 0.06237678306520156,
+   "tier": "low_major",
+   "outcome": "pending",
+   "result": null,
+   "closeProbability": 0.5103,
+   "clv": 0.0103
   }
  ],
  "notes": [
