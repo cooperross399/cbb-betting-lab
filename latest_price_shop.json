@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-02T12:29+00:00",
-  "captures": 436,
+  "as_of": "2026-12-02T13:07+00:00",
+  "captures": 437,
   "cells": [
     {
       "beat_close": 0.7,
@@ -52,52 +52,22 @@
   "correction_factor": 1.8883960023445396,
   "current": [
     {
-      "american": -140,
-      "away_team": "Robert Morris Colonials",
+      "american": -125,
+      "away_team": "Tulane Green Wave",
       "book": "espnbet",
-      "books": 20,
-      "commence": "2026-12-02T23:30:00+00:00",
-      "edge": 0.0301,
-      "event_id": "8bc9422a52aff7c8b1c861e4132f98bb",
-      "fair_american": -151,
-      "game": "Robert Morris Colonials at IUPUI Jaguars",
-      "home_team": "IUPUI Jaguars",
-      "line": null,
-      "market": "moneyline",
-      "selection": "home"
-    },
-    {
-      "american": -145,
-      "away_team": "Toledo Rockets",
-      "book": "espnbet",
-      "books": 20,
-      "commence": "2026-12-03T00:00:00+00:00",
-      "edge": 0.0275,
-      "event_id": "d845347b8ec51713726e8f590e777646",
-      "fair_american": -155,
-      "game": "Toledo Rockets at Ohio Bobcats",
-      "home_team": "Ohio Bobcats",
-      "line": null,
-      "market": "moneyline",
-      "selection": "home"
-    },
-    {
-      "american": -185,
-      "away_team": "Charleston Cougars",
-      "book": "bovada",
       "books": 19,
-      "commence": "2026-12-03T01:00:00+00:00",
-      "edge": 0.0283,
-      "event_id": "0d391388425ed0aef7921cc3879e6671",
-      "fair_american": -201,
-      "game": "Charleston Cougars at Charlotte 49ers",
-      "home_team": "Charlotte 49ers",
+      "commence": "2026-12-03T01:30:00+00:00",
+      "edge": 0.0214,
+      "event_id": "bf315790dcd58cba0c9302282215b439",
+      "fair_american": -131,
+      "game": "Tulane Green Wave at Southern Miss Golden Eagles",
+      "home_team": "Southern Miss Golden Eagles",
       "line": null,
       "market": "moneyline",
       "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-02T12:25:40+00:00",
+  "latest_capture": "2026-12-02T13:04:38+00:00",
   "looks": 233,
   "min_books": 3,
   "shop_edge": 0.02
