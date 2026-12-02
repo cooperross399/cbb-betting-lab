@@ -1,10 +1,10 @@
 {
  "as_of": "2026-12-02",
- "picks": 536,
+ "picks": 540,
  "comments_read": 1,
  "outcomes": {
   "lost": 325,
-  "pending": 7,
+  "pending": 11,
   "won": 204
  },
  "clv": {
@@ -11692,8 +11692,8 @@
    "tier": "low_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.5298,
-   "clv": -0.0051
+   "closeProbability": 0.5179,
+   "clv": -0.017
   },
   {
    "date": "2026-12-02",
@@ -11714,8 +11714,8 @@
    "tier": "mid_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.8183,
-   "clv": 0.0224
+   "closeProbability": 0.7934,
+   "clv": -0.0025
   },
   {
    "date": "2026-12-02",
@@ -11736,8 +11736,8 @@
    "tier": "mid_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.5306,
-   "clv": 0.0001
+   "closeProbability": 0.5325,
+   "clv": 0.002
   },
   {
    "date": "2026-12-02",
@@ -11780,8 +11780,8 @@
    "tier": "mid_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.5631,
-   "clv": 0.0076
+   "closeProbability": 0.5427,
+   "clv": -0.0128
   },
   {
    "date": "2026-12-02",
@@ -11804,6 +11804,94 @@
    "result": null,
    "closeProbability": null,
    "clv": null
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "evening",
+   "eventId": "f13f259e5da189c34f3cce02c303fdc2",
+   "home": "LIU Sharks",
+   "away": "Cornell Big Red",
+   "market": "spread_h1",
+   "segment": "h1",
+   "category": "ATS",
+   "selection": "home",
+   "line": -0.5,
+   "price": 125.0,
+   "betDownTo": 109.0,
+   "book": "bovada",
+   "model": 0.39308891831754905,
+   "edge": 0.12497077992572736,
+   "tier": "mid_major",
+   "outcome": "pending",
+   "result": null,
+   "closeProbability": null,
+   "clv": null
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "evening",
+   "eventId": "bd9b3a82467c5f4d4ad71f10c55f788c",
+   "home": "Stony Brook Seawolves",
+   "away": "Maryland-Eastern Shore Hawks",
+   "market": "spread_h1",
+   "segment": "h1",
+   "category": "ATS",
+   "selection": "away",
+   "line": 8.5,
+   "price": 140.0,
+   "betDownTo": 118.0,
+   "book": "bovada",
+   "model": 0.5941900326737962,
+   "edge": 0.14621203016043927,
+   "tier": "mid_major",
+   "outcome": "pending",
+   "result": null,
+   "closeProbability": null,
+   "clv": null
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "evening",
+   "eventId": "b3b2791fca30b2e6a6a69b33b530e35f",
+   "home": "Cincinnati Bearcats",
+   "away": "Monmouth Hawks",
+   "market": "spread_h1",
+   "segment": "h1",
+   "category": "ATS",
+   "selection": "home",
+   "line": -15.0,
+   "price": 105.0,
+   "betDownTo": 104.0,
+   "book": "bovada",
+   "model": 0.27064841906176823,
+   "edge": 0.025000000000000133,
+   "tier": "high_major",
+   "outcome": "pending",
+   "result": null,
+   "closeProbability": null,
+   "clv": null
+  },
+  {
+   "date": "2026-12-02",
+   "slot": "evening",
+   "eventId": "e1a30cd5b553a0af53f3049fb4a5234e",
+   "home": "NJIT Highlanders",
+   "away": "Navy Midshipmen",
+   "market": "alternate_total_points",
+   "segment": "game",
+   "category": "Totals",
+   "selection": "over",
+   "line": 133.5,
+   "price": 115.0,
+   "betDownTo": 115.0,
+   "book": "betrivers",
+   "model": 0.6064872544149612,
+   "edge": 0.0516533136268813,
+   "tier": "low_major",
+   "outcome": "pending",
+   "result": null,
+   "closeProbability": 0.4751,
+   "clv": 0.01
   }
  ],
  "notes": [
