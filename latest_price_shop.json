@@ -1,24 +1,8 @@
 {
   "alert_edge": 0.03,
-  "alerts": [
-    {
-      "american": 145,
-      "away_team": "UMBC Retrievers",
-      "book": "betparx",
-      "books": 17,
-      "commence": "2026-12-02T16:00:00+00:00",
-      "edge": 0.055,
-      "event_id": "d88a1f306442f3c0cc642cf7f277786a",
-      "fair_american": 132,
-      "game": "UMBC Retrievers at Army Knights",
-      "home_team": "Army Knights",
-      "line": null,
-      "market": "moneyline",
-      "selection": "away"
-    }
-  ],
-  "as_of": "2026-12-02T14:29+00:00",
-  "captures": 440,
+  "alerts": [],
+  "as_of": "2026-12-02T15:09+00:00",
+  "captures": 441,
   "cells": [
     {
       "beat_close": 0.6808510638297872,
@@ -66,24 +50,8 @@
     }
   ],
   "correction_factor": 1.8883960023445396,
-  "current": [
-    {
-      "american": 145,
-      "away_team": "UMBC Retrievers",
-      "book": "betparx",
-      "books": 17,
-      "commence": "2026-12-02T16:00:00+00:00",
-      "edge": 0.055,
-      "event_id": "d88a1f306442f3c0cc642cf7f277786a",
-      "fair_american": 132,
-      "game": "UMBC Retrievers at Army Knights",
-      "home_team": "Army Knights",
-      "line": null,
-      "market": "moneyline",
-      "selection": "away"
-    }
-  ],
-  "latest_capture": "2026-12-02T14:25:46+00:00",
+  "current": [],
+  "latest_capture": "2026-12-02T15:05:41+00:00",
   "looks": 233,
   "min_books": 3,
   "shop_edge": 0.02
