@@ -277,8 +277,14 @@ jobs:
           [ -f data/processed/cbb_line_movement.csv ] || { echo "No store; nothing to shop."; exit 0; }
           REMOTE="https://x-access-token:${GH_TOKEN}@github.com/${{ github.repository }}"
           TMP=$(mktemp)
+          # The ledger rides gzipped on card-feed since 2026-12-02 (the plain
+          # CSV passed GitHub's 100 MB limit); a tip with only the plain copy
+          # is still read.
           if git fetch --depth=1 "$REMOTE" +refs/heads/card-feed:refs/cf-read 2>/dev/null \
-            && git show refs/cf-read:forward_evidence.csv > "$TMP" 2>/dev/null && [ -s "$TMP" ]; then
+            && { { git cat-file -e refs/cf-read:forward_evidence.csv.gz 2>/dev/null \
+                   && git show refs/cf-read:forward_evidence.csv.gz | gzip -dc > "$TMP" 2>/dev/null; } \
+                 || git show refs/cf-read:forward_evidence.csv > "$TMP" 2>/dev/null; } \
+            && [ -s "$TMP" ]; then
             mv "$TMP" data/processed/cbb_forward_evidence.csv
           else
             rm -f "$TMP"

@@ -443,13 +443,28 @@ jobs:
           # proceeding on an empty season. This is defect H
           # (`docs/ported_defects.md`) in the branch layer: an unreadable
           # thing must never be settled as an empty one.
-          if git cat-file -e refs/card-feed-tip:forward_evidence.csv 2>/dev/null; then
+          #
+          # THE LEDGER RIDES GZIPPED since 2026-12-02: the plain CSV reached
+          # 102 MB, GitHub refuses any blob over 100 MB, and every publish was
+          # rejected whole. `forward_evidence.csv.gz` is read first; a tip that
+          # still holds only the plain `forward_evidence.csv` is read as before.
+          LEDGER_BLOB=""
+          if git cat-file -e refs/card-feed-tip:forward_evidence.csv.gz 2>/dev/null; then
+            LEDGER_BLOB=forward_evidence.csv.gz
+          elif git cat-file -e refs/card-feed-tip:forward_evidence.csv 2>/dev/null; then
+            LEDGER_BLOB=forward_evidence.csv
+          fi
+          if [ -n "$LEDGER_BLOB" ]; then
             TMP=$(mktemp)
-            if git show refs/card-feed-tip:forward_evidence.csv > "$TMP" 2>"$GIT_ERROR" && [ -s "$TMP" ]; then
+            RAW=$(mktemp)
+            if git show "refs/card-feed-tip:$LEDGER_BLOB" > "$RAW" 2>"$GIT_ERROR" \
+              && { case "$LEDGER_BLOB" in *.gz) gzip -dc "$RAW" > "$TMP" 2>>"$GIT_ERROR" ;; *) mv "$RAW" "$TMP" ;; esac; } \
+              && [ -s "$TMP" ]; then
+              rm -f "$RAW"
               mv "$TMP" data/processed/cbb_forward_evidence.csv
               echo "Ledger restored: $(( $(wc -l < data/processed/cbb_forward_evidence.csv) - 1 )) rows."
             else
-              rm -f "$TMP"
+              rm -f "$TMP" "$RAW"
               echo "ledger=unreadable" >> "$GITHUB_OUTPUT"
               sed -e 's|x-access-token:[^@]*@|x-access-token:***@|g' "$GIT_ERROR" >&2
               echo "::error::card-feed HOLDS forward_evidence.csv and this run could not read it — and an empty read is a failed read, because a zero-byte ledger is what a run killed mid-write leaves. That is not an empty season. Settling against no ledger would re-grade the whole archive and republish it, so nothing is published."
@@ -1235,11 +1250,20 @@ jobs:
           # that simply omits them. The prices those rows settled against are
           # gone, so nothing could rebuild them. Anything this run does not
           # hold locally is carried forward from the tip instead of dropped.
+          #
+          # PUBLISHED GZIPPED (2026-12-02). The plain CSV passed GitHub's
+          # 100 MB per-file limit and the push was refused whole, so no card
+          # reached the feed. `gzip -n` leaves the name and time out of the
+          # header, so an unchanged ledger hashes to an unchanged blob.
           if [ -f data/processed/cbb_forward_evidence.csv ]; then
-            add forward_evidence.csv data/processed/cbb_forward_evidence.csv "$ROOT_INPUT"
+            gzip -n -9 -c data/processed/cbb_forward_evidence.csv > forward_evidence.csv.gz
+            add forward_evidence.csv.gz forward_evidence.csv.gz "$ROOT_INPUT"
+          elif git cat-file -e refs/card-feed-tip:forward_evidence.csv.gz 2>/dev/null; then
+            printf '100644 blob %s\tforward_evidence.csv.gz\n' "$(git rev-parse refs/card-feed-tip:forward_evidence.csv.gz)" >> "$ROOT_INPUT"
+            echo "::warning::This run held no local ledger; carried the branch copy forward rather than publishing a tree without it."
           elif git cat-file -e refs/card-feed-tip:forward_evidence.csv 2>/dev/null; then
-            git show refs/card-feed-tip:forward_evidence.csv > carried_ledger.csv
-            add forward_evidence.csv carried_ledger.csv "$ROOT_INPUT"
+            git show refs/card-feed-tip:forward_evidence.csv | gzip -n -9 -c > forward_evidence.csv.gz
+            add forward_evidence.csv.gz forward_evidence.csv.gz "$ROOT_INPUT"
             echo "::warning::This run held no local ledger; carried the branch copy forward rather than publishing a tree without it."
           fi
 

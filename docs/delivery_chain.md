@@ -14,7 +14,7 @@ layer, and a routine that did not run is not the card failing.
   CBB Gameday Refresh  ──▶  card-feed branch  ──▶    CBB CARD RELAY     ──▶  chat scheduled task
   (fetch, price, freeze,     latest_card_comment.md   (copies, verbatim,      (reads the newest
    settle, publish)          latest_status.json        into Google Drive)      Drive file, presents)
-                             forward_evidence.csv
+                             forward_evidence.csv.gz
                              snapshots/
 ```
 

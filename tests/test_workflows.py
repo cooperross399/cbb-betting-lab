@@ -75,10 +75,10 @@ enforced here: `Ledger Guard` is not a required context, and
 
 from __future__ import annotations
 
+import gzip
 import hashlib
 import importlib.util
 import json
-import gzip
 import os
 import re
 import shlex
@@ -2636,7 +2636,7 @@ def scratch_remote(root: Path) -> str:
     return remote.as_uri()
 
 
-def push_card_feed(root: Path, ledger: str | None, snapshots: dict[str, str]) -> None:
+def push_card_feed(root: Path, ledger: str | None, snapshots: dict[str, str], *, gzipped: bool = False) -> None:
     """A real orphan commit on refs/heads/card-feed in the scratch remote,
     built with the same plumbing the publish step uses.
 
@@ -2660,7 +2660,18 @@ def push_card_feed(root: Path, ledger: str | None, snapshots: dict[str, str]) ->
         ).stdout.strip()
 
     snapshot_tree = tree("".join(f"100644 blob {blob(body)}\t{name}\n" for name, body in snapshots.items()))
-    entries = "" if ledger is None else f"100644 blob {blob(ledger)}\tforward_evidence.csv\n"
+    def gz_blob(text: str) -> str:
+        return subprocess.run(
+            ["git", "-C", str(remote), "hash-object", "-w", "--stdin"],
+            input=gzip.compress(text.encode("utf-8"), mtime=0), capture_output=True, check=True,
+        ).stdout.decode().strip()
+
+    if ledger is None:
+        entries = ""
+    elif gzipped:
+        entries = f"100644 blob {gz_blob(ledger)}\tforward_evidence.csv.gz\n"
+    else:
+        entries = f"100644 blob {blob(ledger)}\tforward_evidence.csv\n"
     root_tree = tree(f"{entries}040000 tree {snapshot_tree}\tsnapshots\n")
     # `commit-tree` refuses without a committer identity, and a CI runner has no
     # global git config — the identity travels in the environment so the test does
@@ -2744,6 +2755,22 @@ def test_the_restore_step_tells_an_absent_branch_from_a_failed_fetch(tmp_path: P
     assert "Not published" in runner_file(workspace, "GITHUB_STEP_SUMMARY")
     assert not (workspace / "data/processed/cbb_forward_evidence.csv").exists()
     assert "No card-feed branch" not in unreachable.stdout + unreachable.stderr
+
+
+def test_the_restore_step_reads_the_gzipped_ledger(tmp_path: Path) -> None:
+    """The ledger rides gzipped on card-feed since 2026-12-02: the plain CSV
+    reached 102 MB, GitHub refuses any blob over 100 MB, and every publish was
+    rejected whole, so no card reached the feed. A tip holding
+    `forward_evidence.csv.gz` restores byte for byte."""
+    remote = scratch_remote(tmp_path)
+    ledger = "snapshot_date,game_id,edge\n2026-11-01,401,0.01\n2026-11-01,402,-0.02\n"
+    push_card_feed(tmp_path, ledger, {"2026-11-01.csv": "game_id,price\n401,-110\n"}, gzipped=True)
+    present, workspace = run_restore_for_real(tmp_path, remote)
+    assert present.returncode == 0, present.stderr
+    output = runner_file(workspace, "GITHUB_OUTPUT")
+    assert "feed=restored" in output and "ledger=" not in output, output
+    assert (workspace / "data/processed/cbb_forward_evidence.csv").read_text(encoding="utf-8") == ledger
+    assert "Ledger restored: 2 rows." in present.stdout
 
 
 def test_a_tip_that_holds_no_ledger_is_not_one_that_could_not_be_read(tmp_path: Path) -> None:
@@ -3131,9 +3158,50 @@ def test_the_publish_carries_forward_a_snapshot_this_run_did_not_restore(tmp_pat
     # checked-out guard script, none of which may ever appear on the delivery
     # branch.
     assert published_tree(tmp_path) == [
-        "forward_evidence.csv", "latest_card_comment.md", "latest_status.json", "snapshots",
+        "forward_evidence.csv.gz", "latest_card_comment.md", "latest_status.json", "snapshots",
     ], published_tree(tmp_path)
     assert (workspace / "run_block.sh").exists(), "the harness did not build the block it claims to have run"
+
+
+def published_ledger(root: Path) -> str:
+    """The forward ledger on the remote's card-feed tip, decompressed."""
+    raw = subprocess.run(
+        ["git", "-C", str(root / "remote.git"), "show", "refs/heads/card-feed:forward_evidence.csv.gz"],
+        capture_output=True, check=True,
+    ).stdout
+    return gzip.decompress(raw).decode("utf-8")
+
+
+def test_the_publish_writes_the_ledger_gzipped_and_under_the_size_limit(tmp_path: Path) -> None:
+    """The plain ledger passed GitHub's 100 MB per-file limit on 2026-12-02 and
+    every card push was refused. The publish now writes `forward_evidence.csv.gz`
+    and no plain copy, and the gzip decompresses to the run's ledger exactly."""
+    remote = scratch_remote(tmp_path)
+    push_card_feed(tmp_path, TIP_LEDGER, TIP_SNAPSHOTS)
+    tonight = TIP_LEDGER + "2026-11-04,403,0.021\n"
+    published, _ = run_gameday_publish_for_real(
+        tmp_path, remote, values=CLEAN_PUBLISH, ledger=tonight, snapshots=dict(TIP_SNAPSHOTS),
+        root_files={"card_comment.md": "# CBB card\n"},
+    )
+    assert published.returncode == 0, published.stderr
+    tree = published_tree(tmp_path)
+    assert "forward_evidence.csv.gz" in tree and "forward_evidence.csv" not in tree, tree
+    assert published_ledger(tmp_path) == tonight
+
+
+def test_a_run_with_no_local_ledger_carries_a_plain_tip_forward_gzipped(tmp_path: Path) -> None:
+    """The first publish after the switch may hold no local ledger while the
+    tip still holds the plain CSV. That copy is carried, gzipped, rather than
+    dropped from the only durable record."""
+    remote = scratch_remote(tmp_path)
+    push_card_feed(tmp_path, TIP_LEDGER, TIP_SNAPSHOTS)
+    published, _ = run_gameday_publish_for_real(
+        tmp_path, remote, values=CLEAN_PUBLISH, ledger=None, snapshots=dict(TIP_SNAPSHOTS),
+        root_files={"card_comment.md": "# CBB card\n"},
+    )
+    assert published.returncode == 0, published.stderr
+    assert "forward_evidence.csv" not in published_tree(tmp_path)
+    assert published_ledger(tmp_path) == TIP_LEDGER
 
 
 def test_the_publish_never_hashes_a_zero_byte_snapshot_over_the_tips_copy(tmp_path: Path) -> None:
