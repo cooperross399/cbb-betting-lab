@@ -1,24 +1,8 @@
 {
   "alert_edge": 0.03,
-  "alerts": [
-    {
-      "american": -140,
-      "away_team": "Robert Morris Colonials",
-      "book": "espnbet",
-      "books": 18,
-      "commence": "2026-12-02T23:30:00+00:00",
-      "edge": 0.0301,
-      "event_id": "8bc9422a52aff7c8b1c861e4132f98bb",
-      "fair_american": -151,
-      "game": "Robert Morris Colonials at IUPUI Jaguars",
-      "home_team": "IUPUI Jaguars",
-      "line": null,
-      "market": "moneyline",
-      "selection": "home"
-    }
-  ],
-  "as_of": "2026-12-02T09:06+00:00",
-  "captures": 433,
+  "alerts": [],
+  "as_of": "2026-12-02T10:52+00:00",
+  "captures": 434,
   "cells": [
     {
       "beat_close": 0.7,
@@ -71,7 +55,7 @@
       "american": -140,
       "away_team": "Robert Morris Colonials",
       "book": "espnbet",
-      "books": 18,
+      "books": 19,
       "commence": "2026-12-02T23:30:00+00:00",
       "edge": 0.0301,
       "event_id": "8bc9422a52aff7c8b1c861e4132f98bb",
@@ -83,10 +67,25 @@
       "selection": "home"
     },
     {
+      "american": -244,
+      "away_team": "Bucknell Bison",
+      "book": "courtside",
+      "books": 14,
+      "commence": "2026-12-03T00:00:00+00:00",
+      "edge": 0.0211,
+      "event_id": "a88adc4133d4b970a3f4204dd388a8e7",
+      "fair_american": -263,
+      "game": "Bucknell Bison at Delaware Blue Hens",
+      "home_team": "Delaware Blue Hens",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    },
+    {
       "american": -185,
       "away_team": "Charleston Cougars",
       "book": "bovada",
-      "books": 17,
+      "books": 19,
       "commence": "2026-12-03T01:00:00+00:00",
       "edge": 0.0283,
       "event_id": "0d391388425ed0aef7921cc3879e6671",
@@ -96,24 +95,9 @@
       "line": null,
       "market": "moneyline",
       "selection": "home"
-    },
-    {
-      "american": -240,
-      "away_team": "Alabama Crimson Tide",
-      "book": "fanduel",
-      "books": 18,
-      "commence": "2026-12-03T02:15:00+00:00",
-      "edge": 0.0229,
-      "event_id": "313873fe11a1d53d5bd7012191be870b",
-      "fair_american": -260,
-      "game": "Alabama Crimson Tide at Miami Hurricanes",
-      "home_team": "Miami Hurricanes",
-      "line": null,
-      "market": "moneyline",
-      "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-02T09:02:44+00:00",
+  "latest_capture": "2026-12-02T10:49:54+00:00",
   "looks": 233,
   "min_books": 3,
   "shop_edge": 0.02
