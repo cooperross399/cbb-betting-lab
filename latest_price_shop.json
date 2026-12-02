@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-02T02:33+00:00",
-  "captures": 428,
+  "as_of": "2026-12-02T02:46+00:00",
+  "captures": 429,
   "cells": [
     {
       "beat_close": 0.7,
@@ -50,39 +50,8 @@
     }
   ],
   "correction_factor": 1.8883960023445396,
-  "current": [
-    {
-      "american": -105,
-      "away_team": "Tenn-Martin Skyhawks",
-      "book": "fanatics",
-      "books": 4,
-      "commence": "2026-12-03T00:00:00+00:00",
-      "edge": 0.0215,
-      "event_id": "bd94fd24280497ffbe8a2915cfefbf97",
-      "fair_american": -110,
-      "game": "Tenn-Martin Skyhawks at Eastern Kentucky Colonels",
-      "home_team": "Eastern Kentucky Colonels",
-      "line": -4.0,
-      "market": "spread",
-      "selection": "away"
-    },
-    {
-      "american": 110,
-      "away_team": "UNLV Rebels",
-      "book": "betmgm",
-      "books": 8,
-      "commence": "2026-12-03T03:00:00+00:00",
-      "edge": 0.0219,
-      "event_id": "731b34ee84e8f0c21c88545e287b0fd9",
-      "fair_american": 105,
-      "game": "UNLV Rebels at San Francisco Dons",
-      "home_team": "San Francisco Dons",
-      "line": null,
-      "market": "moneyline",
-      "selection": "away"
-    }
-  ],
-  "latest_capture": "2026-12-02T02:29:44+00:00",
+  "current": [],
+  "latest_capture": "2026-12-02T02:43:08+00:00",
   "looks": 233,
   "min_books": 3,
   "shop_edge": 0.02
