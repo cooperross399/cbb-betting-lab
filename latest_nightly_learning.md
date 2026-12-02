@@ -1,70 +1,70 @@
-# What the model learned from 2026-11-30
+# What the model learned from 2026-12-01
 
-**15 finished game(s) graded**, each priced walk-forward through the card's own seam and layers, fitted only on games before 2026-11-30. Error is final minus projection, home side, in points.
+**65 finished game(s) graded**, each priced walk-forward through the card's own seam and layers, fitted only on games before 2026-12-01. Error is final minus projection, home side, in points.
 
 ## How last night's projections did
 
 | Tier | Games | Margin miss (avg) | Margin bias | Total miss (avg) | Total bias | Winner called |
 |:---|---:|---:|---:|---:|---:|---:|
-| mid-major | 1 | 3.9 | -3.9 | 10.6 | -10.6 | 100.0% |
-| low-major | 14 | 13.6 | -2.1 | 16.5 | -2.5 | 92.9% |
+| high-major | 15 | 9.0 | -7.5 | 15.5 | -6.3 | 53.3% |
+| mid-major | 14 | 9.7 | +0.1 | 10.5 | -0.5 | 100.0% |
+| low-major | 36 | 8.6 | +1.2 | 14.6 | +2.1 | 83.3% |
 
 Per tier, never pooled. These are forecast-accuracy figures on free data: they say how close the projections were, not whether any bet had an edge. Bets are graded on the Record tab and in the forward ledger.
 
 **Biggest misses:**
-- Central Penn at Coppin State: projected +39.1 (home), finished +79; total 146.9 projected, 133 scored.
-- Lindenwood at Missouri State: projected +9.5 (home), finished -23; total 140.1 projected, 145 scored.
-- Champion Christian at McNeese: projected +44.8 (home), finished +22; total 160.7 projected, 150 scored.
-- Hartwick at Loyola Maryland: projected +30.3 (home), finished +8; total 144.3 projected, 116 scored.
-- Rider at UConn: projected +34.4 (home), finished +54; total 137.6 projected, 152 scored.
+- Norfolk State at Seattle U: projected +17.8 (home), finished +51; total 142.2 projected, 127 scored.
+- Ecclesia at Northwestern State: projected +43.1 (home), finished +72; total 153.1 projected, 180 scored.
+- Stonehill at Providence: projected +32.1 (home), finished +9; total 142.1 projected, 113 scored.
+- Alabama A&M at Chattanooga: projected +11.0 (home), finished -11; total 149.7 projected, 159 scored.
+- Texas at Louisville: projected +8.7 (home), finished -13; total 163.9 projected, 141 scored.
 
 ## What the ratings took from it
 
-Refitted on 1,232 game(s) this season, through 2026-11-30 (was 1,223, through 2026-11-29). 65 team(s) moved by 0.05 points per 100 or more.
+Refitted on 1,281 game(s) this season, through 2026-12-01 (was 1,232, through 2026-11-30). 259 team(s) moved by 0.05 points per 100 or more.
 
-Median share of each rating still carried by the preseason prior: offence 24% → 24%, defence 37% → 37%, tempo 21% → 21%. This falls as the season's results take over.
+Median share of each rating still carried by the preseason prior: offence 24% → 23%, defence 37% → 36%, tempo 21% → 21%. This falls as the season's results take over.
 
 **Biggest risers** (net rating, points per 100 on a neutral floor):
 
 | Team | Tier | Before | After | Change |
 |:---|:---|---:|---:|---:|
-| UConn | high-major | +26.42 | +28.54 | +2.11 |
-| Wichita State | mid-major | +17.37 | +18.16 | +0.79 |
-| Montana | low-major | -6.48 | -5.82 | +0.65 |
-| Fairleigh Dickinson | low-major | -16.85 | -16.22 | +0.63 |
-| Chicago State | low-major | -16.20 | -15.59 | +0.61 |
-| Montana State | low-major | +8.12 | +8.69 | +0.57 |
-| Washington State | mid-major | +4.85 | +5.37 | +0.51 |
-| Florida A&M | low-major | -24.55 | -24.10 | +0.45 |
-| Houston Christian | low-major | -3.64 | -3.38 | +0.26 |
-| Duke | high-major | +31.24 | +31.43 | +0.19 |
+| Colorado | high-major | +8.35 | +11.23 | +2.88 |
+| Seattle U | mid-major | +8.11 | +10.97 | +2.86 |
+| Alabama A&M | low-major | -11.38 | -8.53 | +2.85 |
+| Auburn | high-major | +19.56 | +22.11 | +2.55 |
+| Pittsburgh | high-major | +16.24 | +18.43 | +2.19 |
+| West Georgia | low-major | -17.21 | -15.42 | +1.79 |
+| Abilene Christian | low-major | -6.79 | -5.15 | +1.64 |
+| Mississippi Valley State | low-major | -24.83 | -23.26 | +1.57 |
+| Hofstra | mid-major | -4.02 | -2.45 | +1.57 |
+| Duke | high-major | +31.43 | +32.98 | +1.55 |
 
 **Biggest fallers** (net rating, points per 100 on a neutral floor):
 
 | Team | Tier | Before | After | Change |
 |:---|:---|---:|---:|---:|
-| Rider | low-major | -23.34 | -25.07 | -1.73 |
-| Binghamton | low-major | -14.10 | -14.77 | -0.67 |
-| Evansville | mid-major | -6.00 | -6.61 | -0.61 |
-| Southeast Missouri State | low-major | -8.50 | -9.07 | -0.57 |
-| Murray State | mid-major | +13.58 | +13.03 | -0.55 |
-| Kennesaw State | mid-major | +2.36 | +1.86 | -0.50 |
-| South Dakota | low-major | -6.90 | -7.29 | -0.39 |
-| Loyola Maryland | low-major | -17.62 | -17.79 | -0.17 |
-| Army | low-major | -14.49 | -14.66 | -0.17 |
-| New Hampshire | low-major | -11.78 | -11.93 | -0.15 |
+| Norfolk State | low-major | -15.62 | -18.75 | -3.13 |
+| UTEP | mid-major | +4.19 | +1.44 | -2.75 |
+| Clemson | high-major | +10.71 | +8.37 | -2.34 |
+| Missouri | high-major | +23.32 | +21.10 | -2.22 |
+| Chattanooga | low-major | -1.83 | -3.76 | -1.94 |
+| Louisville | high-major | +26.12 | +24.42 | -1.70 |
+| Southern Indiana | low-major | -13.79 | -15.42 | -1.63 |
+| NC State | high-major | +20.35 | +18.83 | -1.52 |
+| Florida | high-major | +31.21 | +29.74 | -1.47 |
+| Providence | high-major | +13.38 | +11.91 | -1.47 |
 
 ## The other two learners
 
-- Trust in the model against the price, per tier (0 is the market, 1 is the model as it stands): high-major 0.000 (seed 0.046, 105,978 settled forward row(s), 58,772 closing-line row(s)); low-major 0.133 (seed 0.011, 45,038 settled forward row(s), 24,422 closing-line row(s)); mid-major 0.000 (seed 0.032, 124,054 settled forward row(s), 65,504 closing-line row(s)). Every wager's probability is pulled to market + trust x (model - market) before the edge bar; a wager with no two-sided price carries no trusted opinion.
-- Layer audit (2026-12-01): on the card: Home court, Rest, Who is missing, Second opinion.
-- Switched from the declared card: Last five games, Spread bias against the market.
+- Trust in the model against the price, per tier (0 is the market, 1 is the model as it stands): high-major 0.000 (seed 0.046, 118,636 settled forward row(s), 59,306 closing-line row(s)); low-major 0.125 (seed 0.011, 46,720 settled forward row(s), 25,120 closing-line row(s)); mid-major 0.000 (seed 0.032, 131,948 settled forward row(s), 66,426 closing-line row(s)). Every wager's probability is pulled to market + trust x (model - market) before the edge bar; a wager with no two-sided price carries no trusted opinion.
+- Layer audit (2026-12-02): on the card: Home court, Rest, Who is missing, Second opinion, Who is missing, by minutes.
+- Switched from the declared card: Last five games, Who is missing, by minutes, Spread bias against the market.
 
 ## The season so far
 
 | Night | Games | Margin miss | Total miss | Winner called | Prior share |
 |:---|---:|---:|---:|---:|---:|
-| 2026-11-17 | 55 | 10.54 | 13.06 | 76.4% | 38% |
 | 2026-11-18 | 61 | 9.75 | 13.99 | 90.2% | 37% |
 | 2026-11-19 | 29 | 9.89 | 10.08 | 58.6% | 37% |
 | 2026-11-20 | 51 | 10.57 | 13.87 | 60.8% | 33% |
@@ -78,3 +78,4 @@ Median share of each rating still carried by the preseason prior: offence 24% �
 | 2026-11-28 | 76 | 9.56 | 15.12 | 76.3% | 24% |
 | 2026-11-29 | 50 | 9.43 | 14.80 | 84.0% | 24% |
 | 2026-11-30 | 15 | 12.95 | 16.10 | 93.3% | 24% |
+| 2026-12-01 | 65 | 8.94 | 13.96 | 80.0% | 23% |
