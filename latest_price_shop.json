@@ -1,8 +1,24 @@
 {
   "alert_edge": 0.03,
-  "alerts": [],
-  "as_of": "2026-12-02T07:58+00:00",
-  "captures": 432,
+  "alerts": [
+    {
+      "american": -140,
+      "away_team": "Robert Morris Colonials",
+      "book": "espnbet",
+      "books": 18,
+      "commence": "2026-12-02T23:30:00+00:00",
+      "edge": 0.0301,
+      "event_id": "8bc9422a52aff7c8b1c861e4132f98bb",
+      "fair_american": -151,
+      "game": "Robert Morris Colonials at IUPUI Jaguars",
+      "home_team": "IUPUI Jaguars",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    }
+  ],
+  "as_of": "2026-12-02T09:06+00:00",
+  "captures": 433,
   "cells": [
     {
       "beat_close": 0.7,
@@ -52,19 +68,19 @@
   "correction_factor": 1.8883960023445396,
   "current": [
     {
-      "american": 140,
-      "away_team": "UMBC Retrievers",
-      "book": "betparx",
-      "books": 14,
-      "commence": "2026-12-02T16:00:00+00:00",
-      "edge": 0.0258,
-      "event_id": "d88a1f306442f3c0cc642cf7f277786a",
-      "fair_american": 134,
-      "game": "UMBC Retrievers at Army Knights",
-      "home_team": "Army Knights",
+      "american": -140,
+      "away_team": "Robert Morris Colonials",
+      "book": "espnbet",
+      "books": 18,
+      "commence": "2026-12-02T23:30:00+00:00",
+      "edge": 0.0301,
+      "event_id": "8bc9422a52aff7c8b1c861e4132f98bb",
+      "fair_american": -151,
+      "game": "Robert Morris Colonials at IUPUI Jaguars",
+      "home_team": "IUPUI Jaguars",
       "line": null,
       "market": "moneyline",
-      "selection": "away"
+      "selection": "home"
     },
     {
       "american": -185,
@@ -97,7 +113,7 @@
       "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-02T07:54:57+00:00",
+  "latest_capture": "2026-12-02T09:02:44+00:00",
   "looks": 233,
   "min_books": 3,
   "shop_edge": 0.02
