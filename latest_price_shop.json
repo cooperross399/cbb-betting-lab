@@ -2,23 +2,23 @@
   "alert_edge": 0.03,
   "alerts": [
     {
-      "american": -110,
-      "away_team": "UNLV Rebels",
-      "book": "williamhill_us",
-      "books": 5,
-      "commence": "2026-12-03T03:00:00+00:00",
-      "edge": 0.0348,
-      "event_id": "731b34ee84e8f0c21c88545e287b0fd9",
-      "fair_american": -118,
-      "game": "UNLV Rebels at San Francisco Dons",
-      "home_team": "San Francisco Dons",
-      "line": 1.5,
-      "market": "spread",
-      "selection": "home"
+      "american": 114,
+      "away_team": "Montana Grizzlies",
+      "book": "ballybet",
+      "books": 9,
+      "commence": "2026-12-04T01:00:00+00:00",
+      "edge": 0.0578,
+      "event_id": "e0e4f3acf2f23455ec41316417e46018",
+      "fair_american": 102,
+      "game": "Montana Grizzlies at Northern Arizona Lumberjacks",
+      "home_team": "Northern Arizona Lumberjacks",
+      "line": 140.5,
+      "market": "total_points",
+      "selection": "over"
     }
   ],
-  "as_of": "2026-12-02T22:46+00:00",
-  "captures": 444,
+  "as_of": "2026-12-03T02:45+00:00",
+  "captures": 445,
   "cells": [
     {
       "beat_close": 0.6808510638297872,
@@ -54,51 +54,36 @@
       "ungraded": 11
     },
     {
-      "beat_close": 0.6551724137931034,
-      "games": 48,
-      "graded": 58,
-      "high": 0.3419479594278484,
-      "low": -0.08526050889424422,
-      "mean": 0.1283437252668021,
-      "shops": 78,
+      "beat_close": 0.5909090909090909,
+      "games": 55,
+      "graded": 66,
+      "high": 0.2999011859604009,
+      "low": -0.07747236148040533,
+      "mean": 0.11121441223999777,
+      "shops": 87,
       "tier": "unplaced",
-      "ungraded": 20
+      "ungraded": 21
     }
   ],
   "correction_factor": 1.8883960023445396,
   "current": [
     {
-      "american": -110,
-      "away_team": "UNLV Rebels",
-      "book": "williamhill_us",
-      "books": 5,
-      "commence": "2026-12-03T03:00:00+00:00",
-      "edge": 0.0348,
-      "event_id": "731b34ee84e8f0c21c88545e287b0fd9",
-      "fair_american": -118,
-      "game": "UNLV Rebels at San Francisco Dons",
-      "home_team": "San Francisco Dons",
-      "line": 1.5,
-      "market": "spread",
-      "selection": "home"
-    },
-    {
-      "american": 105,
-      "away_team": "UNLV Rebels",
-      "book": "williamhill_us",
-      "books": 14,
-      "commence": "2026-12-03T03:00:00+00:00",
-      "edge": 0.025,
-      "event_id": "731b34ee84e8f0c21c88545e287b0fd9",
-      "fair_american": -100,
-      "game": "UNLV Rebels at San Francisco Dons",
-      "home_team": "San Francisco Dons",
-      "line": null,
-      "market": "moneyline",
-      "selection": "home"
+      "american": 114,
+      "away_team": "Montana Grizzlies",
+      "book": "ballybet",
+      "books": 9,
+      "commence": "2026-12-04T01:00:00+00:00",
+      "edge": 0.0578,
+      "event_id": "e0e4f3acf2f23455ec41316417e46018",
+      "fair_american": 102,
+      "game": "Montana Grizzlies at Northern Arizona Lumberjacks",
+      "home_team": "Northern Arizona Lumberjacks",
+      "line": 140.5,
+      "market": "total_points",
+      "selection": "over"
     }
   ],
-  "latest_capture": "2026-12-02T22:42:35+00:00",
+  "latest_capture": "2026-12-03T02:42:27+00:00",
   "looks": 233,
   "min_books": 3,
   "shop_edge": 0.02
