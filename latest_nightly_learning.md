@@ -57,7 +57,7 @@ Median share of each rating still carried by the preseason prior: offence 24% â†
 
 ## The other two learners
 
-- Trust in the model against the price, per tier (0 is the market, 1 is the model as it stands): high-major 0.000 (seed 0.046, 118,636 settled forward row(s), 59,306 closing-line row(s)); low-major 0.125 (seed 0.011, 46,720 settled forward row(s), 25,120 closing-line row(s)); mid-major 0.000 (seed 0.032, 131,948 settled forward row(s), 66,426 closing-line row(s)). Every wager's probability is pulled to market + trust x (model - market) before the edge bar; a wager with no two-sided price carries no trusted opinion.
+- Trust in the model against the price, per tier (0 is the market, 1 is the model as it stands): high-major 0.000 (seed 0.046, 125,534 settled forward row(s), 62,534 closing-line row(s)); low-major 0.127 (seed 0.011, 49,746 settled forward row(s), 26,916 closing-line row(s)); mid-major 0.005 (seed 0.032, 138,738 settled forward row(s), 69,934 closing-line row(s)). Every wager's probability is pulled to market + trust x (model - market) before the edge bar; a wager with no two-sided price carries no trusted opinion.
 - Layer audit (2026-12-02): on the card: Home court, Rest, Who is missing, Second opinion, Who is missing, by minutes.
 - Switched from the declared card: Last five games, Who is missing, by minutes, Spread bias against the market.
 

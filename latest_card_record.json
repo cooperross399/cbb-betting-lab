@@ -1,16 +1,16 @@
 {
- "as_of": "2026-12-02",
+ "as_of": "2026-12-03",
  "picks": 540,
  "comments_read": 1,
  "outcomes": {
-  "lost": 325,
-  "pending": 11,
-  "won": 204
+  "lost": 329,
+  "pending": 2,
+  "won": 209
  },
  "clv": {
-  "picks": 297,
-  "mean": -0.0004,
-  "beatClosePct": 50.8
+  "picks": 301,
+  "mean": -0.0003,
+  "beatClosePct": 51.2
  },
  "rows": [
   {
@@ -11690,10 +11690,10 @@
    "model": 0.6385045032628714,
    "edge": 0.0206344342276632,
    "tier": "low_major",
-   "outcome": "pending",
-   "result": null,
-   "closeProbability": 0.5179,
-   "clv": -0.017
+   "outcome": "won",
+   "result": "win",
+   "closeProbability": 0.5323,
+   "clv": -0.0026
   },
   {
    "date": "2026-12-02",
@@ -11712,10 +11712,10 @@
    "model": 0.8257683215303356,
    "edge": 0.05497000662829943,
    "tier": "mid_major",
-   "outcome": "pending",
-   "result": null,
-   "closeProbability": 0.7934,
-   "clv": -0.0025
+   "outcome": "won",
+   "result": "win",
+   "closeProbability": 0.8123,
+   "clv": 0.0164
   },
   {
    "date": "2026-12-02",
@@ -11734,10 +11734,10 @@
    "model": 0.48171021444411133,
    "edge": 0.0226518441536514,
    "tier": "mid_major",
-   "outcome": "pending",
-   "result": null,
-   "closeProbability": 0.5325,
-   "clv": 0.002
+   "outcome": "lost",
+   "result": "loss",
+   "closeProbability": 0.5427,
+   "clv": 0.0121
   },
   {
    "date": "2026-12-02",
@@ -11756,8 +11756,8 @@
    "model": 0.6383233753775215,
    "edge": 0.027827548277008285,
    "tier": "high_major",
-   "outcome": "pending",
-   "result": null,
+   "outcome": "won",
+   "result": "win",
    "closeProbability": null,
    "clv": null
   },
@@ -11800,8 +11800,8 @@
    "model": 0.4044545543833813,
    "edge": 0.07497504689902534,
    "tier": "mid_major",
-   "outcome": "pending",
-   "result": null,
+   "outcome": "won",
+   "result": "win",
    "closeProbability": null,
    "clv": null
   },
@@ -11822,8 +11822,8 @@
    "model": 0.39308891831754905,
    "edge": 0.12497077992572736,
    "tier": "mid_major",
-   "outcome": "pending",
-   "result": null,
+   "outcome": "lost",
+   "result": "loss",
    "closeProbability": null,
    "clv": null
   },
@@ -11844,8 +11844,8 @@
    "model": 0.5941900326737962,
    "edge": 0.14621203016043927,
    "tier": "mid_major",
-   "outcome": "pending",
-   "result": null,
+   "outcome": "won",
+   "result": "win",
    "closeProbability": null,
    "clv": null
   },
@@ -11866,8 +11866,8 @@
    "model": 0.27064841906176823,
    "edge": 0.025000000000000133,
    "tier": "high_major",
-   "outcome": "pending",
-   "result": null,
+   "outcome": "lost",
+   "result": "loss",
    "closeProbability": null,
    "clv": null
   },
@@ -11888,8 +11888,8 @@
    "model": 0.6064872544149612,
    "edge": 0.0516533136268813,
    "tier": "low_major",
-   "outcome": "pending",
-   "result": null,
+   "outcome": "lost",
+   "result": "loss",
    "closeProbability": 0.4751,
    "clv": 0.01
   }
