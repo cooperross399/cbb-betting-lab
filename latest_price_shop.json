@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-03T20:17+00:00",
-  "captures": 451,
+  "as_of": "2026-12-03T21:16+00:00",
+  "captures": 452,
   "cells": [
     {
       "beat_close": 0.6538461538461539,
@@ -52,19 +52,19 @@
   "correction_factor": 1.8883960023445396,
   "current": [
     {
-      "american": 108,
-      "away_team": "South Dakota Coyotes",
-      "book": "betparx",
-      "books": 15,
-      "commence": "2026-12-04T00:00:00+00:00",
-      "edge": 0.0264,
-      "event_id": "3662a84a4a0b05f880b9d683c3b6d81d",
-      "fair_american": 103,
-      "game": "South Dakota Coyotes at North Florida Ospreys",
-      "home_team": "North Florida Ospreys",
-      "line": null,
-      "market": "moneyline",
-      "selection": "away"
+      "american": 104,
+      "away_team": "Northern Illinois Huskies",
+      "book": "ballybet",
+      "books": 18,
+      "commence": "2026-12-04T00:30:00+00:00",
+      "edge": 0.0294,
+      "event_id": "1da39d7e24c1d975b058e9c6517b9acb",
+      "fair_american": -102,
+      "game": "Northern Illinois Huskies at Green Bay Phoenix",
+      "home_team": "Green Bay Phoenix",
+      "line": -1.5,
+      "market": "spread",
+      "selection": "home"
     },
     {
       "american": 105,
@@ -72,17 +72,32 @@
       "book": "circasports",
       "books": 16,
       "commence": "2026-12-04T01:00:00+00:00",
-      "edge": 0.0214,
+      "edge": 0.0226,
       "event_id": "480582e9f9baea8b1243628ffd2dc426",
-      "fair_american": 101,
+      "fair_american": 100,
       "game": "Idaho Vandals at N Colorado Bears",
       "home_team": "N Colorado Bears",
       "line": null,
       "market": "moneyline",
       "selection": "away"
+    },
+    {
+      "american": -170,
+      "away_team": "Cal Poly Mustangs",
+      "book": "espnbet",
+      "books": 20,
+      "commence": "2026-12-04T03:00:00+00:00",
+      "edge": 0.0228,
+      "event_id": "f45a80ef26ed18e359c290916be3cdf5",
+      "fair_american": -181,
+      "game": "Cal Poly Mustangs at CSU Northridge Matadors",
+      "home_team": "CSU Northridge Matadors",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-03T20:13:41+00:00",
+  "latest_capture": "2026-12-03T21:13:42+00:00",
   "looks": 233,
   "min_books": 3,
   "shop_edge": 0.02
