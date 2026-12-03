@@ -1,10 +1,10 @@
 {
  "as_of": "2026-12-03",
- "picks": 543,
+ "picks": 545,
  "comments_read": 1,
  "outcomes": {
   "lost": 330,
-  "pending": 4,
+  "pending": 6,
   "won": 209
  },
  "clv": {
@@ -11934,8 +11934,8 @@
    "tier": "mid_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.4875,
-   "clv": 0.0113
+   "closeProbability": 0.5,
+   "clv": 0.0238
   },
   {
    "date": "2026-12-03",
@@ -11958,6 +11958,50 @@
    "result": null,
    "closeProbability": 0.5,
    "clv": 0.0
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "evening",
+   "eventId": "e8132cfc495cfcf6534d1d94af28b6b6",
+   "home": "Portland St Vikings",
+   "away": "Eastern Washington Eagles",
+   "market": "alternate_spread",
+   "segment": "game",
+   "category": "ATS",
+   "selection": "away",
+   "line": 2.5,
+   "price": 146.0,
+   "betDownTo": 145.0,
+   "book": "fanduel",
+   "model": 0.4581437767490793,
+   "edge": 0.0543376662668813,
+   "tier": "low_major",
+   "outcome": "pending",
+   "result": null,
+   "closeProbability": 0.4101,
+   "clv": 0.0036
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "evening",
+   "eventId": "eb41220c264ba40ec26945ff469374f3",
+   "home": "Indiana Hoosiers",
+   "away": "Western Illinois Leathernecks",
+   "market": "spread_h1",
+   "segment": "h1",
+   "category": "ATS",
+   "selection": "away",
+   "line": 20.5,
+   "price": 105.0,
+   "betDownTo": 104.0,
+   "book": "bovada",
+   "model": 0.7493953969646217,
+   "edge": 0.02735501135068885,
+   "tier": "high_major",
+   "outcome": "pending",
+   "result": null,
+   "closeProbability": null,
+   "clv": null
   }
  ],
  "notes": [
