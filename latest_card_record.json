@@ -1,16 +1,16 @@
 {
  "as_of": "2026-12-03",
- "picks": 540,
+ "picks": 543,
  "comments_read": 1,
  "outcomes": {
-  "lost": 329,
-  "pending": 2,
+  "lost": 330,
+  "pending": 4,
   "won": 209
  },
  "clv": {
-  "picks": 301,
+  "picks": 302,
   "mean": -0.0003,
-  "beatClosePct": 51.2
+  "beatClosePct": 51.0
  },
  "rows": [
   {
@@ -11778,8 +11778,8 @@
    "model": 0.6746358291832069,
    "edge": 0.0214893172050723,
    "tier": "mid_major",
-   "outcome": "pending",
-   "result": null,
+   "outcome": "lost",
+   "result": "loss",
    "closeProbability": 0.5427,
    "clv": -0.0128
   },
@@ -11892,6 +11892,72 @@
    "result": "loss",
    "closeProbability": 0.4751,
    "clv": 0.01
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "morning",
+   "eventId": "480582e9f9baea8b1243628ffd2dc426",
+   "home": "N Colorado Bears",
+   "away": "Idaho Vandals",
+   "market": "total_points_h1",
+   "segment": "h1",
+   "category": "Totals",
+   "selection": "over",
+   "line": 70.5,
+   "price": 110.0,
+   "betDownTo": 110.0,
+   "book": "bovada",
+   "model": 0.5026122009140432,
+   "edge": 0.05070465248475409,
+   "tier": "low_major",
+   "outcome": "pending",
+   "result": null,
+   "closeProbability": null,
+   "clv": null
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "morning",
+   "eventId": "0d94905509f29660a9414b272d0c3dea",
+   "home": "Arkansas St Red Wolves",
+   "away": "Missouri St Bears",
+   "market": "total_points",
+   "segment": "game",
+   "category": "Totals",
+   "selection": "under",
+   "line": 158.5,
+   "price": 110.0,
+   "betDownTo": 106.0,
+   "book": "hardrockbet",
+   "model": 0.5433573616704569,
+   "edge": 0.04086894401824037,
+   "tier": "mid_major",
+   "outcome": "pending",
+   "result": null,
+   "closeProbability": 0.4875,
+   "clv": 0.0113
+  },
+  {
+   "date": "2026-12-03",
+   "slot": "morning",
+   "eventId": "eb41220c264ba40ec26945ff469374f3",
+   "home": "Indiana Hoosiers",
+   "away": "Western Illinois Leathernecks",
+   "market": "total_points",
+   "segment": "game",
+   "category": "Totals",
+   "selection": "under",
+   "line": 143.5,
+   "price": 100.0,
+   "betDownTo": -101.0,
+   "book": "hardrockbet",
+   "model": 0.5873884753783617,
+   "edge": 0.028530994813936728,
+   "tier": "high_major",
+   "outcome": "pending",
+   "result": null,
+   "closeProbability": 0.5,
+   "clv": 0.0
   }
  ],
  "notes": [
