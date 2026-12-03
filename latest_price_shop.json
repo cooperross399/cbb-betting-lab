@@ -1,24 +1,8 @@
 {
   "alert_edge": 0.03,
-  "alerts": [
-    {
-      "american": 110,
-      "away_team": "Missouri St Bears",
-      "book": "hardrockbet",
-      "books": 4,
-      "commence": "2026-12-04T01:00:00+00:00",
-      "edge": 0.0403,
-      "event_id": "0d94905509f29660a9414b272d0c3dea",
-      "fair_american": 102,
-      "game": "Missouri St Bears at Arkansas St Red Wolves",
-      "home_team": "Arkansas St Red Wolves",
-      "line": 158.5,
-      "market": "total_points",
-      "selection": "under"
-    }
-  ],
-  "as_of": "2026-12-03T14:16+00:00",
-  "captures": 446,
+  "alerts": [],
+  "as_of": "2026-12-03T16:16+00:00",
+  "captures": 447,
   "cells": [
     {
       "beat_close": 0.6538461538461539,
@@ -66,24 +50,8 @@
     }
   ],
   "correction_factor": 1.8883960023445396,
-  "current": [
-    {
-      "american": 110,
-      "away_team": "Missouri St Bears",
-      "book": "hardrockbet",
-      "books": 4,
-      "commence": "2026-12-04T01:00:00+00:00",
-      "edge": 0.0403,
-      "event_id": "0d94905509f29660a9414b272d0c3dea",
-      "fair_american": 102,
-      "game": "Missouri St Bears at Arkansas St Red Wolves",
-      "home_team": "Arkansas St Red Wolves",
-      "line": 158.5,
-      "market": "total_points",
-      "selection": "under"
-    }
-  ],
-  "latest_capture": "2026-12-03T14:13:26+00:00",
+  "current": [],
+  "latest_capture": "2026-12-03T16:13:30+00:00",
   "looks": 233,
   "min_books": 3,
   "shop_edge": 0.02
