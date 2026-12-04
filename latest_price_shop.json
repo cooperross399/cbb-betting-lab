@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-04T22:17+00:00",
-  "captures": 469,
+  "as_of": "2026-12-04T22:45+00:00",
+  "captures": 470,
   "cells": [
     {
       "beat_close": 0.6538461538461539,
@@ -50,8 +50,54 @@
     }
   ],
   "correction_factor": 1.8900513765805054,
-  "current": [],
-  "latest_capture": "2026-12-04T22:13:39+00:00",
+  "current": [
+    {
+      "american": 130,
+      "away_team": "Brown Bears",
+      "book": "hardrockbet",
+      "books": 17,
+      "commence": "2026-12-04T23:00:00+00:00",
+      "edge": 0.0219,
+      "event_id": "479a978794881ed9a166807143997ea7",
+      "fair_american": 125,
+      "game": "Brown Bears at Bryant Bulldogs",
+      "home_team": "Bryant Bulldogs",
+      "line": null,
+      "market": "moneyline",
+      "selection": "away"
+    },
+    {
+      "american": -110,
+      "away_team": "TCU Horned Frogs",
+      "book": "betmgm",
+      "books": 9,
+      "commence": "2026-12-05T19:00:00+00:00",
+      "edge": 0.0284,
+      "event_id": "8d8ed409a15127a371f18be12c576bf8",
+      "fair_american": -117,
+      "game": "TCU Horned Frogs at Notre Dame Fighting Irish",
+      "home_team": "Notre Dame Fighting Irish",
+      "line": 1.5,
+      "market": "spread",
+      "selection": "away"
+    },
+    {
+      "american": 105,
+      "away_team": "TCU Horned Frogs",
+      "book": "betmgm",
+      "books": 11,
+      "commence": "2026-12-05T19:00:00+00:00",
+      "edge": 0.025,
+      "event_id": "8d8ed409a15127a371f18be12c576bf8",
+      "fair_american": 100,
+      "game": "TCU Horned Frogs at Notre Dame Fighting Irish",
+      "home_team": "Notre Dame Fighting Irish",
+      "line": null,
+      "market": "moneyline",
+      "selection": "away"
+    }
+  ],
+  "latest_capture": "2026-12-04T22:42:30+00:00",
   "looks": 236,
   "min_books": 3,
   "shop_edge": 0.02

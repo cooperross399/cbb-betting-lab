@@ -1,14 +1,20 @@
 # CBB price shop
 
-As of 2026-12-04T22:17+00:00. Every main-market side where one book's price beats the market's fair price (the median of 3+ books' own no-vig quotes) by at least 2%. No model is read: this is a slow book, not an opinion about the game. Advice only; the card does not read it.
+As of 2026-12-04T22:45+00:00. Every main-market side where one book's price beats the market's fair price (the median of 3+ books' own no-vig quotes) by at least 2%. No model is read: this is a slow book, not an opinion about the game. Advice only; the card does not read it.
 
 ## Right now
 
-Nothing clears the bar in the capture of 2026-12-04T22:13:39+00:00.
+From the capture of 2026-12-04T22:42:30+00:00.
+
+| Tip (UTC) | Game | Side | Book | Price | Fair | Edge |
+|:---|:---|:---|:---|---:|---:|---:|
+| 2026-12-04 23:00 | Brown Bears at Bryant Bulldogs | away moneyline | hardrockbet | +130 | +125 | +2.2% |
+| 2026-12-05 19:00 | TCU Horned Frogs at Notre Dame Fighting Irish | away +1.5 | betmgm | -110 | -117 | +2.8% |
+| 2026-12-05 19:00 | TCU Horned Frogs at Notre Dame Fighting Irish | away moneyline | betmgm | +105 | +100 | +2.5% |
 
 ## Did the shops beat the close?
 
-Each side's first shop, graded against the fair price of the same side at the same line at the last capture before tip (469 capture(s) read). Per tier, clustered by game, corrected across 236 cumulative hypotheses (x1.8901); a tier needs 30 graded sides for an interval. Closing-line value is not a return.
+Each side's first shop, graded against the fair price of the same side at the same line at the last capture before tip (470 capture(s) read). Per tier, clustered by game, corrected across 236 cumulative hypotheses (x1.8901); a tier needs 30 graded sides for an interval. Closing-line value is not a return.
 
 | Tier | Shops | Graded | Games | Mean CLV | Corrected | Beat the close | Line gone at close |
 |:---|---:|---:|---:|---:|:---|---:|---:|
