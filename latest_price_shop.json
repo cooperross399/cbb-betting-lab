@@ -1,8 +1,24 @@
 {
   "alert_edge": 0.03,
-  "alerts": [],
-  "as_of": "2026-12-04T02:16+00:00",
-  "captures": 457,
+  "alerts": [
+    {
+      "american": -178,
+      "away_team": "Hawai'i Rainbow Warriors",
+      "book": "fanduel",
+      "books": 14,
+      "commence": "2026-12-05T03:00:00+00:00",
+      "edge": 0.0391,
+      "event_id": "d1c0ca9a5a1ccc50b9529a5b15c2c630",
+      "fair_american": -199,
+      "game": "Hawai'i Rainbow Warriors at Loyola Marymount Lions",
+      "home_team": "Loyola Marymount Lions",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    }
+  ],
+  "as_of": "2026-12-04T03:16+00:00",
+  "captures": 458,
   "cells": [
     {
       "beat_close": 0.6538461538461539,
@@ -38,20 +54,36 @@
       "ungraded": 13
     },
     {
-      "beat_close": 0.6730769230769231,
-      "games": 43,
-      "graded": 52,
-      "high": 0.3811924148379895,
-      "low": -0.09297036468516937,
-      "mean": 0.14411102507641008,
-      "shops": 69,
+      "beat_close": 0.660377358490566,
+      "games": 44,
+      "graded": 53,
+      "high": 0.37400663369681186,
+      "low": -0.09143213913034501,
+      "mean": 0.14128724728323344,
+      "shops": 70,
       "tier": "unplaced",
       "ungraded": 17
     }
   ],
   "correction_factor": 1.8883960023445396,
-  "current": [],
-  "latest_capture": "2026-12-04T02:13:34+00:00",
+  "current": [
+    {
+      "american": -178,
+      "away_team": "Hawai'i Rainbow Warriors",
+      "book": "fanduel",
+      "books": 14,
+      "commence": "2026-12-05T03:00:00+00:00",
+      "edge": 0.0391,
+      "event_id": "d1c0ca9a5a1ccc50b9529a5b15c2c630",
+      "fair_american": -199,
+      "game": "Hawai'i Rainbow Warriors at Loyola Marymount Lions",
+      "home_team": "Loyola Marymount Lions",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    }
+  ],
+  "latest_capture": "2026-12-04T03:13:28+00:00",
   "looks": 233,
   "min_books": 3,
   "shop_edge": 0.02
