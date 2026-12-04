@@ -1,8 +1,24 @@
 {
   "alert_edge": 0.03,
-  "alerts": [],
-  "as_of": "2026-12-04T22:45+00:00",
-  "captures": 470,
+  "alerts": [
+    {
+      "american": -110,
+      "away_team": "Youngstown St Penguins",
+      "book": "betmgm",
+      "books": 12,
+      "commence": "2026-12-05T18:00:00+00:00",
+      "edge": 0.0439,
+      "event_id": "2b26f11ddd1b81783c66f5014d244e08",
+      "fair_american": -121,
+      "game": "Youngstown St Penguins at Robert Morris Colonials",
+      "home_team": "Robert Morris Colonials",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    }
+  ],
+  "as_of": "2026-12-04T23:17+00:00",
+  "captures": 471,
   "cells": [
     {
       "beat_close": 0.6538461538461539,
@@ -44,39 +60,54 @@
       "high": 0.4102102287263598,
       "low": -0.10378545039694029,
       "mean": 0.15321238916470978,
-      "shops": 64,
+      "shops": 65,
       "tier": "unplaced",
-      "ungraded": 16
+      "ungraded": 17
     }
   ],
   "correction_factor": 1.8900513765805054,
   "current": [
     {
-      "american": 130,
-      "away_team": "Brown Bears",
+      "american": -200,
+      "away_team": "Louisville Cardinals",
       "book": "hardrockbet",
-      "books": 17,
-      "commence": "2026-12-04T23:00:00+00:00",
-      "edge": 0.0219,
-      "event_id": "479a978794881ed9a166807143997ea7",
-      "fair_american": 125,
-      "game": "Brown Bears at Bryant Bulldogs",
-      "home_team": "Bryant Bulldogs",
+      "books": 14,
+      "commence": "2026-12-05T17:00:00+00:00",
+      "edge": 0.0237,
+      "event_id": "7761c18707dc6cc4962a54436157af8c",
+      "fair_american": -215,
+      "game": "Louisville Cardinals at Michigan Wolverines",
+      "home_team": "Michigan Wolverines",
       "line": null,
       "market": "moneyline",
       "selection": "away"
     },
     {
       "american": -110,
-      "away_team": "TCU Horned Frogs",
+      "away_team": "Youngstown St Penguins",
       "book": "betmgm",
-      "books": 9,
+      "books": 12,
+      "commence": "2026-12-05T18:00:00+00:00",
+      "edge": 0.0439,
+      "event_id": "2b26f11ddd1b81783c66f5014d244e08",
+      "fair_american": -121,
+      "game": "Youngstown St Penguins at Robert Morris Colonials",
+      "home_team": "Robert Morris Colonials",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    },
+    {
+      "american": -106,
+      "away_team": "Oakland Golden Grizzlies",
+      "book": "fanduel",
+      "books": 8,
       "commence": "2026-12-05T19:00:00+00:00",
-      "edge": 0.0284,
-      "event_id": "8d8ed409a15127a371f18be12c576bf8",
-      "fair_american": -117,
-      "game": "TCU Horned Frogs at Notre Dame Fighting Irish",
-      "home_team": "Notre Dame Fighting Irish",
+      "edge": 0.0267,
+      "event_id": "e80fe16e4a48552ca41d692f8d26ed4c",
+      "fair_american": -112,
+      "game": "Oakland Golden Grizzlies at IUPUI Jaguars",
+      "home_team": "IUPUI Jaguars",
       "line": 1.5,
       "market": "spread",
       "selection": "away"
@@ -87,7 +118,7 @@
       "book": "betmgm",
       "books": 11,
       "commence": "2026-12-05T19:00:00+00:00",
-      "edge": 0.025,
+      "edge": 0.0227,
       "event_id": "8d8ed409a15127a371f18be12c576bf8",
       "fair_american": 100,
       "game": "TCU Horned Frogs at Notre Dame Fighting Irish",
@@ -97,7 +128,7 @@
       "selection": "away"
     }
   ],
-  "latest_capture": "2026-12-04T22:42:30+00:00",
+  "latest_capture": "2026-12-04T23:13:39+00:00",
   "looks": 236,
   "min_books": 3,
   "shop_edge": 0.02
