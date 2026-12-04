@@ -8,9 +8,9 @@ Generated 2026-09-17T15:56:40Z.
 
 **110,682 graded bets** from 411,034 graded wagers offered, seasons 2021-2024, across 16,812 games and 513 slate days, at an edge threshold of 2% declared in advance.
 
-**Family correction: 233 cumulative hypotheses** in the experiment ledger, widening every 95% interval by x1.89. That is the ledger's cumulative count and never the day's — correcting today's findings across today's tests is a lie if more were tested last week.
+**Family correction: 236 cumulative hypotheses** in the experiment ledger, widening every 95% interval by x1.89. That is the ledger's cumulative count and never the day's — correcting today's findings across today's tests is a lie if more were tested last week.
 
-**The verdicts below are stated at the ledger's count as of this render, not the one this run was scored at.** The run itself was scored at 130 cumulative hypotheses (x1.8115), and `cbb_price_backtest.json` still records that — it is the measurement and it does not move. Every corrected interval and every verdict below is re-derived from that run's own point estimates and standard errors at 233 hypotheses (x1.8884), the ledger's cumulative count at render time. Nothing was re-measured to do it, and a wider correction can only ever retract a claim — never make one.
+**The verdicts below are stated at the ledger's count as of this render, not the one this run was scored at.** The run itself was scored at 130 cumulative hypotheses (x1.8115), and `cbb_price_backtest.json` still records that — it is the measurement and it does not move. Every corrected interval and every verdict below is re-derived from that run's own point estimates and standard errors at 236 hypotheses (x1.8901), the ledger's cumulative count at render time. Nothing was re-measured to do it, and a wider correction can only ever retract a claim — never make one.
 
 **Below 200 bets there is no number**, only the words *not enough evidence*. That floor was declared before any price was bought.
 
@@ -20,16 +20,16 @@ Generated 2026-09-17T15:56:40Z.
 
 | Tier | Market | Blind side | Bets | Clusters | ROI | 95% interval | Family-corrected | Could detect | Verdict |
 |:---|:---|:---|---:|---:|---:|:---|:---|---:|:---|
-| high_major | alternate_spread | always home | 3,825 | 51 days | -8.9% | -30.8% to +13.0% | -50.2% to +32.4% | ±41.3% | no demonstrated edge |
-| high_major | alternate_spread | always away | 3,824 | 51 days | -8.9% | -26.7% to +8.9% | -42.5% to +24.8% | ±33.6% | no demonstrated edge |
-| high_major | alternate_spread | always the favourite | 1,626 | 57 games | -14.8% | -32.4% to +2.8% | -48.1% to +18.4% | ±33.2% | no demonstrated edge |
-| high_major | alternate_spread | always the underdog | 1,592 | 56 games | -3.4% | -33.3% to +26.6% | -59.9% to +53.2% | ±56.6% | no demonstrated edge |
-| high_major | alternate_total_points | always over | 6,618 | 94 games | +20.5% | +0.3% to +40.7% | -17.6% to +58.6% | ±38.1% | no demonstrated edge |
-| high_major | alternate_total_points | always under | 6,618 | 94 games | -25.3% | -41.4% to -9.1% | -55.8% to +5.2% | ±30.5% | no demonstrated edge |
+| high_major | alternate_spread | always home | 3,825 | 51 days | -8.9% | -30.8% to +13.0% | -50.3% to +32.4% | ±41.3% | no demonstrated edge |
+| high_major | alternate_spread | always away | 3,824 | 51 days | -8.9% | -26.7% to +8.9% | -42.5% to +24.8% | ±33.7% | no demonstrated edge |
+| high_major | alternate_spread | always the favourite | 1,626 | 57 games | -14.8% | -32.4% to +2.8% | -48.1% to +18.5% | ±33.3% | no demonstrated edge |
+| high_major | alternate_spread | always the underdog | 1,592 | 56 games | -3.4% | -33.3% to +26.6% | -60.0% to +53.2% | ±56.6% | no demonstrated edge |
+| high_major | alternate_total_points | always over | 6,618 | 94 games | +20.5% | +0.3% to +40.7% | -17.6% to +58.7% | ±38.2% | no demonstrated edge |
+| high_major | alternate_total_points | always under | 6,618 | 94 games | -25.3% | -41.4% to -9.1% | -55.8% to +5.3% | ±30.5% | no demonstrated edge |
 | high_major | alternate_total_points | always the favourite | 6,645 | 94 games | -11.0% | -14.9% to -7.1% | -18.4% to -3.6% | ±7.4% | demonstrated deficit |
-| high_major | alternate_total_points | always the underdog | 6,591 | 94 games | +6.3% | -8.1% to +20.7% | -20.9% to +33.5% | ±27.2% | no demonstrated edge |
+| high_major | alternate_total_points | always the underdog | 6,591 | 94 games | +6.3% | -8.1% to +20.7% | -20.9% to +33.6% | ±27.2% | no demonstrated edge |
 | high_major | moneyline | always home | 3,950 | 448 days | +1.9% | -1.0% to +4.8% | -3.6% to +7.4% | ±5.5% | no demonstrated edge |
-| high_major | moneyline | always away | 3,950 | 3,950 games | -16.7% | -23.9% to -9.5% | -30.3% to -3.0% | ±13.6% | demonstrated deficit |
+| high_major | moneyline | always away | 3,950 | 3,950 games | -16.7% | -23.9% to -9.5% | -30.3% to -3.0% | ±13.7% | demonstrated deficit |
 | high_major | moneyline | always the favourite | 3,953 | 3,950 games | +0.2% | -1.6% to +2.1% | -3.3% to +3.8% | ±3.5% | no demonstrated edge |
 | high_major | moneyline | always the underdog | 3,947 | 3,947 games | -15.0% | -22.6% to -7.5% | -29.2% to -0.8% | ±14.2% | demonstrated deficit |
 | high_major | moneyline_h1 | always home | 76 | 76 games | — | — | — | — | not enough evidence (76 bets, below the 200 declared in advance) |
@@ -44,13 +44,13 @@ Generated 2026-09-17T15:56:40Z.
 | high_major | spread | always away | 9,047 | 3,971 games | -4.7% | -7.8% to -1.6% | -10.6% to +1.2% | ±5.9% | no demonstrated edge |
 | high_major | spread | always the favourite | 225 | 69 days | -7.5% | -18.6% to +3.7% | -28.5% to +13.6% | ±21.0% | no demonstrated edge |
 | high_major | spread | always the underdog | 109 | 47 days | — | — | — | — | not enough evidence (109 bets, below the 200 declared in advance) |
-| high_major | spread_h1 | always home | 306 | 77 games | +0.8% | -22.0% to +23.5% | -42.3% to +43.8% | ±43.0% | no demonstrated edge |
-| high_major | spread_h1 | always away | 306 | 77 games | -10.4% | -33.5% to +12.6% | -54.0% to +33.1% | ±43.6% | no demonstrated edge |
+| high_major | spread_h1 | always home | 306 | 77 games | +0.8% | -22.0% to +23.5% | -42.3% to +43.8% | ±43.1% | no demonstrated edge |
+| high_major | spread_h1 | always away | 306 | 77 games | -10.4% | -33.5% to +12.6% | -54.1% to +33.2% | ±43.6% | no demonstrated edge |
 | high_major | spread_h1 | always the favourite | 29 | 7 games | — | — | — | — | not enough evidence (29 bets, below the 200 declared in advance) |
 | high_major | spread_h1 | always the underdog | 25 | 5 games | — | — | — | — | not enough evidence (25 bets, below the 200 declared in advance) |
 | high_major | spread_h2 | always home | 110 | 72 games | — | — | — | — | not enough evidence (110 bets, below the 200 declared in advance) |
 | high_major | spread_h2 | always away | 110 | 72 games | — | — | — | — | not enough evidence (110 bets, below the 200 declared in advance) |
-| high_major | team_total | always over | 1,616 | 610 games | +2.3% | -4.1% to +8.7% | -9.8% to +14.4% | ±12.1% | no demonstrated edge |
+| high_major | team_total | always over | 1,616 | 610 games | +2.3% | -4.1% to +8.7% | -9.8% to +14.5% | ±12.1% | no demonstrated edge |
 | high_major | team_total | always under | 1,616 | 610 games | -13.1% | -19.6% to -6.5% | -25.5% to -0.7% | ±12.4% | demonstrated deficit |
 | high_major | team_total | always the favourite | 1,862 | 599 games | -7.5% | -10.5% to -4.5% | -13.2% to -1.9% | ±5.7% | demonstrated deficit |
 | high_major | team_total | always the underdog | 1,246 | 571 games | -2.2% | -7.1% to +2.7% | -11.4% to +7.0% | ±9.2% | no demonstrated edge |
@@ -58,8 +58,8 @@ Generated 2026-09-17T15:56:40Z.
 | high_major | total_points | always under | 14,394 | 513 days | -5.7% | -8.5% to -2.8% | -11.0% to -0.3% | ±5.3% | demonstrated deficit |
 | high_major | total_points | always the favourite | 20,449 | 4,891 games | -4.1% | -4.9% to -3.3% | -5.6% to -2.5% | ±1.5% | demonstrated deficit |
 | high_major | total_points | always the underdog | 8,339 | 4,532 games | -3.5% | -5.5% to -1.5% | -7.3% to +0.3% | ±3.8% | no demonstrated edge |
-| high_major | total_points_h1 | always over | 368 | 94 games | +1.7% | -19.0% to +22.4% | -37.5% to +40.8% | ±39.2% | no demonstrated edge |
-| high_major | total_points_h1 | always under | 368 | 94 games | -11.8% | -32.4% to +8.8% | -50.8% to +27.1% | ±38.9% | no demonstrated edge |
+| high_major | total_points_h1 | always over | 368 | 94 games | +1.7% | -19.0% to +22.4% | -37.5% to +40.9% | ±39.2% | no demonstrated edge |
+| high_major | total_points_h1 | always under | 368 | 94 games | -11.8% | -32.4% to +8.8% | -50.8% to +27.2% | ±39.0% | no demonstrated edge |
 | high_major | total_points_h1 | always the favourite | 448 | 61 days | -2.9% | -8.4% to +2.6% | -13.3% to +7.5% | ±10.4% | no demonstrated edge |
 | high_major | total_points_h1 | always the underdog | 288 | 60 days | -8.4% | -17.6% to +0.8% | -25.8% to +9.0% | ±17.4% | no demonstrated edge |
 | high_major | total_points_h2 | always over | 84 | 56 days | — | — | — | — | not enough evidence (84 bets, below the 200 declared in advance) |
@@ -74,18 +74,18 @@ Generated 2026-09-17T15:56:40Z.
 | mid_major | alternate_team_total | always under | 36 | 3 games | — | — | — | — | not enough evidence (36 bets, below the 200 declared in advance) |
 | mid_major | alternate_team_total | always the favourite | 24 | 2 games | — | — | — | — | not enough evidence (24 bets, below the 200 declared in advance) |
 | mid_major | alternate_team_total | always the underdog | 24 | 2 games | — | — | — | — | not enough evidence (24 bets, below the 200 declared in advance) |
-| mid_major | alternate_total_points | always over | 25,981 | 107 days | -14.7% | -23.1% to -6.3% | -30.6% to +1.1% | ±15.8% | no demonstrated edge |
-| mid_major | alternate_total_points | always under | 25,981 | 107 days | -6.2% | -15.0% to +2.5% | -22.7% to +10.3% | ±16.5% | no demonstrated edge |
+| mid_major | alternate_total_points | always over | 25,981 | 107 days | -14.7% | -23.1% to -6.3% | -30.6% to +1.2% | ±15.9% | no demonstrated edge |
+| mid_major | alternate_total_points | always under | 25,981 | 107 days | -6.2% | -15.0% to +2.5% | -22.8% to +10.3% | ±16.5% | no demonstrated edge |
 | mid_major | alternate_total_points | always the favourite | 26,138 | 352 games | -2.9% | -5.1% to -0.7% | -7.1% to +1.3% | ±4.2% | no demonstrated edge |
 | mid_major | alternate_total_points | always the underdog | 25,824 | 352 games | -18.1% | -25.1% to -11.1% | -31.4% to -4.9% | ±13.3% | demonstrated deficit |
 | mid_major | moneyline | always home | 8,113 | 478 days | +0.1% | -2.1% to +2.4% | -4.2% to +4.4% | ±4.3% | no demonstrated edge |
 | mid_major | moneyline | always away | 8,113 | 478 days | -9.8% | -13.7% to -5.9% | -17.2% to -2.4% | ±7.4% | demonstrated deficit |
 | mid_major | moneyline | always the favourite | 8,130 | 478 days | -0.5% | -1.9% to +0.9% | -3.1% to +2.2% | ±2.6% | no demonstrated edge |
-| mid_major | moneyline | always the underdog | 8,096 | 478 days | -9.2% | -13.6% to -4.9% | -17.5% to -1.0% | ±8.2% | demonstrated deficit |
-| mid_major | moneyline_h1 | always home | 304 | 304 games | -12.9% | -22.0% to -3.9% | -30.1% to +4.2% | ±17.1% | no demonstrated edge |
-| mid_major | moneyline_h1 | always away | 304 | 304 games | +18.4% | -0.5% to +37.4% | -17.4% to +54.3% | ±35.8% | no demonstrated edge |
-| mid_major | moneyline_h1 | always the favourite | 309 | 100 days | -6.4% | -14.9% to +2.1% | -22.5% to +9.6% | ±16.0% | no demonstrated edge |
-| mid_major | moneyline_h1 | always the underdog | 299 | 99 days | +12.2% | -7.7% to +32.2% | -25.5% to +49.9% | ±37.7% | no demonstrated edge |
+| mid_major | moneyline | always the underdog | 8,096 | 478 days | -9.2% | -13.6% to -4.9% | -17.5% to -1.0% | ±8.3% | demonstrated deficit |
+| mid_major | moneyline_h1 | always home | 304 | 304 games | -12.9% | -22.0% to -3.9% | -30.1% to +4.2% | ±17.2% | no demonstrated edge |
+| mid_major | moneyline_h1 | always away | 304 | 304 games | +18.4% | -0.5% to +37.4% | -17.4% to +54.3% | ±35.9% | no demonstrated edge |
+| mid_major | moneyline_h1 | always the favourite | 309 | 100 days | -6.4% | -14.9% to +2.1% | -22.5% to +9.6% | ±16.1% | no demonstrated edge |
+| mid_major | moneyline_h1 | always the underdog | 299 | 99 days | +12.2% | -7.7% to +32.2% | -25.5% to +50.0% | ±37.7% | no demonstrated edge |
 | mid_major | moneyline_h2 | always home | 185 | 185 games | — | — | — | — | not enough evidence (185 bets, below the 200 declared in advance) |
 | mid_major | moneyline_h2 | always away | 185 | 185 games | — | — | — | — | not enough evidence (185 bets, below the 200 declared in advance) |
 | mid_major | moneyline_h2 | always the favourite | 189 | 185 games | — | — | — | — | not enough evidence (189 bets, below the 200 declared in advance) |
@@ -94,46 +94,46 @@ Generated 2026-09-17T15:56:40Z.
 | mid_major | spread | always away | 19,239 | 478 days | -4.9% | -7.2% to -2.7% | -9.3% to -0.6% | ±4.3% | demonstrated deficit |
 | mid_major | spread | always the favourite | 698 | 151 days | -8.4% | -14.0% to -2.9% | -18.9% to +2.1% | ±10.5% | no demonstrated edge |
 | mid_major | spread | always the underdog | 332 | 121 days | +4.2% | -7.8% to +16.2% | -18.4% to +26.8% | ±22.6% | no demonstrated edge |
-| mid_major | spread_h1 | always home | 1,157 | 304 games | -15.4% | -27.0% to -3.8% | -37.3% to +6.5% | ±21.9% | no demonstrated edge |
-| mid_major | spread_h1 | always away | 1,157 | 304 games | +6.1% | -5.6% to +17.7% | -16.0% to +28.1% | ±22.0% | no demonstrated edge |
+| mid_major | spread_h1 | always home | 1,157 | 304 games | -15.4% | -27.0% to -3.8% | -37.4% to +6.5% | ±21.9% | no demonstrated edge |
+| mid_major | spread_h1 | always away | 1,157 | 304 games | +6.1% | -5.6% to +17.7% | -16.0% to +28.1% | ±22.1% | no demonstrated edge |
 | mid_major | spread_h1 | always the favourite | 120 | 35 games | — | — | — | — | not enough evidence (120 bets, below the 200 declared in advance) |
 | mid_major | spread_h1 | always the underdog | 100 | 32 games | — | — | — | — | not enough evidence (100 bets, below the 200 declared in advance) |
-| mid_major | spread_h2 | always home | 488 | 98 days | +2.6% | -9.4% to +14.7% | -20.1% to +25.4% | ±22.7% | no demonstrated edge |
-| mid_major | spread_h2 | always away | 488 | 98 days | -14.0% | -25.3% to -2.6% | -35.5% to +7.5% | ±21.5% | no demonstrated edge |
+| mid_major | spread_h2 | always home | 488 | 98 days | +2.6% | -9.4% to +14.7% | -20.1% to +25.4% | ±22.8% | no demonstrated edge |
+| mid_major | spread_h2 | always away | 488 | 98 days | -14.0% | -25.3% to -2.6% | -35.5% to +7.6% | ±21.5% | no demonstrated edge |
 | mid_major | spread_h2 | always the favourite | 4 | 2 games | — | — | — | — | not enough evidence (4 bets, below the 200 declared in advance) |
 | mid_major | spread_h2 | always the underdog | 4 | 2 games | — | — | — | — | not enough evidence (4 bets, below the 200 declared in advance) |
 | mid_major | team_total | always over | 6,528 | 2,522 games | -2.3% | -5.4% to +0.7% | -8.1% to +3.4% | ±5.7% | no demonstrated edge |
-| mid_major | team_total | always under | 6,528 | 2,522 games | -8.7% | -11.9% to -5.6% | -14.6% to -2.9% | ±5.9% | demonstrated deficit |
+| mid_major | team_total | always under | 6,528 | 2,522 games | -8.7% | -11.9% to -5.6% | -14.6% to -2.8% | ±5.9% | demonstrated deficit |
 | mid_major | team_total | always the favourite | 7,459 | 124 days | -4.6% | -6.4% to -2.8% | -7.9% to -1.2% | ±3.3% | demonstrated deficit |
-| mid_major | team_total | always the underdog | 5,025 | 124 days | -7.0% | -9.9% to -4.1% | -12.4% to -1.5% | ±5.4% | demonstrated deficit |
+| mid_major | team_total | always the underdog | 5,025 | 124 days | -7.0% | -9.9% to -4.1% | -12.4% to -1.5% | ±5.5% | demonstrated deficit |
 | mid_major | total_points | always over | 28,738 | 536 days | -2.5% | -4.5% to -0.4% | -6.4% to +1.4% | ±3.9% | no demonstrated edge |
 | mid_major | total_points | always under | 28,738 | 536 days | -5.3% | -7.4% to -3.2% | -9.2% to -1.4% | ±3.9% | demonstrated deficit |
 | mid_major | total_points | always the favourite | 40,829 | 9,313 games | -3.9% | -4.4% to -3.3% | -4.9% to -2.8% | ±1.0% | demonstrated deficit |
 | mid_major | total_points | always the underdog | 16,647 | 8,655 games | -4.0% | -5.3% to -2.6% | -6.6% to -1.3% | ±2.6% | demonstrated deficit |
-| mid_major | total_points_h1 | always over | 1,337 | 106 days | -14.3% | -24.9% to -3.6% | -34.3% to +5.8% | ±20.1% | no demonstrated edge |
-| mid_major | total_points_h1 | always under | 1,337 | 106 days | +3.2% | -7.7% to +14.1% | -17.4% to +23.7% | ±20.6% | no demonstrated edge |
+| mid_major | total_points_h1 | always over | 1,337 | 106 days | -14.3% | -24.9% to -3.6% | -34.4% to +5.9% | ±20.1% | no demonstrated edge |
+| mid_major | total_points_h1 | always under | 1,337 | 106 days | +3.2% | -7.7% to +14.1% | -17.4% to +23.8% | ±20.6% | no demonstrated edge |
 | mid_major | total_points_h1 | always the favourite | 1,615 | 106 days | -4.9% | -7.8% to -2.0% | -10.4% to +0.6% | ±5.5% | no demonstrated edge |
-| mid_major | total_points_h1 | always the underdog | 1,059 | 104 days | -6.5% | -12.8% to -0.2% | -18.3% to +5.3% | ±11.8% | no demonstrated edge |
+| mid_major | total_points_h1 | always the underdog | 1,059 | 104 days | -6.5% | -12.8% to -0.2% | -18.3% to +5.4% | ±11.8% | no demonstrated edge |
 | mid_major | total_points_h2 | always over | 388 | 331 games | -3.0% | -16.2% to +10.2% | -28.0% to +21.9% | ±24.9% | no demonstrated edge |
-| mid_major | total_points_h2 | always under | 388 | 331 games | -9.0% | -21.4% to +3.4% | -32.4% to +14.5% | ±23.5% | no demonstrated edge |
+| mid_major | total_points_h2 | always under | 388 | 331 games | -9.0% | -21.4% to +3.4% | -32.5% to +14.5% | ±23.5% | no demonstrated edge |
 | mid_major | total_points_h2 | always the favourite | 488 | 104 days | -9.7% | -16.3% to -3.0% | -22.3% to +2.9% | ±12.6% | no demonstrated edge |
 | mid_major | total_points_h2 | always the underdog | 288 | 95 days | +0.2% | -12.9% to +13.3% | -24.5% to +24.9% | ±24.7% | no demonstrated edge |
-| low_major | alternate_spread | always home | 6,182 | 151 games | -13.3% | -26.1% to -0.4% | -37.6% to +11.1% | ±24.3% | no demonstrated edge |
+| low_major | alternate_spread | always home | 6,182 | 151 games | -13.3% | -26.1% to -0.4% | -37.6% to +11.1% | ±24.4% | no demonstrated edge |
 | low_major | alternate_spread | always away | 6,182 | 151 games | -1.3% | -15.5% to +12.9% | -28.2% to +25.6% | ±26.9% | no demonstrated edge |
-| low_major | alternate_spread | always the favourite | 3,176 | 61 days | -5.9% | -19.3% to +7.5% | -31.2% to +19.5% | ±25.3% | no demonstrated edge |
-| low_major | alternate_spread | always the underdog | 3,084 | 61 days | -3.3% | -25.8% to +19.3% | -45.9% to +39.4% | ±42.6% | no demonstrated edge |
+| low_major | alternate_spread | always the favourite | 3,176 | 61 days | -5.9% | -19.3% to +7.5% | -31.3% to +19.5% | ±25.4% | no demonstrated edge |
+| low_major | alternate_spread | always the underdog | 3,084 | 61 days | -3.3% | -25.8% to +19.3% | -45.9% to +39.4% | ±42.7% | no demonstrated edge |
 | low_major | alternate_team_total | always over | 12 | 1 games | — | — | — | — | not enough evidence (12 bets, below the 200 declared in advance) |
 | low_major | alternate_team_total | always under | 12 | 1 games | — | — | — | — | not enough evidence (12 bets, below the 200 declared in advance) |
 | low_major | alternate_team_total | always the favourite | 6 | 1 games | — | — | — | — | not enough evidence (6 bets, below the 200 declared in advance) |
 | low_major | alternate_team_total | always the underdog | 6 | 1 games | — | — | — | — | not enough evidence (6 bets, below the 200 declared in advance) |
-| low_major | alternate_total_points | always over | 9,791 | 75 days | -14.6% | -28.5% to -0.7% | -40.8% to +11.6% | ±26.2% | no demonstrated edge |
+| low_major | alternate_total_points | always over | 9,791 | 75 days | -14.6% | -28.5% to -0.7% | -40.8% to +11.7% | ±26.2% | no demonstrated edge |
 | low_major | alternate_total_points | always under | 9,791 | 75 days | +3.0% | -12.0% to +18.0% | -25.3% to +31.3% | ±28.3% | no demonstrated edge |
-| low_major | alternate_total_points | always the favourite | 9,866 | 163 games | -7.5% | -10.9% to -4.1% | -13.9% to -1.1% | ±6.4% | demonstrated deficit |
+| low_major | alternate_total_points | always the favourite | 9,866 | 163 games | -7.5% | -10.9% to -4.1% | -13.9% to -1.0% | ±6.4% | demonstrated deficit |
 | low_major | alternate_total_points | always the underdog | 9,716 | 163 games | -4.1% | -14.0% to +5.8% | -22.8% to +14.6% | ±18.7% | no demonstrated edge |
 | low_major | moneyline | always home | 5,471 | 439 days | -2.8% | -5.8% to +0.1% | -8.4% to +2.7% | ±5.6% | no demonstrated edge |
 | low_major | moneyline | always away | 5,471 | 5,471 games | -6.0% | -9.8% to -2.2% | -13.1% to +1.1% | ±7.1% | no demonstrated edge |
-| low_major | moneyline | always the favourite | 5,493 | 5,471 games | -1.1% | -2.9% to +0.7% | -4.5% to +2.3% | ±3.4% | no demonstrated edge |
-| low_major | moneyline | always the underdog | 5,449 | 439 days | -7.8% | -12.1% to -3.4% | -16.0% to +0.5% | ±8.2% | no demonstrated edge |
+| low_major | moneyline | always the favourite | 5,493 | 5,471 games | -1.1% | -2.9% to +0.7% | -4.5% to +2.4% | ±3.4% | no demonstrated edge |
+| low_major | moneyline | always the underdog | 5,449 | 439 days | -7.8% | -12.1% to -3.4% | -16.0% to +0.5% | ±8.3% | no demonstrated edge |
 | low_major | moneyline_h1 | always home | 147 | 147 games | — | — | — | — | not enough evidence (147 bets, below the 200 declared in advance) |
 | low_major | moneyline_h1 | always away | 147 | 68 days | — | — | — | — | not enough evidence (147 bets, below the 200 declared in advance) |
 | low_major | moneyline_h1 | always the favourite | 149 | 147 games | — | — | — | — | not enough evidence (149 bets, below the 200 declared in advance) |
@@ -145,24 +145,24 @@ Generated 2026-09-17T15:56:40Z.
 | low_major | spread | always home | 12,711 | 439 days | -4.5% | -7.3% to -1.8% | -9.7% to +0.7% | ±5.2% | no demonstrated edge |
 | low_major | spread | always away | 12,711 | 439 days | -2.3% | -5.1% to +0.4% | -7.5% to +2.9% | ±5.2% | no demonstrated edge |
 | low_major | spread | always the favourite | 637 | 208 games | -5.4% | -11.2% to +0.5% | -16.4% to +5.7% | ±11.1% | no demonstrated edge |
-| low_major | spread | always the underdog | 293 | 152 games | -0.3% | -13.4% to +12.8% | -25.0% to +24.5% | ±24.8% | no demonstrated edge |
-| low_major | spread_h1 | always home | 593 | 68 days | -19.3% | -37.1% to -1.5% | -53.0% to +14.3% | ±33.6% | no demonstrated edge |
-| low_major | spread_h1 | always away | 593 | 68 days | +9.9% | -8.1% to +27.8% | -24.0% to +43.8% | ±33.9% | no demonstrated edge |
+| low_major | spread | always the underdog | 293 | 152 games | -0.3% | -13.4% to +12.8% | -25.1% to +24.5% | ±24.8% | no demonstrated edge |
+| low_major | spread_h1 | always home | 593 | 68 days | -19.3% | -37.1% to -1.5% | -53.0% to +14.3% | ±33.7% | no demonstrated edge |
+| low_major | spread_h1 | always away | 593 | 68 days | +9.9% | -8.1% to +27.8% | -24.1% to +43.8% | ±33.9% | no demonstrated edge |
 | low_major | spread_h1 | always the favourite | 101 | 17 days | — | — | — | — | not enough evidence (101 bets, below the 200 declared in advance) |
 | low_major | spread_h1 | always the underdog | 61 | 16 days | — | — | — | — | not enough evidence (61 bets, below the 200 declared in advance) |
-| low_major | spread_h2 | always home | 218 | 147 games | -11.5% | -27.5% to +4.5% | -41.7% to +18.7% | ±30.2% | no demonstrated edge |
+| low_major | spread_h2 | always home | 218 | 147 games | -11.5% | -27.5% to +4.5% | -41.7% to +18.8% | ±30.2% | no demonstrated edge |
 | low_major | spread_h2 | always away | 218 | 147 games | -0.9% | -16.5% to +14.6% | -30.3% to +28.4% | ±29.4% | no demonstrated edge |
 | low_major | spread_h2 | always the favourite | 8 | 4 games | — | — | — | — | not enough evidence (8 bets, below the 200 declared in advance) |
 | low_major | spread_h2 | always the underdog | 8 | 4 games | — | — | — | — | not enough evidence (8 bets, below the 200 declared in advance) |
 | low_major | team_total | always over | 2,995 | 1,278 games | -4.2% | -8.3% to +0.0% | -12.1% to +3.7% | ±7.9% | no demonstrated edge |
 | low_major | team_total | always under | 2,995 | 1,278 games | -6.8% | -11.0% to -2.6% | -14.8% to +1.1% | ±7.9% | no demonstrated edge |
-| low_major | team_total | always the favourite | 3,469 | 109 days | -6.7% | -9.0% to -4.3% | -11.2% to -2.2% | ±4.5% | demonstrated deficit |
+| low_major | team_total | always the favourite | 3,469 | 109 days | -6.7% | -9.0% to -4.3% | -11.2% to -2.1% | ±4.5% | demonstrated deficit |
 | low_major | team_total | always the underdog | 2,281 | 108 days | -3.7% | -7.5% to +0.0% | -10.9% to +3.4% | ±7.2% | no demonstrated edge |
 | low_major | total_points | always over | 17,945 | 466 days | -2.1% | -4.7% to +0.6% | -7.1% to +3.0% | ±5.1% | no demonstrated edge |
 | low_major | total_points | always under | 17,945 | 466 days | -5.7% | -8.4% to -3.0% | -10.8% to -0.6% | ±5.1% | demonstrated deficit |
 | low_major | total_points | always the favourite | 25,574 | 5,989 games | -4.1% | -4.8% to -3.4% | -5.4% to -2.8% | ±1.3% | demonstrated deficit |
 | low_major | total_points | always the underdog | 10,316 | 5,545 games | -3.3% | -5.1% to -1.6% | -6.7% to +0.0% | ±3.4% | no demonstrated edge |
-| low_major | total_points_h1 | always over | 652 | 75 days | -7.8% | -27.2% to +11.6% | -44.4% to +28.9% | ±36.6% | no demonstrated edge |
+| low_major | total_points_h1 | always over | 652 | 75 days | -7.8% | -27.2% to +11.6% | -44.5% to +28.9% | ±36.7% | no demonstrated edge |
 | low_major | total_points_h1 | always under | 652 | 75 days | -2.5% | -21.8% to +16.8% | -39.0% to +34.0% | ±36.5% | no demonstrated edge |
 | low_major | total_points_h1 | always the favourite | 769 | 159 games | -2.7% | -6.7% to +1.4% | -10.4% to +5.0% | ±7.7% | no demonstrated edge |
 | low_major | total_points_h1 | always the underdog | 535 | 152 games | -8.7% | -15.1% to -2.3% | -20.8% to +3.4% | ±12.1% | no demonstrated edge |
@@ -189,35 +189,35 @@ The tier of a team is **measured, not assigned by conference**: `conferences.tie
 
 | Tier | Market | Bets | Clusters | ROI | 95% interval | Family-corrected | Could detect | Verdict |
 |:---|:---|---:|---:|---:|:---|:---|---:|:---|
-| high_major | alternate_spread | 2,213 | 58 games | -4.5% | -29.1% to +20.1% | -51.0% to +42.0% | ±46.5% | no demonstrated edge |
-| high_major | alternate_total_points | 2,136 | 63 games | +0.3% | -29.7% to +30.3% | -56.4% to +57.0% | ±56.7% | no demonstrated edge |
-| high_major | moneyline | 2,827 | 392 days | -6.0% | -13.6% to +1.6% | -20.3% to +8.4% | ±14.3% | no demonstrated edge |
+| high_major | alternate_spread | 2,213 | 58 games | -4.5% | -29.1% to +20.1% | -51.1% to +42.1% | ±46.6% | no demonstrated edge |
+| high_major | alternate_total_points | 2,136 | 63 games | +0.3% | -29.7% to +30.3% | -56.5% to +57.0% | ±56.8% | no demonstrated edge |
+| high_major | moneyline | 2,827 | 392 days | -6.0% | -13.6% to +1.6% | -20.3% to +8.4% | ±14.4% | no demonstrated edge |
 | high_major | moneyline_h1 | 47 | 37 days | — | — | — | — | not enough evidence (47 bets, below the 200 declared in advance) |
-| high_major | spread | 6,410 | 2,956 games | -2.3% | -5.9% to +1.4% | -9.1% to +4.6% | ±6.9% | no demonstrated edge |
+| high_major | spread | 6,410 | 2,956 games | -2.3% | -5.9% to +1.4% | -9.2% to +4.6% | ±6.9% | no demonstrated edge |
 | high_major | spread_h1 | 189 | 57 games | — | — | — | — | not enough evidence (189 bets, below the 200 declared in advance) |
 | high_major | team_total | 983 | 513 games | -4.2% | -10.8% to +2.5% | -16.7% to +8.4% | ±12.6% | no demonstrated edge |
 | high_major | total_points | 7,346 | 442 days | -3.1% | -6.9% to +0.7% | -10.3% to +4.1% | ±7.2% | no demonstrated edge |
 | high_major | total_points_h1 | 181 | 57 games | — | — | — | — | not enough evidence (181 bets, below the 200 declared in advance) |
 | mid_major | alternate_spread | 8,349 | 89 days | -6.8% | -16.9% to +3.4% | -26.0% to +12.4% | ±19.2% | no demonstrated edge |
 | mid_major | alternate_team_total | 13 | 3 days | — | — | — | — | not enough evidence (13 bets, below the 200 declared in advance) |
-| mid_major | alternate_total_points | 7,598 | 231 games | -15.6% | -28.4% to -2.9% | -39.7% to +8.4% | ±24.0% | no demonstrated edge |
+| mid_major | alternate_total_points | 7,598 | 231 games | -15.6% | -28.4% to -2.9% | -39.7% to +8.4% | ±24.1% | no demonstrated edge |
 | mid_major | moneyline | 5,854 | 419 days | -7.8% | -12.2% to -3.3% | -16.1% to +0.6% | ±8.4% | no demonstrated edge |
 | mid_major | moneyline_h1 | 168 | 168 games | — | — | — | — | not enough evidence (168 bets, below the 200 declared in advance) |
-| mid_major | spread | 12,821 | 421 days | -2.5% | -5.3% to +0.3% | -7.8% to +2.7% | ±5.3% | no demonstrated edge |
-| mid_major | spread_h1 | 693 | 216 games | -15.2% | -29.2% to -1.1% | -41.7% to +11.4% | ±26.5% | no demonstrated edge |
+| mid_major | spread | 12,821 | 421 days | -2.5% | -5.3% to +0.3% | -7.8% to +2.8% | ±5.3% | no demonstrated edge |
+| mid_major | spread_h1 | 693 | 216 games | -15.2% | -29.2% to -1.1% | -41.7% to +11.4% | ±26.6% | no demonstrated edge |
 | mid_major | team_total | 3,768 | 116 days | -5.2% | -8.5% to -1.9% | -11.4% to +1.1% | ±6.3% | no demonstrated edge |
 | mid_major | total_points | 15,250 | 475 days | -0.2% | -2.8% to +2.5% | -5.2% to +4.8% | ±5.0% | no demonstrated edge |
-| mid_major | total_points_h1 | 607 | 207 games | -2.1% | -17.1% to +12.9% | -30.4% to +26.2% | ±28.3% | no demonstrated edge |
-| low_major | alternate_spread | 3,214 | 120 games | -4.4% | -22.2% to +13.5% | -38.0% to +29.3% | ±33.6% | no demonstrated edge |
+| mid_major | total_points_h1 | 607 | 207 games | -2.1% | -17.1% to +12.9% | -30.5% to +26.3% | ±28.4% | no demonstrated edge |
+| low_major | alternate_spread | 3,214 | 120 games | -4.4% | -22.2% to +13.5% | -38.0% to +29.3% | ±33.7% | no demonstrated edge |
 | low_major | alternate_team_total | 10 | 1 games | — | — | — | — | not enough evidence (10 bets, below the 200 declared in advance) |
-| low_major | alternate_total_points | 3,763 | 117 games | -10.0% | -30.1% to +10.0% | -47.9% to +27.9% | ±37.9% | no demonstrated edge |
+| low_major | alternate_total_points | 3,763 | 117 games | -10.0% | -30.1% to +10.0% | -48.0% to +27.9% | ±37.9% | no demonstrated edge |
 | low_major | moneyline | 4,226 | 380 days | -9.6% | -14.9% to -4.4% | -19.6% to +0.3% | ±9.9% | no demonstrated edge |
 | low_major | moneyline_h1 | 79 | 79 games | — | — | — | — | not enough evidence (79 bets, below the 200 declared in advance) |
 | low_major | spread | 8,690 | 380 days | -1.0% | -4.2% to +2.3% | -7.1% to +5.2% | ±6.1% | no demonstrated edge |
-| low_major | spread_h1 | 370 | 117 games | +5.2% | -15.3% to +25.8% | -33.5% to +44.0% | ±38.8% | no demonstrated edge |
-| low_major | team_total | 1,861 | 101 days | -4.9% | -10.0% to +0.3% | -14.6% to +4.8% | ±9.7% | no demonstrated edge |
+| low_major | spread_h1 | 370 | 117 games | +5.2% | -15.3% to +25.8% | -33.6% to +44.0% | ±38.8% | no demonstrated edge |
+| low_major | team_total | 1,861 | 101 days | -4.9% | -10.0% to +0.3% | -14.6% to +4.9% | ±9.7% | no demonstrated edge |
 | low_major | total_points | 10,688 | 4,240 games | -5.3% | -8.4% to -2.2% | -11.1% to +0.5% | ±5.8% | no demonstrated edge |
-| low_major | total_points_h1 | 321 | 106 games | -11.2% | -32.1% to +9.6% | -50.6% to +28.2% | ±39.4% | no demonstrated edge |
+| low_major | total_points_h1 | 321 | 106 games | -11.2% | -32.1% to +9.6% | -50.7% to +28.2% | ±39.5% | no demonstrated edge |
 | unplaced | moneyline | 1 | 1 games | — | — | — | — | not enough evidence (1 bets, below the 200 declared in advance) |
 | unplaced | spread | 3 | 2 games | — | — | — | — | not enough evidence (3 bets, below the 200 declared in advance) |
 | unplaced | total_points | 3 | 1 games | — | — | — | — | not enough evidence (3 bets, below the 200 declared in advance) |
@@ -246,12 +246,12 @@ The tier of a team is **measured, not assigned by conference**: `conferences.tie
 | alternate_spread | 13,776 | 425 games | -5.9% | -14.2% to +2.5% | -21.6% to +9.9% | no demonstrated edge |
 | alternate_team_total | 23 | 4 games | — | — | — | not enough evidence (23 bets, below the 200 declared in advance) |
 | alternate_total_points | 13,497 | 411 games | -11.6% | -21.8% to -1.3% | -31.0% to +7.8% | no demonstrated edge |
-| moneyline | 12,908 | 452 days | -8.0% | -11.1% to -4.8% | -13.9% to -2.0% | demonstrated deficit |
-| moneyline_h1 | 294 | 294 games | +1.6% | -17.7% to +20.8% | -34.8% to +37.9% | no demonstrated edge |
+| moneyline | 12,908 | 452 days | -8.0% | -11.1% to -4.8% | -14.0% to -2.0% | demonstrated deficit |
+| moneyline_h1 | 294 | 294 games | +1.6% | -17.7% to +20.8% | -34.8% to +38.0% | no demonstrated edge |
 | spread | 27,924 | 13,037 games | -2.0% | -3.7% to -0.2% | -5.3% to +1.3% | no demonstrated edge |
-| spread_h1 | 1,252 | 390 games | -10.7% | -21.4% to -0.1% | -30.9% to +9.4% | no demonstrated edge |
+| spread_h1 | 1,252 | 390 games | -10.7% | -21.4% to -0.1% | -30.9% to +9.5% | no demonstrated edge |
 | team_total | 6,612 | 121 days | -4.9% | -7.6% to -2.3% | -10.0% to +0.1% | no demonstrated edge |
-| total_points | 33,287 | 13,146 games | -2.5% | -4.2% to -0.7% | -5.8% to +0.8% | no demonstrated edge |
+| total_points | 33,287 | 13,146 games | -2.5% | -4.2% to -0.7% | -5.8% to +0.9% | no demonstrated edge |
 | total_points_h1 | 1,109 | 370 games | -5.1% | -16.2% to +6.1% | -26.2% to +16.0% | no demonstrated edge |
 | every market | 110,682 | 16,445 games | -4.8% | -6.9% to -2.7% | -8.8% to -0.8% | demonstrated deficit |
 

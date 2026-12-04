@@ -61,9 +61,19 @@ def test_first_half_totals_need_five_percent_since_decision_126():
     h1 = _wager(market="total_points_h1", segment="h1", selection="over", line=70.5, odds=(-110,))
     assert bars.threshold(h1, -110) == CB.HALF_TOTAL_EDGE
     # Other halves keep the card's bar.
-    assert bars.threshold(_wager(market="spread_h1", segment="h1", line=-3.5), -110) == 0.02
+    assert bars.threshold(_wager(market="moneyline_h1", segment="h1"), 150) == 0.02
     assert bars.threshold(_wager(market="total_points_h2", segment="h2", selection="over", line=70.5), -110) == 0.02
     assert CB.Bars(base=0.02, card_slot="morning", rules=CB.default_rules() - {"half_total"}).threshold(h1, -110) == 0.02
+    assert CB.Bars(base=0.02, on=False).threshold(h1, -110) == 0.02
+
+
+def test_first_half_spreads_need_five_percent_since_decision_128():
+    bars = CB.Bars(base=0.02, card_slot="morning")
+    h1 = _wager(market="spread_h1", segment="h1", line=-3.5, odds=(-110,))
+    assert bars.threshold(h1, -110) == CB.HALF_SPREAD_EDGE
+    assert bars.threshold(_wager(market="spread", line=-3.5, odds=(-110,)), -110) == 0.02
+    assert bars.threshold(_wager(market="spread_h2", segment="h2", line=-1.5), -110) == 0.02
+    assert CB.Bars(base=0.02, card_slot="morning", rules=CB.default_rules() - {"half_spread"}).threshold(h1, -110) == 0.02
     assert CB.Bars(base=0.02, on=False).threshold(h1, -110) == 0.02
 
 

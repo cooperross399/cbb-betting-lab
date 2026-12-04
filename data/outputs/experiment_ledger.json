@@ -3346,6 +3346,48 @@
       "predicted_direction": "higher",
       "stage": "discovery",
       "realised_direction": ""
+    },
+    {
+      "search": "half_spread_2026_12_04",
+      "name": "high-major: a 5% edge bar on first-half spreads (models/card_bars.py rule half_spread; the card's first-half spread picks claiming under 5% went 10-18 over its first 28 graded) raises the return of the card's team selections against the card-time price (forward ledger only)",
+      "tested_on": "2026-12-04",
+      "seasons": [
+        2027,
+        2028,
+        2029
+      ],
+      "outcome": "pending",
+      "predicted_direction": "higher",
+      "stage": "discovery",
+      "realised_direction": ""
+    },
+    {
+      "search": "half_spread_2026_12_04",
+      "name": "mid-major: a 5% edge bar on first-half spreads (models/card_bars.py rule half_spread; the card's first-half spread picks claiming under 5% went 10-18 over its first 28 graded) raises the return of the card's team selections against the card-time price (forward ledger only)",
+      "tested_on": "2026-12-04",
+      "seasons": [
+        2027,
+        2028,
+        2029
+      ],
+      "outcome": "pending",
+      "predicted_direction": "higher",
+      "stage": "discovery",
+      "realised_direction": ""
+    },
+    {
+      "search": "half_spread_2026_12_04",
+      "name": "low-major: a 5% edge bar on first-half spreads (models/card_bars.py rule half_spread; the card's first-half spread picks claiming under 5% went 10-18 over its first 28 graded) raises the return of the card's team selections against the card-time price (forward ledger only)",
+      "tested_on": "2026-12-04",
+      "seasons": [
+        2027,
+        2028,
+        2029
+      ],
+      "outcome": "pending",
+      "predicted_direction": "higher",
+      "stage": "discovery",
+      "realised_direction": ""
     }
   ]
 }
