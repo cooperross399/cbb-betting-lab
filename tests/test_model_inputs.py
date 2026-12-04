@@ -51,6 +51,18 @@ def test_a_stale_extra_table_is_left_out_not_averaged_in(tmp_path):
     assert read.source == "espn_bpi"
 
 
+def test_a_hand_copied_trank_table_counts_all_week_and_no_other_source_does(tmp_path):
+    """Decision 127: T-Rank arrives as Cooper's weekly hand copy, so it is read
+    for seven days after its date; every other source keeps two."""
+    _table(CF.second_opinion_path(tmp_path, 2027), as_of="2026-11-09", source="espn_bpi")
+    _table(CF.second_opinion_path(tmp_path, 2027, source="trank"), as_of="2026-11-03", source="trank")
+    _table(CF.second_opinion_path(tmp_path, 2027, source="kenpom"), as_of="2026-11-03", source="kenpom")
+    read, _ = CF.load_second_opinion(tmp_path, season=2027, day="2026-11-09")
+    assert read.source == "espn_bpi+trank"
+    assert CF.second_opinion_max_age("trank") == 7
+    assert CF.second_opinion_max_age("kenpom") == CF.SECOND_OPINION_MAX_AGE_DAYS == 2
+
+
 def test_kenpom_is_read_by_field_name_and_the_key_is_never_in_an_error(monkeypatch):
     payload = json.dumps([{"TeamName": "Duke", "AdjOE": 125.1, "AdjDE": 90.2, "AdjTempo": 70.1},
                           {"TeamName": "Bad", "AdjOE": 5.0, "AdjDE": 90.0, "AdjTempo": 70.0}]).encode()
