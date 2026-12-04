@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-03T23:16+00:00",
-  "captures": 454,
+  "as_of": "2026-12-04T00:17+00:00",
+  "captures": 455,
   "cells": [
     {
       "beat_close": 0.6538461538461539,
@@ -38,36 +38,20 @@
       "ungraded": 13
     },
     {
-      "beat_close": 0.6458333333333334,
-      "games": 39,
-      "graded": 48,
-      "high": 0.40998514087553173,
-      "low": -0.1035603625461122,
-      "mean": 0.15321238916470978,
-      "shops": 64,
+      "beat_close": 0.6530612244897959,
+      "games": 40,
+      "graded": 49,
+      "high": 0.40243410521132333,
+      "low": -0.10063024072536136,
+      "mean": 0.15090193224298099,
+      "shops": 65,
       "tier": "unplaced",
       "ungraded": 16
     }
   ],
   "correction_factor": 1.8883960023445396,
-  "current": [
-    {
-      "american": 105,
-      "away_team": "Northern Illinois Huskies",
-      "book": "hardrockbet",
-      "books": 18,
-      "commence": "2026-12-04T00:30:00+00:00",
-      "edge": 0.0272,
-      "event_id": "1da39d7e24c1d975b058e9c6517b9acb",
-      "fair_american": -100,
-      "game": "Northern Illinois Huskies at Green Bay Phoenix",
-      "home_team": "Green Bay Phoenix",
-      "line": -1.5,
-      "market": "spread",
-      "selection": "home"
-    }
-  ],
-  "latest_capture": "2026-12-03T23:13:29+00:00",
+  "current": [],
+  "latest_capture": "2026-12-04T00:13:31+00:00",
   "looks": 233,
   "min_books": 3,
   "shop_edge": 0.02
