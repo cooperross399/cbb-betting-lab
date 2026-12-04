@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-04T19:48+00:00",
-  "captures": 466,
+  "as_of": "2026-12-04T20:51+00:00",
+  "captures": 467,
   "cells": [
     {
       "beat_close": 0.6538461538461539,
@@ -50,8 +50,24 @@
     }
   ],
   "correction_factor": 1.8900513765805054,
-  "current": [],
-  "latest_capture": "2026-12-04T19:44:09+00:00",
+  "current": [
+    {
+      "american": -134,
+      "away_team": "Arizona Wildcats",
+      "book": "fanduel",
+      "books": 13,
+      "commence": "2026-12-05T17:00:00+00:00",
+      "edge": 0.0274,
+      "event_id": "7fa24002bf6357a0409a54840fbf19dd",
+      "fair_american": -143,
+      "game": "Arizona Wildcats at St. John's Red Storm",
+      "home_team": "St. John's Red Storm",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    }
+  ],
+  "latest_capture": "2026-12-04T20:48:56+00:00",
   "looks": 236,
   "min_books": 3,
   "shop_edge": 0.02
