@@ -53,6 +53,12 @@ its first 54 graded first-half game totals: 6-16 in high-major and 1-7 in
 low-major, against 13-11 in mid-major. A first-half total (`HALF_TOTAL_MARKETS`)
 now needs `HALF_TOTAL_EDGE`, the same 5% the full-game ladders need. Registered
 first as `half_total_2026_12_01`, one per tier. A higher bar, never a closure.
+
+**Decision 128 (the 72-hour review, 2026-12-04)** read the card's first-half
+spreads: the picks claiming under 5% went 10-18 over 28 graded, losing in every
+tier (7-11 high-major, 3-5 mid-major, 0-2 low-major). A first-half spread
+(`HALF_SPREAD_MARKETS`) now needs `HALF_SPREAD_EDGE`, 5%. Registered first as
+`half_spread_2026_12_04`, one per tier. A higher bar, never a closure.
 """
 
 from __future__ import annotations
@@ -73,6 +79,10 @@ HIGH_HOLD_EDGE = 0.05
 #: Decision 126: first-half game totals need the high-hold bar.
 HALF_TOTAL_MARKETS = frozenset({"total_points_h1"})
 HALF_TOTAL_EDGE = 0.05
+
+#: Decision 128: first-half spreads need the same bar.
+HALF_SPREAD_MARKETS = frozenset({"spread_h1"})
+HALF_SPREAD_EDGE = 0.05
 
 #: A price this short or shorter is a heavy favourite.
 HEAVY_FAVOURITE_ODDS = -150.0
@@ -105,6 +115,7 @@ RULES = (
     "rank",               # decision 120: big edges shrunk, moneylines first, for the slot
     "evening_size",       # decision 120: evening new games at half size
     "half_total",         # decision 126: 5% on first-half game totals
+    "half_spread",        # decision 128: 5% on first-half spreads
 )
 
 
@@ -188,6 +199,8 @@ class Bars:
             threshold = max(threshold, HIGH_HOLD_EDGE)
         if self._has("half_total") and str(wager.market) in HALF_TOTAL_MARKETS:
             threshold = max(threshold, HALF_TOTAL_EDGE)
+        if self._has("half_spread") and str(wager.market) in HALF_SPREAD_MARKETS:
+            threshold = max(threshold, HALF_SPREAD_EDGE)
         if self._has("evening_new_game") and self.card_slot == EVENING and self.morning is not None:
             if _game(wager.home_team, wager.away_team) not in self.morning.games:
                 threshold = max(threshold, EVENING_NEW_GAME_EDGE)

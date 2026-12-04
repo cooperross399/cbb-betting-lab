@@ -15,8 +15,8 @@
   },
   "claims": [
     {
-      "adjusted_high": 0.4202455762144964,
-      "adjusted_low": -0.5103896050877632,
+      "adjusted_high": 0.4206534751669138,
+      "adjusted_low": -0.5107975040401806,
       "bets": 2213,
       "cluster_unit": "game",
       "clusters": 58,
@@ -26,7 +26,7 @@
       "family": "team",
       "high": 0.20133689030231666,
       "is_futures": false,
-      "looks": 233,
+      "looks": 236,
       "low": -0.2914809191755835,
       "market": "alternate_spread",
       "measured": true,
@@ -42,8 +42,8 @@
       "verdict": "no demonstrated edge"
     },
     {
-      "adjusted_high": 0.5697932078083595,
-      "adjusted_low": -0.5642225328592271,
+      "adjusted_high": 0.570290248799219,
+      "adjusted_low": -0.5647195738500865,
       "bets": 2136,
       "cluster_unit": "game",
       "clusters": 63,
@@ -53,7 +53,7 @@
       "family": "team",
       "high": 0.3030443242706748,
       "is_futures": false,
-      "looks": 233,
+      "looks": 236,
       "low": -0.29747364932154235,
       "market": "alternate_total_points",
       "measured": true,
@@ -69,8 +69,8 @@
       "verdict": "no demonstrated edge"
     },
     {
-      "adjusted_high": -0.0032874899512252836,
-      "adjusted_low": -0.21817287441179756,
+      "adjusted_high": -0.003193305328752019,
+      "adjusted_low": -0.21826705903427085,
       "bets": 4393,
       "cluster_unit": "day",
       "clusters": 609,
@@ -80,7 +80,7 @@
       "family": "team",
       "high": -0.05383391037364349,
       "is_futures": false,
-      "looks": 233,
+      "looks": 236,
       "low": -0.16762645398937936,
       "market": "moneyline",
       "measured": true,
@@ -96,8 +96,8 @@
       "verdict": "demonstrated deficit"
     },
     {
-      "adjusted_high": 0.07405919718478404,
-      "adjusted_low": -0.8863582703312664,
+      "adjusted_high": 0.07448014976293071,
+      "adjusted_low": -0.886779222909413,
       "bets": 47,
       "cluster_unit": "day",
       "clusters": 37,
@@ -107,7 +107,7 @@
       "family": "team",
       "high": -0.1518550278145795,
       "is_futures": false,
-      "looks": 233,
+      "looks": 236,
       "low": -0.6604440453319028,
       "market": "moneyline_h1",
       "measured": true,
@@ -123,8 +123,8 @@
       "verdict": "not enough evidence (47 bets, below the 200 declared in advance)"
     },
     {
-      "adjusted_high": 0.02582536180951218,
-      "adjusted_low": -0.0831314054651612,
+      "adjusted_high": 0.025873117742366492,
+      "adjusted_low": -0.08317916139801552,
       "bets": 10908,
       "cluster_unit": "game",
       "clusters": 4711,
@@ -134,7 +134,7 @@
       "family": "team",
       "high": 0.0001960032546788476,
       "is_futures": false,
-      "looks": 233,
+      "looks": 236,
       "low": -0.05750204691032788,
       "market": "spread",
       "measured": true,
@@ -150,8 +150,8 @@
       "verdict": "no demonstrated edge"
     },
     {
-      "adjusted_high": 0.22166857724020828,
-      "adjusted_low": -0.7389841897276002,
+      "adjusted_high": 0.22208963295049716,
+      "adjusted_low": -0.739405245437889,
       "bets": 189,
       "cluster_unit": "game",
       "clusters": 57,
@@ -161,7 +161,7 @@
       "family": "team",
       "high": -0.004300996079114661,
       "is_futures": false,
-      "looks": 233,
+      "looks": 236,
       "low": -0.5130146164082772,
       "market": "spread_h1",
       "measured": true,
@@ -177,8 +177,8 @@
       "verdict": "not enough evidence (189 bets, below the 200 declared in advance)"
     },
     {
-      "adjusted_high": 0.019073253791188287,
-      "adjusted_low": -0.09294730519667568,
+      "adjusted_high": 0.0191223525890614,
+      "adjusted_low": -0.09299640399454878,
       "bets": 5570,
       "cluster_unit": "game",
       "clusters": 2312,
@@ -188,7 +188,7 @@
       "family": "team",
       "high": -0.007276785252969188,
       "is_futures": false,
-      "looks": 233,
+      "looks": 236,
       "low": -0.06659726615251821,
       "market": "team_total",
       "measured": true,
@@ -204,8 +204,8 @@
       "verdict": "no demonstrated edge"
     },
     {
-      "adjusted_high": 0.02339235250328038,
-      "adjusted_low": -0.08888401466213888,
+      "adjusted_high": 0.023441563422304447,
+      "adjusted_low": -0.08893322558116296,
       "bets": 12302,
       "cluster_unit": "day",
       "clusters": 688,
@@ -215,7 +215,7 @@
       "family": "team",
       "high": -0.0030178590264217098,
       "is_futures": false,
-      "looks": 233,
+      "looks": 236,
       "low": -0.06247380313243679,
       "market": "total_points",
       "measured": true,
@@ -231,8 +231,8 @@
       "verdict": "no demonstrated edge"
     },
     {
-      "adjusted_high": 0.4867916114655327,
-      "adjusted_low": -0.57097291830229,
+      "adjusted_high": 0.4872552314234552,
+      "adjusted_low": -0.5714365382602126,
       "bets": 181,
       "cluster_unit": "game",
       "clusters": 57,
@@ -242,7 +242,7 @@
       "family": "team",
       "high": 0.2379789210920933,
       "is_futures": false,
-      "looks": 233,
+      "looks": 236,
       "low": -0.3221602279288506,
       "market": "total_points_h1",
       "measured": true,
@@ -258,8 +258,8 @@
       "verdict": "not enough evidence (181 bets, below the 200 declared in advance)"
     },
     {
-      "adjusted_high": 0.12381795704779489,
-      "adjusted_low": -0.25955861501382793,
+      "adjusted_high": 0.12398599163886473,
+      "adjusted_low": -0.2597266496048978,
       "bets": 8349,
       "cluster_unit": "day",
       "clusters": 89,
@@ -269,7 +269,7 @@
       "family": "team",
       "high": 0.03363819242500418,
       "is_futures": false,
-      "looks": 233,
+      "looks": 236,
       "low": -0.16937885039103726,
       "market": "alternate_spread",
       "measured": true,
@@ -285,8 +285,8 @@
       "verdict": "no demonstrated edge"
     },
     {
-      "adjusted_high": -0.13421920308721702,
-      "adjusted_low": -1.2324878966033173,
+      "adjusted_high": -0.133737830086756,
+      "adjusted_low": -1.2329692696037784,
       "bets": 13,
       "cluster_unit": "day",
       "clusters": 3,
@@ -296,7 +296,7 @@
       "family": "team",
       "high": -0.39255948648341304,
       "is_futures": false,
-      "looks": 233,
+      "looks": 236,
       "low": -0.9741476132071214,
       "market": "alternate_team_total",
       "measured": true,
@@ -312,8 +312,8 @@
       "verdict": "not enough evidence (13 bets, below the 200 declared in advance)"
     },
     {
-      "adjusted_high": 0.08391239786995938,
-      "adjusted_low": -0.3967723074599603,
+      "adjusted_high": 0.08412308277816666,
+      "adjusted_low": -0.39698299236816753,
       "bets": 7598,
       "cluster_unit": "game",
       "clusters": 231,
@@ -323,7 +323,7 @@
       "family": "team",
       "high": -0.0291566750557071,
       "is_futures": false,
-      "looks": 233,
+      "looks": 236,
       "low": -0.2837032345342938,
       "market": "alternate_total_points",
       "measured": true,
@@ -339,8 +339,8 @@
       "verdict": "no demonstrated edge"
     },
     {
-      "adjusted_high": -0.011303107040776014,
-      "adjusted_low": -0.14943852498948468,
+      "adjusted_high": -0.011242562056656483,
+      "adjusted_low": -0.14949906997360418,
       "bets": 8873,
       "cluster_unit": "day",
       "clusters": 648,
@@ -350,7 +350,7 @@
       "family": "team",
       "high": -0.04379601449648528,
       "is_futures": false,
-      "looks": 233,
+      "looks": 236,
       "low": -0.1169456175337754,
       "market": "moneyline",
       "measured": true,
@@ -366,8 +366,8 @@
       "verdict": "demonstrated deficit"
     },
     {
-      "adjusted_high": 0.6004615452267236,
-      "adjusted_low": -0.45519949373462654,
+      "adjusted_high": 0.6009242432211167,
+      "adjusted_low": -0.45566219172901967,
       "bets": 168,
       "cluster_unit": "game",
       "clusters": 168,
@@ -377,7 +377,7 @@
       "family": "team",
       "high": 0.3521436485356258,
       "is_futures": false,
-      "looks": 233,
+      "looks": 236,
       "low": -0.20688159704352876,
       "market": "moneyline_h1",
       "measured": true,
@@ -393,8 +393,8 @@
       "verdict": "not enough evidence (168 bets, below the 200 declared in advance)"
     },
     {
-      "adjusted_high": 0.01232005857208945,
-      "adjusted_low": -0.07050689301696422,
+      "adjusted_high": 0.012356361763139919,
+      "adjusted_low": -0.07054319620801469,
       "bets": 19968,
       "cluster_unit": "day",
       "clusters": 650,
@@ -404,7 +404,7 @@
       "family": "team",
       "high": -0.00716291337519883,
       "is_futures": false,
-      "looks": 233,
+      "looks": 236,
       "low": -0.051023921069675945,
       "market": "spread",
       "measured": true,
@@ -420,8 +420,8 @@
       "verdict": "no demonstrated edge"
     },
     {
-      "adjusted_high": 0.1139011441271783,
-      "adjusted_low": -0.41706125502360936,
+      "adjusted_high": 0.11413386583245874,
+      "adjusted_low": -0.4172939767288898,
       "bets": 693,
       "cluster_unit": "game",
       "clusters": 216,
@@ -431,7 +431,7 @@
       "family": "team",
       "high": -0.01099450069921934,
       "is_futures": false,
-      "looks": 233,
+      "looks": 236,
       "low": -0.29216561019721177,
       "market": "spread_h1",
       "measured": true,
@@ -447,8 +447,8 @@
       "verdict": "no demonstrated edge"
     },
     {
-      "adjusted_high": -0.023226752542990496,
-      "adjusted_low": -0.10218481824878728,
+      "adjusted_high": -0.023192145091076595,
+      "adjusted_low": -0.1022194257007012,
       "bets": 11618,
       "cluster_unit": "day",
       "clusters": 345,
@@ -458,7 +458,7 @@
       "family": "team",
       "high": -0.04179966570283554,
       "is_futures": false,
-      "looks": 233,
+      "looks": 236,
       "low": -0.08361190508894224,
       "market": "team_total",
       "measured": true,
@@ -474,8 +474,8 @@
       "verdict": "demonstrated deficit"
     },
     {
-      "adjusted_high": 0.016556440775740647,
-      "adjusted_low": -0.06488811709996777,
+      "adjusted_high": 0.0165921380613205,
+      "adjusted_low": -0.06492381438554762,
       "bets": 23517,
       "cluster_unit": "day",
       "clusters": 728,
@@ -485,7 +485,7 @@
       "family": "team",
       "high": -0.0026013575726103882,
       "is_futures": false,
-      "looks": 233,
+      "looks": 236,
       "low": -0.045730318751616726,
       "market": "total_points",
       "measured": true,
@@ -501,8 +501,8 @@
       "verdict": "no demonstrated edge"
     },
     {
-      "adjusted_high": 0.26232764867440905,
-      "adjusted_low": -0.3043823400170592,
+      "adjusted_high": 0.26257603860781803,
+      "adjusted_low": -0.3046307299504682,
       "bets": 607,
       "cluster_unit": "game",
       "clusters": 207,
@@ -512,7 +512,7 @@
       "family": "team",
       "high": 0.12902327612300962,
       "is_futures": false,
-      "looks": 233,
+      "looks": 236,
       "low": -0.17107796746565979,
       "market": "total_points_h1",
       "measured": true,
@@ -528,8 +528,8 @@
       "verdict": "no demonstrated edge"
     },
     {
-      "adjusted_high": 0.2928129133174377,
-      "adjusted_low": -0.3799630801335248,
+      "adjusted_high": 0.29310779215766836,
+      "adjusted_low": -0.38025795897375547,
       "bets": 3214,
       "cluster_unit": "game",
       "clusters": 120,
@@ -539,7 +539,7 @@
       "family": "team",
       "high": 0.13455916190270611,
       "is_futures": false,
-      "looks": 233,
+      "looks": 236,
       "low": -0.22170932871879329,
       "market": "alternate_spread",
       "measured": true,
@@ -566,7 +566,7 @@
       "family": "team",
       "high": 0.0,
       "is_futures": false,
-      "looks": 233,
+      "looks": 236,
       "low": 0.0,
       "market": "alternate_team_total",
       "measured": true,
@@ -582,8 +582,8 @@
       "verdict": "not enough evidence (10 bets, below the 200 declared in advance)"
     },
     {
-      "adjusted_high": 0.27862145188778026,
-      "adjusted_low": -0.47946679195049763,
+      "adjusted_high": 0.2789537232296705,
+      "adjusted_low": -0.47979906329238786,
       "bets": 3763,
       "cluster_unit": "game",
       "clusters": 117,
@@ -593,7 +593,7 @@
       "family": "team",
       "high": 0.10030012404813332,
       "is_futures": false,
-      "looks": 233,
+      "looks": 236,
       "low": -0.3011454641108507,
       "market": "alternate_total_points",
       "measured": true,
@@ -609,8 +609,8 @@
       "verdict": "no demonstrated edge"
     },
     {
-      "adjusted_high": -0.025429924564331866,
-      "adjusted_low": -0.17024197617425785,
+      "adjusted_high": -0.0253664532005409,
+      "adjusted_low": -0.1703054475380488,
       "bets": 6967,
       "cluster_unit": "day",
       "clusters": 590,
@@ -620,7 +620,7 @@
       "family": "team",
       "high": -0.05949334335515839,
       "is_futures": false,
-      "looks": 233,
+      "looks": 236,
       "low": -0.13617855738343132,
       "market": "moneyline",
       "measured": true,
@@ -636,8 +636,8 @@
       "verdict": "demonstrated deficit"
     },
     {
-      "adjusted_high": 0.8394077398047993,
-      "adjusted_low": -0.5482684992984702,
+      "adjusted_high": 0.8400159606152706,
+      "adjusted_low": -0.5488767201089415,
       "bets": 79,
       "cluster_unit": "game",
       "clusters": 79,
@@ -647,7 +647,7 @@
       "family": "team",
       "high": 0.5129915586020064,
       "is_futures": false,
-      "looks": 233,
+      "looks": 236,
       "low": -0.22185231809567726,
       "market": "moneyline_h1",
       "measured": true,
@@ -663,8 +663,8 @@
       "verdict": "not enough evidence (79 bets, below the 200 declared in advance)"
     },
     {
-      "adjusted_high": 0.0390492554786425,
-      "adjusted_low": -0.05337095398936644,
+      "adjusted_high": 0.039089763410624444,
+      "adjusted_low": -0.05341146192134839,
       "bets": 14596,
       "cluster_unit": "day",
       "clusters": 589,
@@ -674,7 +674,7 @@
       "family": "team",
       "high": 0.0173097091850458,
       "is_futures": false,
-      "looks": 233,
+      "looks": 236,
       "low": -0.03163140769576975,
       "market": "spread",
       "measured": true,
@@ -690,8 +690,8 @@
       "verdict": "no demonstrated edge"
     },
     {
-      "adjusted_high": 0.4399622451529001,
-      "adjusted_low": -0.3351945553622337,
+      "adjusted_high": 0.44030199767165495,
+      "adjusted_low": -0.33553430788098854,
       "bets": 370,
       "cluster_unit": "game",
       "clusters": 117,
@@ -701,7 +701,7 @@
       "family": "team",
       "high": 0.2576259656032613,
       "is_futures": false,
-      "looks": 233,
+      "looks": 236,
       "low": -0.15285827581259492,
       "market": "spread_h1",
       "measured": true,
@@ -717,8 +717,8 @@
       "verdict": "no demonstrated edge"
     },
     {
-      "adjusted_high": 0.0150755988541946,
-      "adjusted_low": -0.09115119840960076,
+      "adjusted_high": 0.0151221582366391,
+      "adjusted_low": -0.09119775779204525,
       "bets": 9042,
       "cluster_unit": "day",
       "clusters": 313,
@@ -728,7 +728,7 @@
       "family": "team",
       "high": -0.009911602430348661,
       "is_futures": false,
-      "looks": 233,
+      "looks": 236,
       "low": -0.0661639971250575,
       "market": "team_total",
       "measured": true,
@@ -744,8 +744,8 @@
       "verdict": "no demonstrated edge"
     },
     {
-      "adjusted_high": -0.007212876954634309,
-      "adjusted_low": -0.09693607735435514,
+      "adjusted_high": -0.007173551126226051,
+      "adjusted_low": -0.0969754031827634,
       "bets": 17978,
       "cluster_unit": "game",
       "clusters": 7137,
@@ -755,7 +755,7 @@
       "family": "team",
       "high": -0.028318019216560915,
       "is_futures": false,
-      "looks": 233,
+      "looks": 236,
       "low": -0.07583093509242853,
       "market": "total_points",
       "measured": true,
@@ -771,8 +771,8 @@
       "verdict": "demonstrated deficit"
     },
     {
-      "adjusted_high": 0.281851027589167,
-      "adjusted_low": -0.5064864828592687,
+      "adjusted_high": 0.28219655723507325,
+      "adjusted_low": -0.5068320125051748,
       "bets": 321,
       "cluster_unit": "game",
       "clusters": 106,
@@ -782,7 +782,7 @@
       "family": "team",
       "high": 0.09641431518586034,
       "is_futures": false,
-      "looks": 233,
+      "looks": 236,
       "low": -0.32104977045596195,
       "market": "total_points_h1",
       "measured": true,
@@ -809,7 +809,7 @@
       "family": "team",
       "high": 0.0,
       "is_futures": false,
-      "looks": 233,
+      "looks": 236,
       "low": 0.0,
       "market": "moneyline",
       "measured": true,
@@ -825,8 +825,8 @@
       "verdict": "not enough evidence (1 bets, below the 200 declared in advance)"
     },
     {
-      "adjusted_high": 2.8100705179181085,
-      "adjusted_low": -3.5261199006341575,
+      "adjusted_high": 2.8128476807483684,
+      "adjusted_low": -3.5288970634644174,
       "bets": 3,
       "cluster_unit": "game",
       "clusters": 2,
@@ -836,7 +836,7 @@
       "family": "team",
       "high": 1.3196399538449846,
       "is_futures": false,
-      "looks": 233,
+      "looks": 236,
       "low": -2.035689336561034,
       "market": "spread",
       "measured": true,
@@ -863,7 +863,7 @@
       "family": "team",
       "high": 0.0,
       "is_futures": false,
-      "looks": 233,
+      "looks": 236,
       "low": 0.0,
       "market": "total_points",
       "measured": true,
@@ -884,12 +884,12 @@
     "applied": true,
     "budget_declared_on": "2026-09-01",
     "budget_per_week": 6,
-    "discovery": 192,
+    "discovery": 195,
     "error": "",
-    "factor": 1.8883960023445396,
+    "factor": 1.8900513765805054,
     "holdout": 41,
-    "hypotheses": 233,
-    "looks": 233,
+    "hypotheses": 236,
+    "looks": 236,
     "reversals": 0,
     "source": "data/outputs/experiment_ledger.json"
   },
@@ -951,23 +951,23 @@
   ],
   "detection": [
     {
-      "bets": 8255,
+      "bets": 8267,
       "edge": 0.05
     },
     {
-      "bets": 3225,
+      "bets": 3230,
       "edge": 0.08
     },
     {
-      "bets": 2064,
+      "bets": 2067,
       "edge": 0.1
     },
     {
-      "bets": 918,
+      "bets": 919,
       "edge": 0.15
     }
   ],
-  "detection_looks": 233,
+  "detection_looks": 236,
   "detection_power": 0.8,
   "evidence_inputs": [
     {
@@ -1096,7 +1096,7 @@
       "title": "First team basket scorer"
     }
   ],
-  "generated_at": "2026-12-01T18:17:05+00:00",
+  "generated_at": "2026-12-04T18:15:57+00:00",
   "headline": "**The only result that survives is a loss.** 32 market-and-tier cell(s) across 10 market(s) are measured against real prices. None excludes zero on the winning side; 5 exclude(s) it on the **losing** side after correcting for everything this lab has ever tested, which is a **demonstrated deficit**: `moneyline` / high_major (historical price backtest, bets) at -11.1% over 4,393 bets across 609 days; `moneyline` / mid_major (historical price backtest, bets) at -8.0% over 8,873 bets across 648 days; `team_total` / mid_major (historical price backtest, bets) at -6.3% over 11,618 bets across 345 days; `moneyline` / low_major (historical price backtest, bets) at -9.8% over 6,967 bets across 590 days; `total_points` / low_major (historical price backtest, bets) at -5.2% over 17,978 bets across 7,137 games. A demonstrated deficit is a finding, not a null result, and it is the finding this lab has.",
   "minimum_bets": 200,
   "no_demonstrated_edge_phrase": "no demonstrated edge",
@@ -1146,8 +1146,8 @@
   },
   "pooled": [
     {
-      "adjusted_high": 0.09909510128471773,
-      "adjusted_low": -0.21617466904036914,
+      "adjusted_high": 0.09923328455097306,
+      "adjusted_low": -0.21631285230662445,
       "bets": 13776,
       "cluster_unit": "game",
       "clusters": 425,
@@ -1159,8 +1159,8 @@
       "verdict": "no demonstrated edge"
     },
     {
-      "adjusted_high": 2.387803628776578,
-      "adjusted_low": -2.1381917286376644,
+      "adjusted_high": 2.3897873800918377,
+      "adjusted_low": -2.1401754799529242,
       "bets": 23,
       "cluster_unit": "game",
       "clusters": 4,
@@ -1172,8 +1172,8 @@
       "verdict": "not enough evidence (23 bets, below the 200 declared in advance)"
     },
     {
-      "adjusted_high": 0.07828557095785552,
-      "adjusted_low": -0.3095215230975521,
+      "adjusted_high": 0.07845554745410604,
+      "adjusted_low": -0.30969149959380265,
       "bets": 13497,
       "cluster_unit": "game",
       "clusters": 411,
@@ -1185,8 +1185,8 @@
       "verdict": "no demonstrated edge"
     },
     {
-      "adjusted_high": -0.04591958304227717,
-      "adjusted_low": -0.14012282152908867,
+      "adjusted_high": -0.04587829360570189,
+      "adjusted_low": -0.14016411096566395,
       "bets": 20234,
       "cluster_unit": "day",
       "clusters": 694,
@@ -1198,8 +1198,8 @@
       "verdict": "demonstrated deficit"
     },
     {
-      "adjusted_high": 0.37945332179236824,
-      "adjusted_low": -0.34807247753118586,
+      "adjusted_high": 0.3797721975638445,
+      "adjusted_low": -0.34839135330266213,
       "bets": 294,
       "cluster_unit": "game",
       "clusters": 294,
@@ -1211,8 +1211,8 @@
       "verdict": "no demonstrated edge"
     },
     {
-      "adjusted_high": 0.004313826925085636,
-      "adjusted_low": -0.04825350133963767,
+      "adjusted_high": 0.004336867272755018,
+      "adjusted_low": -0.04827654168730705,
       "bets": 45475,
       "cluster_unit": "game",
       "clusters": 20550,
@@ -1224,8 +1224,8 @@
       "verdict": "no demonstrated edge"
     },
     {
-      "adjusted_high": 0.09433146419559003,
-      "adjusted_low": -0.3092664181802524,
+      "adjusted_high": 0.09450836182070306,
+      "adjusted_low": -0.30944331580536544,
       "bets": 1252,
       "cluster_unit": "game",
       "clusters": 390,
@@ -1237,8 +1237,8 @@
       "verdict": "no demonstrated edge"
     },
     {
-      "adjusted_high": -0.019936578509840937,
-      "adjusted_low": -0.07752379766123879,
+      "adjusted_high": -0.01991133793562192,
+      "adjusted_low": -0.0775490382354578,
       "bets": 26230,
       "cluster_unit": "day",
       "clusters": 365,
@@ -1250,8 +1250,8 @@
       "verdict": "demonstrated deficit"
     },
     {
-      "adjusted_high": -0.00943023296917201,
-      "adjusted_low": -0.061586204959492276,
+      "adjusted_high": -0.00940737291964391,
+      "adjusted_low": -0.06160906500902037,
       "bets": 53800,
       "cluster_unit": "game",
       "clusters": 21189,
@@ -1263,8 +1263,8 @@
       "verdict": "demonstrated deficit"
     },
     {
-      "adjusted_high": 0.15984824668242736,
-      "adjusted_low": -0.26162642100537087,
+      "adjusted_high": 0.16003297973236405,
+      "adjusted_low": -0.2618111540553076,
       "bets": 1109,
       "cluster_unit": "game",
       "clusters": 370,
@@ -1276,8 +1276,8 @@
       "verdict": "no demonstrated edge"
     },
     {
-      "adjusted_high": -0.021944135832108864,
-      "adjusted_low": -0.07618604814453539,
+      "adjusted_high": -0.02192036151145789,
+      "adjusted_low": -0.07620982246518637,
       "bets": 175690,
       "cluster_unit": "game",
       "clusters": 26086,

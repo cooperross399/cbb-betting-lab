@@ -12,9 +12,9 @@ Generated 2026-09-18T00:22:10Z.
 
 **The discovery record does not name the model that priced it.** The agreement between the two runs on that one point is asserted by the operator who passed `--model`, not verified by this report, and it is said here rather than left implicit.
 
-**Family correction: 233 cumulative hypotheses** in the experiment ledger, widening every 95% interval by x1.89. That is the ledger's **cumulative** count and never the day's — a search that runs every week is not twelve tests, it is twelve tests a week, forever. 32 of them are this run's own holdout looks: putting a discovery finding to the holdout **is** a second look and is counted as one.
+**Family correction: 236 cumulative hypotheses** in the experiment ledger, widening every 95% interval by x1.89. That is the ledger's **cumulative** count and never the day's — a search that runs every week is not twelve tests, it is twelve tests a week, forever. 32 of them are this run's own holdout looks: putting a discovery finding to the holdout **is** a second look and is counted as one.
 
-**The verdicts below are stated at the ledger's count as of this render, not the one this run was scored at.** The run itself was scored at 133 cumulative hypotheses (x1.8145), and `cbb_replication.json` still records that — it is the measurement and it does not move. Every corrected interval and every verdict below is re-derived from that run's own point estimates and standard errors at 233 hypotheses (x1.8884), the ledger's cumulative count at render time. Nothing was re-measured to do it, and a wider correction can only ever retract a claim — never make one.
+**The verdicts below are stated at the ledger's count as of this render, not the one this run was scored at.** The run itself was scored at 133 cumulative hypotheses (x1.8145), and `cbb_replication.json` still records that — it is the measurement and it does not move. Every corrected interval and every verdict below is re-derived from that run's own point estimates and standard errors at 236 hypotheses (x1.8901), the ledger's cumulative count at render time. Nothing was re-measured to do it, and a wider correction can only ever retract a claim — never make one.
 
 **Below 2,000 held-out bets there is no number**, only the words *not enough evidence*. That floor is `promotion.Criteria.minimum_bets`, declared 2026-09-01 in `/Users/cooperross/Projects/cbb-betting-lab/data/manual/promotion_criteria.json`. This module reads that bar rather than inventing a second one — a bar written here would be a bar chosen after the first one existed.
 
@@ -116,7 +116,7 @@ Every state below carries its sample size, and every cell whose held-out interva
 | high_major | moneyline | 2026 | 704 | 106 | — | — | — | not enough evidence |
 | high_major | moneyline_h1 | 2025 | 0 | 0 | — | — | — | untestable |
 | high_major | moneyline_h1 | 2026 | 0 | 0 | — | — | — | untestable |
-| high_major | spread | 2025 | 2,456 | 938 | -1.7% | -8.1% to +4.6% | -13.7% to +10.2% | nothing to replicate |
+| high_major | spread | 2025 | 2,456 | 938 | -1.7% | -8.1% to +4.6% | -13.7% to +10.3% | nothing to replicate |
 | high_major | spread | 2026 | 2,042 | 817 | -6.1% | -13.1% to +0.8% | -19.2% to +7.0% | nothing to replicate |
 | high_major | spread_h1 | 2025 | 0 | 0 | — | — | — | untestable |
 | high_major | spread_h1 | 2026 | 0 | 0 | — | — | — | untestable |
@@ -156,7 +156,7 @@ Every state below carries its sample size, and every cell whose held-out interva
 | low_major | moneyline | 2026 | 1,489 | 1,488 | — | — | — | not enough evidence |
 | low_major | moneyline_h1 | 2025 | 0 | 0 | — | — | — | untestable |
 | low_major | moneyline_h1 | 2026 | 0 | 0 | — | — | — | untestable |
-| low_major | spread | 2025 | 2,716 | 1,221 | -1.6% | -7.3% to +4.1% | -12.3% to +9.1% | nothing to replicate |
+| low_major | spread | 2025 | 2,716 | 1,221 | -1.6% | -7.3% to +4.1% | -12.4% to +9.1% | nothing to replicate |
 | low_major | spread | 2026 | 3,190 | 1,484 | +0.8% | -4.5% to +6.0% | -9.2% to +10.7% | nothing to replicate |
 | low_major | spread_h1 | 2025 | 0 | 0 | — | — | — | untestable |
 | low_major | spread_h1 | 2026 | 0 | 0 | — | — | — | untestable |

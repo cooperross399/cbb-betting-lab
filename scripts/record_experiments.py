@@ -2118,6 +2118,42 @@ HYPOTHESES: tuple[E.Hypothesis, ...] = (
         predicted_direction="higher",
         stage="discovery",
     ),
+    # ---------------------------------------------------------------------
+    # decision 128 (72-hour review, 2026-12-04): first-half spreads need a 5% edge on the card. One per tier, forward only.
+    # ---------------------------------------------------------------------
+    E.Hypothesis(
+        search="half_spread_2026_12_04",
+        name=(
+            "high-major: a 5% edge bar on first-half spreads (models/card_bars.py rule half_spread; the card's first-half spread picks claiming under 5% went 10-18 over its first 28 graded) raises the return of the card's team selections against the card-time price (forward ledger only)"
+        ),
+        tested_on="2026-12-04",
+        seasons=FORWARD,
+        outcome="pending",
+        predicted_direction="higher",
+        stage="discovery",
+    ),
+    E.Hypothesis(
+        search="half_spread_2026_12_04",
+        name=(
+            "mid-major: a 5% edge bar on first-half spreads (models/card_bars.py rule half_spread; the card's first-half spread picks claiming under 5% went 10-18 over its first 28 graded) raises the return of the card's team selections against the card-time price (forward ledger only)"
+        ),
+        tested_on="2026-12-04",
+        seasons=FORWARD,
+        outcome="pending",
+        predicted_direction="higher",
+        stage="discovery",
+    ),
+    E.Hypothesis(
+        search="half_spread_2026_12_04",
+        name=(
+            "low-major: a 5% edge bar on first-half spreads (models/card_bars.py rule half_spread; the card's first-half spread picks claiming under 5% went 10-18 over its first 28 graded) raises the return of the card's team selections against the card-time price (forward ledger only)"
+        ),
+        tested_on="2026-12-04",
+        seasons=FORWARD,
+        outcome="pending",
+        predicted_direction="higher",
+        stage="discovery",
+    ),
 )
 
 
