@@ -2,7 +2,7 @@
 
 **What this measures is reachability, not edge.** A backtest can say that a price would have won. Only this can say whether the price was still there when a human reached for it. In this sport that gap is the whole argument: the plausible edge lives in low-major games, and low-major games have the smallest limits and the fastest moves.
 
-**1,865,070 quotes across 486 captures**, 2026-10-24T03:13:39+00:00 to 2026-12-04T20:48:56+00:00, over 1,511 events and 21 books.
+**1,868,878 quotes across 487 captures**, 2026-10-24T03:13:39+00:00 to 2026-12-04T21:28:50+00:00, over 1,547 events and 21 books.
 
 | From | To | Judged | Survived | Gone | Unjudgeable |
 |:---|:---|---:|---:|---:|---:|
@@ -491,5 +491,6 @@
 | 2026-12-04T18:00:15+00:00 | 2026-12-04T18:59:50+00:00 | 2,360 | 84.5% | 366 | 0 |
 | 2026-12-04T18:59:50+00:00 | 2026-12-04T19:44:09+00:00 | 2,370 | 92.5% | 178 | 0 |
 | 2026-12-04T19:44:09+00:00 | 2026-12-04T20:48:56+00:00 | 2,380 | 70.6% | 699 | 8 |
+| 2026-12-04T20:48:56+00:00 | 2026-12-04T21:28:50+00:00 | 2,718 | 69.4% | 833 | 0 |
 
 **Unjudgeable is not gone.** A quote in an event the later capture did not cover says nothing about whether the book pulled the price. Scoring those as gone would manufacture a reachability finding out of a coverage gap — the same failure as reading a starved fetch as an unquoted market, one layer down.
