@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-04T14:54+00:00",
-  "captures": 461,
+  "as_of": "2026-12-04T16:59+00:00",
+  "captures": 462,
   "cells": [
     {
       "beat_close": 0.6538461538461539,
@@ -50,54 +50,8 @@
     }
   ],
   "correction_factor": 1.8883960023445396,
-  "current": [
-    {
-      "american": 104,
-      "away_team": "Kansas St Wildcats",
-      "book": "lowvig",
-      "books": 6,
-      "commence": "2026-12-05T00:00:00+00:00",
-      "edge": 0.02,
-      "event_id": "9af19762d8ba8abd4f060915e666b3c8",
-      "fair_american": -100,
-      "game": "Kansas St Wildcats at Seton Hall Pirates",
-      "home_team": "Seton Hall Pirates",
-      "line": -8.0,
-      "market": "spread",
-      "selection": "home"
-    },
-    {
-      "american": -335,
-      "away_team": "Bradley Braves",
-      "book": "fanduel",
-      "books": 19,
-      "commence": "2026-12-05T01:00:00+00:00",
-      "edge": 0.0306,
-      "event_id": "9f2d79c5d1c17ae854971db6bd3ca2d3",
-      "fair_american": -385,
-      "game": "Bradley Braves at North Texas Mean Green",
-      "home_team": "North Texas Mean Green",
-      "line": null,
-      "market": "moneyline",
-      "selection": "home"
-    },
-    {
-      "american": 108,
-      "away_team": "Nebraska Cornhuskers",
-      "book": "courtside",
-      "books": 7,
-      "commence": "2026-12-05T18:00:00+00:00",
-      "edge": 0.0233,
-      "event_id": "388a0a7286cf44bd8130c68303ad9c64",
-      "fair_american": 103,
-      "game": "Nebraska Cornhuskers at Creighton Bluejays",
-      "home_team": "Creighton Bluejays",
-      "line": -1.5,
-      "market": "spread",
-      "selection": "away"
-    }
-  ],
-  "latest_capture": "2026-12-04T14:51:34+00:00",
+  "current": [],
+  "latest_capture": "2026-12-04T16:57:03+00:00",
   "looks": 233,
   "min_books": 3,
   "shop_edge": 0.02
