@@ -1,24 +1,8 @@
 {
   "alert_edge": 0.03,
-  "alerts": [
-    {
-      "american": -335,
-      "away_team": "Bradley Braves",
-      "book": "fanduel",
-      "books": 19,
-      "commence": "2026-12-05T01:00:00+00:00",
-      "edge": 0.031,
-      "event_id": "9f2d79c5d1c17ae854971db6bd3ca2d3",
-      "fair_american": -385,
-      "game": "Bradley Braves at North Texas Mean Green",
-      "home_team": "North Texas Mean Green",
-      "line": null,
-      "market": "moneyline",
-      "selection": "home"
-    }
-  ],
-  "as_of": "2026-12-04T13:46+00:00",
-  "captures": 459,
+  "alerts": [],
+  "as_of": "2026-12-04T13:50+00:00",
+  "captures": 460,
   "cells": [
     {
       "beat_close": 0.6538461538461539,
@@ -98,7 +82,7 @@
       "selection": "away"
     }
   ],
-  "latest_capture": "2026-12-04T13:43:24+00:00",
+  "latest_capture": "2026-12-04T13:47:25+00:00",
   "looks": 233,
   "min_books": 3,
   "shop_edge": 0.02
