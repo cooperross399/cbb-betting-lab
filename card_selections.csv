@@ -548,3 +548,4 @@ slate_date,card_slot,event_id,commence_time,home_team,away_team,market,segment,p
 2026-12-04,morning,602ed7870d5f48de2f5a1a8d46b4c6af,2026-12-05T00:00:00Z,Illinois Fighting Illini,UConn Huskies,alternate_team_total,game,,away_under,76.5,146.0,144.0,fanduel,0.4414870139622997,0.0610795156338948,high_major,state
 2026-12-04,morning,d1c0ca9a5a1ccc50b9529a5b15c2c630,2026-12-05T03:00:00Z,Loyola Marymount Lions,Hawai'i Rainbow Warriors,moneyline,game,,away,,155.0,153.0,circasports,0.27984209804864346,0.029821877870526592,mid_major,state
 2026-12-04,morning,7ffdaf144caf6d5958269a1c24a56d02,2026-12-05T00:00:00Z,Canisius Golden Griffins,Rider Broncs,spread,game,,away,2.5,109.0,109.0,lowvig,0.5020241909776616,0.021754858929818655,low_major,state
+2026-12-04,evening,7ffdaf144caf6d5958269a1c24a56d02,2026-12-05T00:00:00Z,Canisius Golden Griffins,Rider Broncs,moneyline,game,,home,,-140.0,-141.0,betonlineag,0.5890997046101822,0.02555086784022209,low_major,state

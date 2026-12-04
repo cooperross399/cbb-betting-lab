@@ -1,10 +1,10 @@
 {
  "as_of": "2026-12-04",
- "picks": 549,
+ "picks": 550,
  "comments_read": 1,
  "outcomes": {
   "lost": 334,
-  "pending": 5,
+  "pending": 6,
   "won": 210
  },
  "clv": {
@@ -12022,8 +12022,8 @@
    "tier": "mid_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.3498,
-   "clv": -0.0424
+   "closeProbability": 0.4182,
+   "clv": 0.026
   },
   {
    "date": "2026-12-04",
@@ -12044,8 +12044,8 @@
    "tier": "low_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.5,
-   "clv": 0.0215
+   "closeProbability": 0.4819,
+   "clv": 0.0034
   },
   {
    "date": "2026-12-04",
@@ -12066,8 +12066,8 @@
    "tier": "low_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.2808,
-   "clv": 0.0176
+   "closeProbability": 0.2591,
+   "clv": -0.004
   },
   {
    "date": "2026-12-04",
@@ -12088,8 +12088,30 @@
    "tier": "high_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.4386,
-   "clv": 0.032
+   "closeProbability": 0.3786,
+   "clv": -0.0279
+  },
+  {
+   "date": "2026-12-04",
+   "slot": "evening",
+   "eventId": "7ffdaf144caf6d5958269a1c24a56d02",
+   "home": "Canisius Golden Griffins",
+   "away": "Rider Broncs",
+   "market": "moneyline",
+   "segment": "game",
+   "category": "Straight up",
+   "selection": "home",
+   "line": null,
+   "price": -140.0,
+   "betDownTo": -141.0,
+   "book": "betonlineag",
+   "model": 0.5890997046101822,
+   "edge": 0.02555086784022209,
+   "tier": "low_major",
+   "outcome": "pending",
+   "result": null,
+   "closeProbability": 0.5892,
+   "clv": 0.0059
   }
  ],
  "notes": [
