@@ -253,6 +253,8 @@ KNOWN_IDS: dict[str, int] = {
     "Hawaii": 62,
     "Illinois Chicago": 82,
     "Louisiana Monroe": 2433,
+    "New Orleans": 2443,
+    "Nicholls St.": 2447,
     "Sam Houston St.": 2534,
     "Seattle": 2547,
     "Southeast Missouri": 2546,

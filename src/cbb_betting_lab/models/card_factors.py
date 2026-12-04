@@ -114,6 +114,17 @@ AVAILABILITY_FLOOR = 0.92
 #: 1.10 over 802 games (z +4.96), which is 0.99.
 BLEND_WEIGHT = 1.0
 SECOND_OPINION_MAX_AGE_DAYS = 2
+#: A source read for longer than `SECOND_OPINION_MAX_AGE_DAYS` (decision 127,
+#: Cooper 2026-12-04: *"use the ratings all week?"*). T-Rank reaches the lab
+#: only as a table Cooper copies by hand (`data/manual/ratings_drop/trank_*`),
+#: about once a week, so it counts for seven days. Every other source keeps
+#: the two-day rule.
+SECOND_OPINION_MAX_AGE_BY_SOURCE: dict[str, int] = {"trank": 7}
+
+
+def second_opinion_max_age(source: str) -> int:
+    """How many days a table from `source` is read after its date."""
+    return SECOND_OPINION_MAX_AGE_BY_SOURCE.get(str(source), SECOND_OPINION_MAX_AGE_DAYS)
 SECOND_OPINION_MIN_TEAMS = 300
 SECOND_OPINION_DIR = "second_opinion"
 SECOND_OPINION_COLUMNS = (
@@ -790,7 +801,7 @@ def history_paths(raw_dir: Path | str | None, *, day: str) -> list[Path]:
             when = pd.Timestamp(stamp)
         except (TypeError, ValueError):
             continue
-        if not source or when >= target or (target - when).days > SECOND_OPINION_MAX_AGE_DAYS:
+        if not source or when >= target or (target - when).days > second_opinion_max_age(source):
             continue
         if source not in newest or stamp > newest[source][0]:
             newest[source] = (stamp, path)
@@ -874,10 +885,10 @@ def _load_one_opinion(path: Path, *, day: str) -> tuple[SecondOpinion | None, st
             f"the second opinion on disk is dated {as_of}, after {day}; a day "
             "is priced only with what was published by then"
         )
-    if (target - stamp).days > SECOND_OPINION_MAX_AGE_DAYS:
+    if (target - stamp).days > second_opinion_max_age(source):
         return None, (
             f"the second opinion on disk is dated {as_of}, more than "
-            f"{SECOND_OPINION_MAX_AGE_DAYS} days before {day}"
+            f"{second_opinion_max_age(source)} days before {day}"
         )
     resolved = frame.dropna(subset=["team_id"]).copy()
     for column in ("adj_off", "adj_def", "adj_tempo"):

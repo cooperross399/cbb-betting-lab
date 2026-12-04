@@ -116,16 +116,19 @@ def test_switched_on_the_layer_moves_the_margin_and_total_halfway_to_kenpom(tmp_
 def test_every_known_spelling_names_the_school_espn_files_under_that_id():
     from cbb_betting_lab.data import second_opinion
 
-    sched = pd.read_parquet(FIXTURES / "mbb_schedule_2027.parquet")
+    # The 2027 sample first; a school it does not happen to hold is named by
+    # last season's schedule (Nicholls, 2026-12-04: no 2027 sample game).
     names = {}
-    for side in ("home", "away"):
-        for tid, loc in zip(sched[f"{side}_id"], sched[f"{side}_location"]):
-            names[int(tid)] = str(loc)
+    for season in ("2027", "2026"):
+        sched = pd.read_parquet(FIXTURES / f"mbb_schedule_{season}.parquet")
+        for side in ("home", "away"):
+            for tid, loc in zip(sched[f"{side}_id"], sched[f"{side}_location"]):
+                names.setdefault(int(tid), str(loc))
     expected = {
         "Albany": "UAlbany", "Appalachian St.": "App State", "Boston College": "Boston College",
         "Boston University": "Boston University", "Cal Baptist": "California Baptist",
         "Cornell": "Cornell", "Grambling St.": "Grambling", "Hawaii": "Hawai'i",
-        "Illinois Chicago": "UIC", "Louisiana Monroe": "UL Monroe", "Sam Houston St.": "Sam Houston",
+        "Illinois Chicago": "UIC", "Louisiana Monroe": "UL Monroe", "New Orleans": "LSU New Orleans", "Nicholls St.": "Nicholls", "Sam Houston St.": "Sam Houston",
         "Seattle": "Seattle U", "Southeast Missouri": "Southeast Missouri State",
         "Southeastern Louisiana": "SE Louisiana", "Tennessee Martin": "UT Martin",
         "Texas A&M Corpus Chris": "Texas A&M-Corpus Christi", "USC Upstate": "South Carolina Upstate",
