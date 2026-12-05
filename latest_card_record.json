@@ -1,10 +1,10 @@
 {
  "as_of": "2026-12-05",
- "picks": 568,
+ "picks": 571,
  "comments_read": 1,
  "outcomes": {
   "lost": 336,
-  "pending": 19,
+  "pending": 22,
   "won": 213
  },
  "clv": {
@@ -12132,8 +12132,8 @@
    "tier": "mid_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.7665,
-   "clv": 0.0442
+   "closeProbability": 0.7377,
+   "clv": 0.0155
   },
   {
    "date": "2026-12-05",
@@ -12154,8 +12154,8 @@
    "tier": "mid_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.3685,
-   "clv": 0.0188
+   "closeProbability": 0.3612,
+   "clv": 0.0116
   },
   {
    "date": "2026-12-05",
@@ -12176,8 +12176,8 @@
    "tier": "low_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.7342,
-   "clv": -0.0188
+   "closeProbability": 0.7279,
+   "clv": -0.0252
   },
   {
    "date": "2026-12-05",
@@ -12220,8 +12220,8 @@
    "tier": "mid_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.6075,
-   "clv": -0.0222
+   "closeProbability": 0.6248,
+   "clv": -0.0048
   },
   {
    "date": "2026-12-05",
@@ -12242,8 +12242,8 @@
    "tier": "low_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.7799,
-   "clv": 0.0098
+   "closeProbability": 0.7619,
+   "clv": -0.0082
   },
   {
    "date": "2026-12-05",
@@ -12264,8 +12264,8 @@
    "tier": "mid_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.4677,
-   "clv": -0.0084
+   "closeProbability": 0.4783,
+   "clv": 0.0021
   },
   {
    "date": "2026-12-05",
@@ -12286,8 +12286,8 @@
    "tier": "mid_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.5181,
-   "clv": 0.0156
+   "closeProbability": 0.4458,
+   "clv": -0.0567
   },
   {
    "date": "2026-12-05",
@@ -12308,8 +12308,8 @@
    "tier": "mid_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.489,
-   "clv": 0.0345
+   "closeProbability": 0.4111,
+   "clv": -0.0435
   },
   {
    "date": "2026-12-05",
@@ -12330,8 +12330,8 @@
    "tier": "low_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.1186,
-   "clv": -0.048
+   "closeProbability": 0.0863,
+   "clv": -0.0803
   },
   {
    "date": "2026-12-05",
@@ -12352,8 +12352,8 @@
    "tier": "low_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.1186,
-   "clv": -0.048
+   "closeProbability": 0.1587,
+   "clv": -0.008
   },
   {
    "date": "2026-12-05",
@@ -12374,8 +12374,8 @@
    "tier": "low_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.2066,
-   "clv": -0.0206
+   "closeProbability": 0.2623,
+   "clv": 0.035
   },
   {
    "date": "2026-12-05",
@@ -12396,8 +12396,8 @@
    "tier": "low_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.4912,
-   "clv": 0.0195
+   "closeProbability": 0.4654,
+   "clv": -0.0063
   },
   {
    "date": "2026-12-05",
@@ -12440,8 +12440,8 @@
    "tier": "high_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.7665,
-   "clv": 0.0165
+   "closeProbability": 0.7934,
+   "clv": 0.0434
   },
   {
    "date": "2026-12-05",
@@ -12462,8 +12462,8 @@
    "tier": "high_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.4848,
-   "clv": 0.0086
+   "closeProbability": 0.4573,
+   "clv": -0.0189
   },
   {
    "date": "2026-12-05",
@@ -12484,8 +12484,8 @@
    "tier": "mid_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.7665,
-   "clv": 0.0522
+   "closeProbability": 0.7377,
+   "clv": 0.0234
   },
   {
    "date": "2026-12-05",
@@ -12506,8 +12506,74 @@
    "tier": "low_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.7998,
-   "clv": 0.0379
+   "closeProbability": 0.7802,
+   "clv": 0.0183
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "evening",
+   "eventId": "d8168638a3dd403a92a72adea7937daf",
+   "home": "Wichita St Shockers",
+   "away": "Boise State Broncos",
+   "market": "team_total_h1",
+   "segment": "h1",
+   "category": "Team totals",
+   "selection": "away_over",
+   "line": 36.5,
+   "price": 104.0,
+   "betDownTo": -104.0,
+   "book": "draftkings",
+   "model": 0.5110544684612283,
+   "edge": 0.06550170843037195,
+   "tier": "mid_major",
+   "outcome": "pending",
+   "result": null,
+   "closeProbability": null,
+   "clv": null
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "evening",
+   "eventId": "feea164a9672e0e50627c7552d6dc622",
+   "home": "CSU Bakersfield Roadrunners",
+   "away": "CSU Northridge Matadors",
+   "market": "alternate_spread",
+   "segment": "game",
+   "category": "ATS",
+   "selection": "home",
+   "line": 5.5,
+   "price": -175.0,
+   "betDownTo": -178.0,
+   "book": "betmgm",
+   "model": 0.6975637326306986,
+   "edge": 0.05738946049707372,
+   "tier": "low_major",
+   "outcome": "pending",
+   "result": null,
+   "closeProbability": 0.6419,
+   "clv": 0.0056
+  },
+  {
+   "date": "2026-12-05",
+   "slot": "evening",
+   "eventId": "5afccd4f8edce7c495ceb57ee0c9bba5",
+   "home": "Lamar Cardinals",
+   "away": "Northwestern St Demons",
+   "market": "alternate_spread",
+   "segment": "game",
+   "category": "ATS",
+   "selection": "away",
+   "line": 5.5,
+   "price": 330.0,
+   "betDownTo": 321.0,
+   "book": "bovada",
+   "model": 0.3151162312215675,
+   "edge": 0.094656540318933,
+   "tier": "low_major",
+   "outcome": "pending",
+   "result": null,
+   "closeProbability": 0.2335,
+   "clv": 0.001
   }
  ],
  "notes": [
