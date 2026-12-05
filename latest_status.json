@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-04",
-  "slate_date": "2026-12-04",
+  "date": "2026-12-05",
+  "slate_date": "2026-12-05",
   "decision": "selections",
   "degraded": "false",
-  "trigger": "schedule",
-  "run_url": "https://github.com/cooperross399/cbb-betting-lab/actions/runs/47416377993",
-  "card_slot": "evening"
+  "trigger": "workflow_dispatch",
+  "run_url": "https://github.com/cooperross399/cbb-betting-lab/actions/runs/47520982749",
+  "card_slot": "morning"
 }

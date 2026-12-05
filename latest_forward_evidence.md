@@ -4,7 +4,7 @@
 
 **Forward evidence cannot be back-dated.** Historical prices can be bought at any time; a night the pipeline did not freeze and settle is a night of clean out-of-sample data gone permanently, and in this sport a night is up to 200 games. Everything below was frozen before tip and settled afterwards against the box score. Nothing here was priced with knowledge of a result.
 
-**401,069 frozen opinions in the ledger.** 358,096 are resolved wagers carrying a readable price and are measured below. 42,973 are **unsettleable**, 0 are **void** — a bet that never existed rather than one that returned its stake — and 0 settled at a price this lab cannot read. None of those three is a zero, and none of them enters any interval.
+**406,435 frozen opinions in the ledger.** 363,462 are resolved wagers carrying a readable price and are measured below. 42,973 are **unsettleable**, 0 are **void** — a bet that never existed rather than one that returned its stake — and 0 settled at a price this lab cannot read. None of those three is a zero, and none of them enters any interval.
 
 Every interval is corrected across **236 hypotheses ever tested**, from the experiment ledger's cumulative count rather than this table's row count.
 
@@ -12,7 +12,7 @@ Intervals are clustered by game **and** by day, and the wider of the two is repo
 
 ## Opinions and bets are reported separately, always
 
-**358,096 opinions** — every settled row, whatever its edge — and **105,968 bets** — the rows clearing the +2.0% edge declared in advance. Both are printed every time, because mixing them flatters whichever is worse.
+**363,462 opinions** — every settled row, whatever its edge — and **107,373 bets** — the rows clearing the +2.0% edge declared in advance. Both are printed every time, because mixing them flatters whichever is worse.
 
 ## Opinions, per market and per tier
 
@@ -20,70 +20,70 @@ No figure pooled across the whole of Division I appears here. High-major, mid-ma
 
 | Market | Tier | Bets | Clusters | ROI | 95% interval | Family-corrected | Could detect | Verdict |
 |:---|:---|---:|---:|---:|:---|:---|---:|:---|
-| alternate_spread | high_major | 28,470 | 495 games | -6.4% | -8.0% to -4.8% | -9.4% to -3.4% | ±3.0% | interval excludes zero, **negative** |
-| alternate_spread | low_major | 13,124 | 229 games | -7.6% | -10.2% to -5.0% | -12.4% to -2.7% | ±4.9% | interval excludes zero, **negative** |
-| alternate_spread | mid_major | 32,144 | 563 games | -7.1% | -8.7% to -5.5% | -10.2% to -4.0% | ±3.1% | interval excludes zero, **negative** |
+| alternate_spread | high_major | 28,626 | 498 games | -6.4% | -8.0% to -4.8% | -9.5% to -3.4% | ±3.0% | interval excludes zero, **negative** |
+| alternate_spread | low_major | 13,694 | 239 games | -8.0% | -10.5% to -5.5% | -12.7% to -3.2% | ±4.8% | interval excludes zero, **negative** |
+| alternate_spread | mid_major | 32,432 | 568 games | -7.1% | -8.7% to -5.5% | -10.1% to -4.0% | ±3.1% | interval excludes zero, **negative** |
 | alternate_spread | unplaced | 112 | 2 games | +2.3% | -35.9% to +40.6% | -70.0% to +74.6% | — | **not enough evidence** — 112 bets, below 200 |
-| alternate_team_total | high_major | 32,134 | 493 games | -6.8% | -8.1% to -5.5% | -9.2% to -4.3% | ±2.5% | interval excludes zero, **negative** |
-| alternate_team_total | low_major | 16,180 | 29 days | -5.7% | -8.2% to -3.1% | -10.5% to -0.8% | ±4.9% | interval excludes zero, **negative** |
-| alternate_team_total | mid_major | 38,826 | 563 games | -7.7% | -8.9% to -6.5% | -10.1% to -5.3% | ±2.4% | interval excludes zero, **negative** |
+| alternate_team_total | high_major | 32,386 | 496 games | -6.7% | -8.0% to -5.4% | -9.2% to -4.3% | ±2.5% | interval excludes zero, **negative** |
+| alternate_team_total | low_major | 17,022 | 30 days | -5.8% | -8.3% to -3.3% | -10.5% to -1.1% | ±4.7% | interval excludes zero, **negative** |
+| alternate_team_total | mid_major | 39,252 | 568 games | -7.7% | -8.9% to -6.4% | -10.0% to -5.3% | ±2.3% | interval excludes zero, **negative** |
 | alternate_team_total | unplaced | 88 | 2 days | -4.4% | -4.6% to -4.2% | -4.8% to -4.0% | — | **not enough evidence** — 88 bets, below 200 |
-| alternate_total_points | high_major | 23,376 | 355 games | -5.9% | -7.8% to -3.9% | -9.5% to -2.2% | ±3.7% | interval excludes zero, **negative** |
-| alternate_total_points | low_major | 11,996 | 23 days | -4.7% | -7.8% to -1.6% | -10.5% to +1.1% | ±5.8% | **no demonstrated edge** |
-| alternate_total_points | mid_major | 28,926 | 445 games | -6.3% | -7.9% to -4.7% | -9.3% to -3.3% | ±3.0% | interval excludes zero, **negative** |
+| alternate_total_points | high_major | 23,534 | 358 games | -5.8% | -7.8% to -3.9% | -9.5% to -2.2% | ±3.7% | interval excludes zero, **negative** |
+| alternate_total_points | low_major | 12,590 | 24 days | -4.6% | -7.5% to -1.7% | -10.1% to +0.9% | ±5.5% | **no demonstrated edge** |
+| alternate_total_points | mid_major | 29,238 | 450 games | -6.3% | -7.9% to -4.7% | -9.3% to -3.3% | ±3.0% | interval excludes zero, **negative** |
 | alternate_total_points | unplaced | 54 | 1 games | -18.4% | -inf% to +inf% | -inf% to +inf% | — | **not enough evidence** — 54 bets, below 200 |
-| moneyline | high_major | 978 | 489 games | -17.8% | -36.9% to +1.2% | -53.9% to +18.2% | ±36.0% | **no demonstrated edge** |
-| moneyline | low_major | 460 | 230 games | +7.7% | -0.3% to +15.7% | -7.5% to +22.8% | ±15.2% | **no demonstrated edge** |
-| moneyline | mid_major | 1,126 | 563 games | -5.7% | -12.5% to +1.1% | -18.6% to +7.2% | ±12.9% | **no demonstrated edge** |
+| moneyline | high_major | 984 | 492 games | -18.0% | -36.9% to +1.0% | -53.8% to +17.9% | ±35.8% | **no demonstrated edge** |
+| moneyline | low_major | 480 | 240 games | +6.7% | -1.0% to +14.4% | -7.9% to +21.3% | ±14.6% | **no demonstrated edge** |
+| moneyline | mid_major | 1,136 | 568 games | -5.7% | -12.5% to +1.1% | -18.5% to +7.1% | ±12.8% | **no demonstrated edge** |
 | moneyline | unplaced | 4 | 2 games | -27.6% | -46.8% to -8.3% | -64.0% to +8.8% | — | **not enough evidence** — 4 bets, below 200 |
-| moneyline_h1 | high_major | 742 | 28 days | -5.4% | -22.3% to +11.4% | -37.3% to +26.4% | ±31.9% | **no demonstrated edge** |
-| moneyline_h1 | low_major | 304 | 152 games | +3.9% | -6.1% to +13.8% | -15.0% to +22.7% | ±18.8% | **no demonstrated edge** |
-| moneyline_h1 | mid_major | 786 | 28 days | -2.6% | -10.3% to +5.2% | -17.2% to +12.1% | ±14.7% | **no demonstrated edge** |
+| moneyline_h1 | high_major | 748 | 29 days | -5.4% | -22.2% to +11.3% | -37.0% to +26.2% | ±31.6% | **no demonstrated edge** |
+| moneyline_h1 | low_major | 324 | 162 games | +3.1% | -6.3% to +12.5% | -14.7% to +20.8% | ±17.8% | **no demonstrated edge** |
+| moneyline_h1 | mid_major | 796 | 29 days | -2.4% | -10.1% to +5.2% | -16.9% to +12.1% | ±14.5% | **no demonstrated edge** |
 | moneyline_h1 | unplaced | 2 | 1 games | -31.8% | -inf% to +inf% | -inf% to +inf% | — | **not enough evidence** — 2 bets, below 200 |
-| spread | high_major | 2,486 | 495 games | -3.1% | -3.4% to -2.9% | -3.6% to -2.6% | ±0.5% | interval excludes zero, **negative** |
-| spread | low_major | 1,114 | 29 days | -3.3% | -3.8% to -2.8% | -4.2% to -2.3% | ±0.9% | interval excludes zero, **negative** |
-| spread | mid_major | 2,888 | 31 days | -3.4% | -3.5% to -3.2% | -3.6% to -3.1% | ±0.3% | interval excludes zero, **negative** |
+| spread | high_major | 2,502 | 498 games | -3.1% | -3.4% to -2.9% | -3.6% to -2.6% | ±0.5% | interval excludes zero, **negative** |
+| spread | low_major | 1,162 | 30 days | -3.3% | -3.7% to -2.8% | -4.2% to -2.3% | ±0.9% | interval excludes zero, **negative** |
+| spread | mid_major | 2,914 | 32 days | -3.3% | -3.5% to -3.2% | -3.6% to -3.1% | ±0.3% | interval excludes zero, **negative** |
 | spread | unplaced | 10 | 2 games | -3.3% | -4.3% to -2.2% | -5.2% to -1.3% | — | **not enough evidence** — 10 bets, below 200 |
-| spread_h1 | high_major | 10,298 | 28 days | -4.5% | -7.2% to -1.8% | -9.6% to +0.6% | ±5.1% | **no demonstrated edge** |
-| spread_h1 | low_major | 3,990 | 155 games | -4.6% | -8.4% to -0.8% | -11.7% to +2.5% | ±7.1% | **no demonstrated edge** |
-| spread_h1 | mid_major | 11,098 | 28 days | -4.7% | -7.4% to -1.9% | -9.9% to +0.6% | ±5.2% | **no demonstrated edge** |
+| spread_h1 | high_major | 10,340 | 29 days | -4.5% | -7.2% to -1.8% | -9.5% to +0.6% | ±5.1% | **no demonstrated edge** |
+| spread_h1 | low_major | 4,296 | 165 games | -4.7% | -8.4% to -1.1% | -11.6% to +2.2% | ±6.9% | **no demonstrated edge** |
+| spread_h1 | mid_major | 11,196 | 29 days | -4.6% | -7.3% to -1.8% | -9.8% to +0.6% | ±5.2% | **no demonstrated edge** |
 | spread_h1 | unplaced | 46 | 1 games | +20.9% | -inf% to +inf% | -inf% to +inf% | — | **not enough evidence** — 46 bets, below 200 |
-| spread_h2 | high_major | 4,732 | 28 days | -6.6% | -9.1% to -4.1% | -11.3% to -1.9% | ±4.7% | **not evidence** — this market's settlement rule is one this lab cannot verify, so its 4,732 rows measure the rule as much as the model |
-| spread_h2 | low_major | 868 | 20 days | -2.9% | -11.8% to +5.9% | -19.7% to +13.8% | ±16.7% | **not evidence** — this market's settlement rule is one this lab cannot verify, so its 868 rows measure the rule as much as the model |
-| spread_h2 | mid_major | 3,206 | 229 games | -7.0% | -10.1% to -3.9% | -12.9% to -1.1% | ±5.9% | **not evidence** — this market's settlement rule is one this lab cannot verify, so its 3,206 rows measure the rule as much as the model |
-| team_total | high_major | 4,564 | 31 days | -6.5% | -7.0% to -5.9% | -7.5% to -5.5% | ±1.0% | interval excludes zero, **negative** |
-| team_total | low_major | 2,020 | 29 days | -6.2% | -7.1% to -5.3% | -7.9% to -4.5% | ±1.7% | interval excludes zero, **negative** |
-| team_total | mid_major | 5,852 | 560 games | -6.6% | -7.0% to -6.2% | -7.3% to -5.9% | ±0.7% | interval excludes zero, **negative** |
+| spread_h2 | high_major | 4,774 | 29 days | -6.5% | -8.9% to -4.0% | -11.2% to -1.7% | ±4.7% | **not evidence** — this market's settlement rule is one this lab cannot verify, so its 4,774 rows measure the rule as much as the model |
+| spread_h2 | low_major | 938 | 21 days | -4.4% | -12.9% to +4.1% | -20.4% to +11.7% | ±16.1% | **not evidence** — this market's settlement rule is one this lab cannot verify, so its 938 rows measure the rule as much as the model |
+| spread_h2 | mid_major | 3,262 | 233 games | -7.0% | -10.1% to -3.9% | -12.9% to -1.2% | ±5.9% | **not evidence** — this market's settlement rule is one this lab cannot verify, so its 3,262 rows measure the rule as much as the model |
+| team_total | high_major | 4,586 | 32 days | -6.5% | -7.0% to -5.9% | -7.5% to -5.5% | ±1.0% | interval excludes zero, **negative** |
+| team_total | low_major | 2,074 | 30 days | -6.2% | -7.0% to -5.3% | -7.8% to -4.5% | ±1.7% | interval excludes zero, **negative** |
+| team_total | mid_major | 5,882 | 565 games | -6.6% | -7.0% to -6.2% | -7.3% to -5.9% | ±0.7% | interval excludes zero, **negative** |
 | team_total | unplaced | 32 | 2 games | -8.5% | -10.0% to -7.1% | -11.3% to -5.8% | — | **not enough evidence** — 32 bets, below 200 |
-| team_total_h1 | high_major | 14,238 | 28 days | -9.7% | -11.9% to -7.4% | -13.9% to -5.4% | ±4.2% | interval excludes zero, **negative** |
-| team_total_h1 | low_major | 5,614 | 24 days | -12.1% | -15.8% to -8.4% | -19.0% to -5.2% | ±6.9% | interval excludes zero, **negative** |
-| team_total_h1 | mid_major | 17,618 | 28 days | -10.7% | -13.7% to -7.7% | -16.3% to -5.1% | ±5.6% | interval excludes zero, **negative** |
+| team_total_h1 | high_major | 14,252 | 29 days | -9.7% | -11.9% to -7.4% | -13.9% to -5.4% | ±4.2% | interval excludes zero, **negative** |
+| team_total_h1 | low_major | 5,666 | 25 days | -12.0% | -15.7% to -8.4% | -18.9% to -5.2% | ±6.9% | interval excludes zero, **negative** |
+| team_total_h1 | mid_major | 17,642 | 29 days | -10.7% | -13.6% to -7.7% | -16.3% to -5.1% | ±5.6% | interval excludes zero, **negative** |
 | team_total_h1 | unplaced | 70 | 1 games | -3.7% | -inf% to +inf% | -inf% to +inf% | — | **not enough evidence** — 70 bets, below 200 |
-| team_total_h2 | high_major | 1,416 | 28 days | -6.3% | -7.5% to -5.0% | -8.6% to -3.9% | ±2.4% | **not evidence** — this market's settlement rule is one this lab cannot verify, so its 1,416 rows measure the rule as much as the model |
-| team_total_h2 | low_major | 312 | 63 games | -4.3% | -6.3% to -2.4% | -8.1% to -0.6% | ±3.7% | **not evidence** — this market's settlement rule is one this lab cannot verify, so its 312 rows measure the rule as much as the model |
-| team_total_h2 | mid_major | 1,040 | 230 games | -5.6% | -7.2% to -4.0% | -8.6% to -2.6% | ±3.0% | **not evidence** — this market's settlement rule is one this lab cannot verify, so its 1,040 rows measure the rule as much as the model |
-| total_points | high_major | 2,078 | 355 games | -3.7% | -3.9% to -3.5% | -4.0% to -3.3% | ±0.4% | interval excludes zero, **negative** |
-| total_points | low_major | 1,062 | 23 days | -3.7% | -3.9% to -3.6% | -4.0% to -3.4% | ±0.3% | interval excludes zero, **negative** |
-| total_points | mid_major | 2,564 | 24 days | -3.7% | -3.9% to -3.4% | -4.1% to -3.2% | ±0.5% | interval excludes zero, **negative** |
+| team_total_h2 | high_major | 1,428 | 29 days | -6.3% | -7.5% to -5.0% | -8.6% to -3.9% | ±2.3% | **not evidence** — this market's settlement rule is one this lab cannot verify, so its 1,428 rows measure the rule as much as the model |
+| team_total_h2 | low_major | 332 | 68 games | -4.4% | -6.2% to -2.5% | -7.9% to -0.9% | ±3.5% | **not evidence** — this market's settlement rule is one this lab cannot verify, so its 332 rows measure the rule as much as the model |
+| team_total_h2 | mid_major | 1,056 | 234 games | -5.6% | -7.2% to -4.1% | -8.5% to -2.7% | ±2.9% | **not evidence** — this market's settlement rule is one this lab cannot verify, so its 1,056 rows measure the rule as much as the model |
+| total_points | high_major | 2,092 | 358 games | -3.7% | -3.9% to -3.5% | -4.0% to -3.3% | ±0.4% | interval excludes zero, **negative** |
+| total_points | low_major | 1,114 | 24 days | -3.7% | -3.9% to -3.6% | -4.0% to -3.4% | ±0.3% | interval excludes zero, **negative** |
+| total_points | mid_major | 2,596 | 25 days | -3.7% | -3.9% to -3.4% | -4.1% to -3.2% | ±0.4% | interval excludes zero, **negative** |
 | total_points | unplaced | 8 | 1 games | -3.6% | -inf% to +inf% | -inf% to +inf% | — | **not enough evidence** — 8 bets, below 200 |
-| total_points_h1 | high_major | 8,298 | 22 days | -5.9% | -8.2% to -3.6% | -10.3% to -1.5% | ±4.4% | interval excludes zero, **negative** |
-| total_points_h1 | low_major | 3,632 | 20 days | -7.5% | -11.4% to -3.7% | -14.8% to -0.3% | ±7.3% | interval excludes zero, **negative** |
-| total_points_h1 | mid_major | 10,018 | 22 days | -5.0% | -7.3% to -2.8% | -9.3% to -0.8% | ±4.3% | interval excludes zero, **negative** |
+| total_points_h1 | high_major | 8,342 | 23 days | -6.0% | -8.3% to -3.6% | -10.3% to -1.6% | ±4.4% | interval excludes zero, **negative** |
+| total_points_h1 | low_major | 3,968 | 21 days | -7.3% | -10.9% to -3.7% | -14.0% to -0.6% | ±6.7% | interval excludes zero, **negative** |
+| total_points_h1 | mid_major | 10,120 | 23 days | -5.2% | -7.4% to -2.9% | -9.5% to -0.9% | ±4.3% | interval excludes zero, **negative** |
 | total_points_h1 | unplaced | 50 | 1 games | -19.9% | -inf% to +inf% | -inf% to +inf% | — | **not enough evidence** — 50 bets, below 200 |
-| total_points_h2 | high_major | 3,696 | 264 games | -4.6% | -6.9% to -2.3% | -9.0% to -0.2% | ±4.4% | **not evidence** — this market's settlement rule is one this lab cannot verify, so its 3,696 rows measure the rule as much as the model |
-| total_points_h2 | low_major | 658 | 47 games | -7.0% | -11.6% to -2.4% | -15.7% to +1.7% | ±8.7% | **not evidence** — this market's settlement rule is one this lab cannot verify, so its 658 rows measure the rule as much as the model |
-| total_points_h2 | mid_major | 2,688 | 22 days | -3.3% | -6.0% to -0.7% | -8.3% to +1.6% | ±5.0% | **not evidence** — this market's settlement rule is one this lab cannot verify, so its 2,688 rows measure the rule as much as the model |
+| total_points_h2 | high_major | 3,738 | 267 games | -4.4% | -6.7% to -2.0% | -8.8% to +0.0% | ±4.4% | **not evidence** — this market's settlement rule is one this lab cannot verify, so its 3,738 rows measure the rule as much as the model |
+| total_points_h2 | low_major | 728 | 52 games | -6.9% | -11.4% to -2.5% | -15.3% to +1.5% | ±8.4% | **not evidence** — this market's settlement rule is one this lab cannot verify, so its 728 rows measure the rule as much as the model |
+| total_points_h2 | mid_major | 2,744 | 23 days | -3.3% | -5.8% to -0.7% | -8.1% to +1.6% | ±4.9% | **not evidence** — this market's settlement rule is one this lab cannot verify, so its 2,744 rows measure the rule as much as the model |
 
 ### Opinions by tier
 
 | Tier | Bets | Clusters | ROI | 95% interval | Family-corrected | Could detect | Verdict |
 |:---|---:|---:|---:|:---|:---|---:|:---|
-| high_major | 127,662 | 495 games | -6.6% | -7.5% to -5.6% | -8.3% to -4.8% | ±1.7% | interval excludes zero, **negative** |
-| low_major | 59,496 | 29 days | -6.3% | -8.0% to -4.6% | -9.5% to -3.1% | ±3.2% | interval excludes zero, **negative** |
-| mid_major | 151,846 | 563 games | -7.0% | -7.9% to -6.1% | -8.7% to -5.4% | ±1.7% | interval excludes zero, **negative** |
+| high_major | 128,392 | 498 games | -6.5% | -7.5% to -5.6% | -8.3% to -4.8% | ±1.7% | interval excludes zero, **negative** |
+| low_major | 62,390 | 30 days | -6.4% | -8.1% to -4.8% | -9.5% to -3.3% | ±3.1% | interval excludes zero, **negative** |
+| mid_major | 153,204 | 568 games | -7.0% | -7.9% to -6.1% | -8.7% to -5.4% | ±1.7% | interval excludes zero, **negative** |
 | unplaced | 476 | 2 games | -4.0% | -10.3% to +2.2% | -15.8% to +7.7% | ±11.8% | **no demonstrated edge** |
 
-18,616 rows are held out of this roll-up because their market's settlement rule is one this lab cannot verify. They appear per market above, marked **not evidence**. They are excluded from an aggregate rather than averaged into one, because a number that is not evidence must not be folded into a number presented as evidence.
+19,000 rows are held out of this roll-up because their market's settlement rule is one this lab cannot verify. They appear per market above, marked **not evidence**. They are excluded from an aggregate rather than averaged into one, because a number that is not evidence must not be folded into a number presented as evidence.
 
 ## Bets, per market and per tier
 
@@ -91,58 +91,58 @@ No figure pooled across the whole of Division I appears here. High-major, mid-ma
 
 | Market | Tier | Bets | Clusters | ROI | 95% interval | Family-corrected | Could detect | Verdict |
 |:---|:---|---:|---:|---:|:---|:---|---:|:---|
-| alternate_spread | high_major | 11,002 | 30 days | -4.8% | -14.9% to +5.3% | -23.8% to +14.2% | ±19.0% | **no demonstrated edge** |
-| alternate_spread | low_major | 3,943 | 202 games | +11.1% | -2.0% to +24.2% | -13.7% to +35.9% | ±24.8% | **no demonstrated edge** |
-| alternate_spread | mid_major | 10,011 | 492 games | -4.8% | -12.9% to +3.3% | -20.1% to +10.6% | ±15.3% | **no demonstrated edge** |
-| alternate_team_total | high_major | 10,237 | 30 days | -3.5% | -12.8% to +5.9% | -21.1% to +14.2% | ±17.6% | **no demonstrated edge** |
-| alternate_team_total | low_major | 4,454 | 205 games | -1.8% | -13.0% to +9.3% | -22.9% to +19.2% | ±21.1% | **no demonstrated edge** |
-| alternate_team_total | mid_major | 10,914 | 30 days | -9.4% | -17.3% to -1.6% | -24.3% to +5.4% | ±14.9% | **no demonstrated edge** |
-| alternate_total_points | high_major | 7,013 | 24 days | -1.7% | -14.2% to +10.9% | -25.4% to +22.1% | ±23.7% | **no demonstrated edge** |
-| alternate_total_points | low_major | 3,938 | 168 games | -7.3% | -21.9% to +7.4% | -35.0% to +20.5% | ±27.7% | **no demonstrated edge** |
-| alternate_total_points | mid_major | 8,920 | 24 days | -11.4% | -22.6% to -0.1% | -32.6% to +9.9% | ±21.3% | **no demonstrated edge** |
-| moneyline | high_major | 288 | 288 games | -4.5% | -69.5% to +60.6% | -127.4% to +118.4% | ±122.9% | **no demonstrated edge** |
-| moneyline | low_major | 184 | 29 days | +25.0% | +1.7% to +48.3% | -19.0% to +69.1% | — | **not enough evidence** — 184 bets, below 200 |
-| moneyline | mid_major | 429 | 428 games | -8.0% | -25.4% to +9.5% | -41.0% to +25.0% | ±33.0% | **no demonstrated edge** |
+| alternate_spread | high_major | 11,074 | 31 days | -4.5% | -14.5% to +5.5% | -23.4% to +14.5% | ±18.9% | **no demonstrated edge** |
+| alternate_spread | low_major | 4,095 | 210 games | +9.2% | -3.6% to +22.0% | -14.9% to +33.3% | ±24.1% | **no demonstrated edge** |
+| alternate_spread | mid_major | 10,052 | 494 games | -5.1% | -13.2% to +3.0% | -20.4% to +10.2% | ±15.3% | **no demonstrated edge** |
+| alternate_team_total | high_major | 10,313 | 31 days | -3.0% | -12.3% to +6.2% | -20.6% to +14.5% | ±17.5% | **no demonstrated edge** |
+| alternate_team_total | low_major | 4,674 | 215 games | -3.8% | -14.6% to +7.0% | -24.3% to +16.6% | ±20.5% | **no demonstrated edge** |
+| alternate_team_total | mid_major | 11,014 | 31 days | -9.2% | -17.0% to -1.4% | -24.0% to +5.6% | ±14.8% | **no demonstrated edge** |
+| alternate_total_points | high_major | 7,034 | 25 days | -1.8% | -14.3% to +10.7% | -25.4% to +21.9% | ±23.6% | **no demonstrated edge** |
+| alternate_total_points | low_major | 4,100 | 175 games | -10.0% | -24.3% to +4.3% | -37.1% to +17.0% | ±27.0% | **no demonstrated edge** |
+| alternate_total_points | mid_major | 9,032 | 25 days | -11.0% | -22.1% to +0.1% | -32.1% to +10.0% | ±21.0% | **no demonstrated edge** |
+| moneyline | high_major | 290 | 290 games | -4.2% | -68.7% to +60.4% | -126.2% to +117.9% | ±122.1% | **no demonstrated edge** |
+| moneyline | low_major | 190 | 190 games | +23.7% | +1.0% to +46.3% | -19.1% to +66.5% | — | **not enough evidence** — 190 bets, below 200 |
+| moneyline | mid_major | 432 | 431 games | -8.6% | -26.0% to +8.7% | -41.4% to +24.2% | ±32.8% | **no demonstrated edge** |
 | moneyline_h1 | high_major | 184 | 25 days | -14.7% | -58.1% to +28.7% | -96.7% to +67.3% | — | **not enough evidence** — 184 bets, below 200 |
-| moneyline_h1 | low_major | 53 | 53 games | +32.2% | -29.2% to +93.5% | -83.7% to +148.1% | — | **not enough evidence** — 53 bets, below 200 |
-| moneyline_h1 | mid_major | 150 | 26 days | -2.1% | -35.3% to +31.0% | -64.8% to +60.5% | — | **not enough evidence** — 150 bets, below 200 |
-| spread | high_major | 1,028 | 30 days | -5.1% | -14.7% to +4.5% | -23.2% to +13.0% | ±18.1% | **no demonstrated edge** |
-| spread | low_major | 398 | 196 games | +15.0% | +0.7% to +29.3% | -11.9% to +42.0% | ±27.0% | **no demonstrated edge** |
-| spread | mid_major | 1,085 | 30 days | +2.0% | -7.5% to +11.5% | -15.9% to +19.9% | ±17.9% | **no demonstrated edge** |
-| spread_h1 | high_major | 3,957 | 27 days | -7.5% | -19.6% to +4.6% | -30.3% to +15.3% | ±22.8% | **no demonstrated edge** |
-| spread_h1 | low_major | 849 | 24 days | +13.8% | -12.5% to +40.1% | -35.9% to +63.5% | ±49.7% | **no demonstrated edge** |
-| spread_h1 | mid_major | 2,909 | 27 days | -3.4% | -17.9% to +11.1% | -30.8% to +24.0% | ±27.4% | **no demonstrated edge** |
-| spread_h2 | high_major | 744 | 16 days | -15.7% | -32.5% to +1.1% | -47.4% to +16.1% | ±31.7% | **not evidence** — this market's settlement rule is one this lab cannot verify, so its 744 rows measure the rule as much as the model |
-| spread_h2 | low_major | 112 | 11 days | -6.9% | -34.2% to +20.4% | -58.5% to +44.7% | — | **not evidence** — this market's settlement rule is one this lab cannot verify, so its 112 rows measure the rule as much as the model |
-| spread_h2 | mid_major | 470 | 89 games | +9.2% | -10.3% to +28.7% | -27.6% to +46.0% | ±36.8% | **not evidence** — this market's settlement rule is one this lab cannot verify, so its 470 rows measure the rule as much as the model |
-| team_total | high_major | 1,648 | 459 games | -1.8% | -10.5% to +6.9% | -18.3% to +14.7% | ±16.5% | **no demonstrated edge** |
-| team_total | low_major | 646 | 195 games | -5.0% | -19.8% to +9.7% | -32.9% to +22.8% | ±27.8% | **no demonstrated edge** |
-| team_total | mid_major | 1,913 | 490 games | -9.9% | -19.0% to -0.9% | -27.1% to +7.2% | ±17.1% | **no demonstrated edge** |
-| team_total_h1 | high_major | 4,691 | 364 games | -9.1% | -17.3% to -0.8% | -24.6% to +6.5% | ±15.6% | **no demonstrated edge** |
-| team_total_h1 | low_major | 864 | 130 games | +5.1% | -8.7% to +18.9% | -20.9% to +31.2% | ±26.0% | **no demonstrated edge** |
-| team_total_h1 | mid_major | 3,685 | 27 days | -7.7% | -20.8% to +5.4% | -32.4% to +17.1% | ±24.7% | **no demonstrated edge** |
-| team_total_h2 | high_major | 234 | 160 games | -3.0% | -14.8% to +8.7% | -25.2% to +19.1% | ±22.2% | **not evidence** — this market's settlement rule is one this lab cannot verify, so its 234 rows measure the rule as much as the model |
-| team_total_h2 | low_major | 60 | 10 days | -31.8% | -73.9% to +10.4% | -111.5% to +47.9% | — | **not evidence** — this market's settlement rule is one this lab cannot verify, so its 60 rows measure the rule as much as the model |
-| team_total_h2 | mid_major | 184 | 117 games | +12.8% | -9.9% to +35.6% | -30.1% to +55.8% | — | **not evidence** — this market's settlement rule is one this lab cannot verify, so its 184 rows measure the rule as much as the model |
-| total_points | high_major | 705 | 24 days | +1.1% | -11.0% to +13.1% | -21.8% to +23.9% | ±22.8% | **no demonstrated edge** |
-| total_points | low_major | 388 | 164 games | +0.0% | -15.7% to +15.7% | -29.7% to +29.7% | ±29.7% | **no demonstrated edge** |
-| total_points | mid_major | 895 | 24 days | -6.7% | -19.0% to +5.5% | -29.9% to +16.4% | ±23.2% | **no demonstrated edge** |
-| total_points_h1 | high_major | 2,116 | 22 days | -2.3% | -18.8% to +14.1% | -33.4% to +28.7% | ±31.1% | **no demonstrated edge** |
-| total_points_h1 | low_major | 881 | 89 games | -5.1% | -31.3% to +21.1% | -54.5% to +44.4% | ±49.5% | **no demonstrated edge** |
-| total_points_h1 | mid_major | 2,547 | 22 days | -4.7% | -23.6% to +14.1% | -40.4% to +30.9% | ±35.6% | **no demonstrated edge** |
+| moneyline_h1 | low_major | 56 | 56 games | +28.9% | -29.5% to +87.4% | -81.6% to +139.4% | — | **not enough evidence** — 56 bets, below 200 |
+| moneyline_h1 | mid_major | 151 | 27 days | -2.8% | -35.7% to +30.1% | -64.9% to +59.4% | — | **not enough evidence** — 151 bets, below 200 |
+| spread | high_major | 1,036 | 31 days | -4.6% | -14.2% to +4.9% | -22.7% to +13.4% | ±18.0% | **no demonstrated edge** |
+| spread | low_major | 415 | 205 games | +14.1% | +0.1% to +28.0% | -12.3% to +40.4% | ±26.3% | **no demonstrated edge** |
+| spread | mid_major | 1,092 | 31 days | +1.3% | -8.1% to +10.8% | -16.5% to +19.1% | ±17.8% | **no demonstrated edge** |
+| spread_h1 | high_major | 3,973 | 28 days | -7.1% | -19.2% to +4.9% | -30.0% to +15.7% | ±22.8% | **no demonstrated edge** |
+| spread_h1 | low_major | 913 | 25 days | +9.6% | -16.0% to +35.1% | -38.7% to +57.8% | ±48.2% | **no demonstrated edge** |
+| spread_h1 | mid_major | 2,934 | 28 days | -2.7% | -17.1% to +11.8% | -30.0% to +24.6% | ±27.3% | **no demonstrated edge** |
+| spread_h2 | high_major | 761 | 17 days | -13.2% | -30.4% to +4.1% | -45.7% to +19.4% | ±32.6% | **not evidence** — this market's settlement rule is one this lab cannot verify, so its 761 rows measure the rule as much as the model |
+| spread_h2 | low_major | 126 | 12 days | -5.8% | -29.9% to +18.4% | -51.4% to +39.9% | — | **not evidence** — this market's settlement rule is one this lab cannot verify, so its 126 rows measure the rule as much as the model |
+| spread_h2 | mid_major | 486 | 92 games | +9.7% | -9.2% to +28.6% | -26.0% to +45.4% | ±35.7% | **not evidence** — this market's settlement rule is one this lab cannot verify, so its 486 rows measure the rule as much as the model |
+| team_total | high_major | 1,657 | 462 games | -1.6% | -10.2% to +7.1% | -18.0% to +14.9% | ±16.4% | **no demonstrated edge** |
+| team_total | low_major | 662 | 204 games | -6.2% | -20.6% to +8.2% | -33.5% to +21.1% | ±27.3% | **no demonstrated edge** |
+| team_total | mid_major | 1,922 | 494 games | -9.8% | -18.8% to -0.7% | -26.8% to +7.3% | ±17.1% | **no demonstrated edge** |
+| team_total_h1 | high_major | 4,694 | 366 games | -9.0% | -17.2% to -0.8% | -24.5% to +6.5% | ±15.5% | **no demonstrated edge** |
+| team_total_h1 | low_major | 881 | 138 games | +5.0% | -8.5% to +18.5% | -20.6% to +30.6% | ±25.6% | **no demonstrated edge** |
+| team_total_h1 | mid_major | 3,690 | 28 days | -7.7% | -20.8% to +5.4% | -32.4% to +17.0% | ±24.7% | **no demonstrated edge** |
+| team_total_h2 | high_major | 238 | 163 games | -2.3% | -13.9% to +9.3% | -24.2% to +19.6% | ±21.9% | **not evidence** — this market's settlement rule is one this lab cannot verify, so its 238 rows measure the rule as much as the model |
+| team_total_h2 | low_major | 64 | 29 games | -33.1% | -71.6% to +5.4% | -105.8% to +39.7% | — | **not evidence** — this market's settlement rule is one this lab cannot verify, so its 64 rows measure the rule as much as the model |
+| team_total_h2 | mid_major | 189 | 120 games | +13.8% | -8.2% to +35.8% | -27.8% to +55.4% | — | **not evidence** — this market's settlement rule is one this lab cannot verify, so its 189 rows measure the rule as much as the model |
+| total_points | high_major | 708 | 287 games | +0.9% | -11.1% to +12.9% | -21.8% to +23.6% | ±22.7% | **no demonstrated edge** |
+| total_points | low_major | 406 | 171 games | -3.9% | -19.3% to +11.5% | -33.0% to +25.2% | ±29.1% | **no demonstrated edge** |
+| total_points | mid_major | 908 | 25 days | -6.4% | -18.5% to +5.7% | -29.2% to +16.5% | ±22.9% | **no demonstrated edge** |
+| total_points_h1 | high_major | 2,120 | 23 days | -2.2% | -18.6% to +14.2% | -33.2% to +28.8% | ±31.0% | **no demonstrated edge** |
+| total_points_h1 | low_major | 977 | 96 games | -9.6% | -34.3% to +15.1% | -56.4% to +37.2% | ±46.8% | **no demonstrated edge** |
+| total_points_h1 | mid_major | 2,556 | 23 days | -4.7% | -23.4% to +14.1% | -40.2% to +30.8% | ±35.5% | **no demonstrated edge** |
 | total_points_h2 | high_major | 673 | 126 games | -11.5% | -28.0% to +5.1% | -42.8% to +19.9% | ±31.3% | **not evidence** — this market's settlement rule is one this lab cannot verify, so its 673 rows measure the rule as much as the model |
-| total_points_h2 | low_major | 97 | 20 games | +18.7% | -26.5% to +63.8% | -66.7% to +104.0% | — | **not evidence** — this market's settlement rule is one this lab cannot verify, so its 97 rows measure the rule as much as the model |
-| total_points_h2 | mid_major | 469 | 89 games | +4.8% | -16.7% to +26.2% | -35.8% to +45.3% | ±40.5% | **not evidence** — this market's settlement rule is one this lab cannot verify, so its 469 rows measure the rule as much as the model |
+| total_points_h2 | low_major | 111 | 10 days | +4.8% | -39.3% to +48.8% | -78.5% to +88.1% | — | **not evidence** — this market's settlement rule is one this lab cannot verify, so its 111 rows measure the rule as much as the model |
+| total_points_h2 | mid_major | 490 | 92 games | +8.6% | -12.5% to +29.7% | -31.3% to +48.5% | ±39.9% | **not evidence** — this market's settlement rule is one this lab cannot verify, so its 490 rows measure the rule as much as the model |
 
 ### Bets by tier
 
 | Tier | Bets | Clusters | ROI | 95% interval | Family-corrected | Could detect | Verdict |
 |:---|---:|---:|---:|:---|:---|---:|:---|
-| high_major | 42,869 | 30 days | -4.4% | -11.7% to +2.9% | -18.2% to +9.4% | ±13.8% | **no demonstrated edge** |
-| low_major | 16,598 | 226 games | +1.7% | -7.7% to +11.0% | -16.0% to +19.3% | ±17.6% | **no demonstrated edge** |
-| mid_major | 43,458 | 30 days | -7.6% | -14.4% to -0.8% | -20.4% to +5.3% | ±12.9% | **no demonstrated edge** |
+| high_major | 43,083 | 31 days | -4.2% | -11.4% to +3.1% | -17.9% to +9.6% | ±13.8% | **no demonstrated edge** |
+| low_major | 17,369 | 236 games | -0.7% | -9.8% to +8.5% | -17.9% to +16.6% | ±17.3% | **no demonstrated edge** |
+| mid_major | 43,783 | 31 days | -7.5% | -14.2% to -0.7% | -20.3% to +5.3% | ±12.8% | **no demonstrated edge** |
 
-3,043 rows are held out of this roll-up because their market's settlement rule is one this lab cannot verify. They appear per market above, marked **not evidence**. They are excluded from an aggregate rather than averaged into one, because a number that is not evidence must not be folded into a number presented as evidence.
+3,138 rows are held out of this roll-up because their market's settlement rule is one this lab cannot verify. They appear per market above, marked **not evidence**. They are excluded from an aggregate rather than averaged into one, because a number that is not evidence must not be folded into a number presented as evidence.
 
 **Settlement ambiguity.** `spread_h2`, `team_total_h2`, `total_points_h2` settle including overtime here, which is the convention at most US books and not a fact about basketball. This lab cannot read a book's rulebook, so those rows measure the settlement rule as well as the model.
 
