@@ -564,3 +564,6 @@ slate_date,card_slot,event_id,commence_time,home_team,away_team,market,segment,p
 2026-12-05,morning,e368a501444a8a2d0ab5f7af02a532af,2026-12-05T21:00:00Z,Nicholls St Colonels,Texas A&M-CC Islanders,moneyline,game,,home,,112.0,112.0,fanduel,0.428155681175866,0.023793412481176945,low_major,state
 2026-12-05,morning,383d2af36799a8f35e744b3e34a1c87c,2026-12-05T19:00:00Z,UNC Greensboro Spartans,Furman Paladins,moneyline,game,,away,,-305.0,-305.0,betonlineag,0.7632641047053468,0.020701870017958868,low_major,state
 2026-12-05,morning,cf3bb129aa080815b9483f68e384ef76,2026-12-05T19:15:00Z,New Mexico Lobos,New Mexico St Aggies,spread,game,,away,19.0,-101.0,-101.0,lowvig,0.646931396904166,0.021343054270954953,mid_major,state
+2026-12-05,morning,130c882a01e15cd814881b528c23f252,2026-12-05T19:00:00Z,Lindenwood Lions,Omaha Mavericks,alternate_spread,game,,away,-12.5,500.0,492.0,williamhill_us,0.08258726172581118,0.08520137971710384,low_major,state
+2026-12-05,morning,f8ca369ced72b833e2901d40329aa2d0,2026-12-05T19:00:00Z,Drexel Dragons,La Salle Explorers,alternate_spread,game,,home,4.5,-170.0,-171.0,betmgm,0.5676309288156398,0.05398826861157313,mid_major,state
+2026-12-05,morning,a23ba8c8aa8cda399eff9360ac7c3687,2026-12-05T19:00:00Z,Colgate Raiders,Cornell Big Red,moneyline,game,,away,,186.0,186.0,rebet,0.3552288679514057,0.020925659528172602,mid_major,state

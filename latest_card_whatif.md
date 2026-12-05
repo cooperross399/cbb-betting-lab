@@ -2,20 +2,20 @@
 
 Each slot's candidates (every wager that cleared the flat 2% bar and every gate except the stricter bars) replayed through the card's rules as they stand today, and again with each rule switched the other way, one at a time. Graded by the forward ledger's settlement at the candidate's own price, sized on the record's 1u ladder. **Per tier; the column under each rule is what switching it would have changed**, in units. A small sample, and not a demonstrated effect either way.
 
-**Window:** 2026-11-26 to 2026-12-05 (10 slate day(s), 611 candidate(s)).
+**Window:** 2026-11-26 to 2026-12-05 (10 slate day(s), 605 candidate(s)).
 
 | Variant | high-major | mid-major | low-major |
 |:---|---:|---:|---:|
-| Today's card | 7-4-0 +3.32u (+32.1%, n=11, 2 pending) | 14-8-0 +5.84u (+16.1%, n=22, 5 pending) | 12-11-0 +0.33u (+1.2%, n=23, 8 pending) |
-| Without: 5% bar on alt ladders and team totals (decision 116) | 18-12-0 +1.01u (+1.9%, n=30, 2 pending) | 36-24-0 -10.32u (-7.6%, n=60, 9 pending) | 30-23-0 -8.37u (-8.5%, n=53, 9 pending) |
-| With: 4% bar at -150 or shorter (decision 116, off since 120) | 7-4-0 +3.32u (+32.1%, n=11, 2 pending) | 9-7-0 +3.26u (+16.3%, n=16, 5 pending) | 12-11-0 +0.33u (+1.2%, n=23, 6 pending) |
-| Without: 4% bar on the evening card's new games (decision 116) | 7-6-0 +2.52u (+22.6%, n=13, 2 pending) | 14-8-0 +5.84u (+16.1%, n=22, 5 pending) | 15-12-0 +0.38u (+1.2%, n=27, 8 pending) |
-| Without: evening re-lists only at the morning's number (decision 116) | 7-4-0 +3.32u (+32.1%, n=11, 2 pending) | 14-8-0 +5.84u (+16.1%, n=22, 5 pending) | 12-11-0 +0.33u (+1.2%, n=23, 8 pending) |
-| Without: 7% bar on alt spreads at +200 or longer (decision 120) | 8-5-0 +4.22u (+36.6%, n=13, 2 pending) | 14-9-0 +5.02u (+13.8%, n=23, 5 pending) | 12-11-0 +0.33u (+1.2%, n=23, 8 pending) |
-| Without: big edges shrunk, moneylines first, for a game's slot (decision 120) | 7-4-0 +3.32u (+32.1%, n=11, 2 pending) | 14-8-0 +5.84u (+16.1%, n=22, 5 pending) | 12-11-0 +0.28u (+1.0%, n=23, 8 pending) |
-| Without: evening new games at half size (decision 120) | 7-4-0 +4.37u (+38.5%, n=11, 2 pending) | 14-8-0 +5.82u (+15.4%, n=22, 5 pending) | 12-11-0 -0.17u (-0.6%, n=23, 8 pending) |
-| Without: 5% bar on first-half totals (decision 126) | 8-10-0 -2.31u (-13.6%, n=18, 2 pending) | 16-11-0 +5.37u (+13.1%, n=27, 5 pending) | 12-11-0 +0.33u (+1.2%, n=23, 8 pending) |
-| Without: 5% bar on first-half spreads (decision 128) | 7-8-0 -0.68u (-4.7%, n=15, 2 pending) | 14-13-0 +0.79u (+1.9%, n=27, 5 pending) | 12-11-0 +0.33u (+1.2%, n=23, 8 pending) |
+| Today's card | 7-4-0 +3.32u (+32.1%, n=11, 1 pending) | 14-8-0 +5.84u (+16.1%, n=22, 5 pending) | 12-11-0 +0.33u (+1.2%, n=23, 3 pending) |
+| Without: 5% bar on alt ladders and team totals (decision 116) | 18-12-0 +1.01u (+1.9%, n=30, 3 pending) | 36-24-0 -10.32u (-7.6%, n=60, 7 pending) | 30-23-0 -8.37u (-8.5%, n=53, 10 pending) |
+| With: 4% bar at -150 or shorter (decision 116, off since 120) | 7-4-0 +3.32u (+32.1%, n=11, 1 pending) | 9-7-0 +3.26u (+16.3%, n=16, 5 pending) | 12-11-0 +0.33u (+1.2%, n=23, 1 pending) |
+| Without: 4% bar on the evening card's new games (decision 116) | 7-6-0 +2.52u (+22.6%, n=13, 1 pending) | 14-8-0 +5.84u (+16.1%, n=22, 5 pending) | 15-12-0 +0.38u (+1.2%, n=27, 3 pending) |
+| Without: evening re-lists only at the morning's number (decision 116) | 7-4-0 +3.32u (+32.1%, n=11, 1 pending) | 14-8-0 +5.84u (+16.1%, n=22, 5 pending) | 12-11-0 +0.33u (+1.2%, n=23, 3 pending) |
+| Without: 7% bar on alt spreads at +200 or longer (decision 120) | 8-5-0 +4.22u (+36.6%, n=13, 1 pending) | 14-9-0 +5.02u (+13.8%, n=23, 5 pending) | 12-11-0 +0.33u (+1.2%, n=23, 3 pending) |
+| Without: big edges shrunk, moneylines first, for a game's slot (decision 120) | 7-4-0 +3.32u (+32.1%, n=11, 1 pending) | 14-8-0 +5.84u (+16.1%, n=22, 5 pending) | 12-11-0 +0.28u (+1.0%, n=23, 3 pending) |
+| Without: evening new games at half size (decision 120) | 7-4-0 +4.37u (+38.5%, n=11, 1 pending) | 14-8-0 +5.82u (+15.4%, n=22, 5 pending) | 12-11-0 -0.17u (-0.6%, n=23, 3 pending) |
+| Without: 5% bar on first-half totals (decision 126) | 8-10-0 -2.31u (-13.6%, n=18, 1 pending) | 16-11-0 +5.37u (+13.1%, n=27, 5 pending) | 12-11-0 +0.33u (+1.2%, n=23, 3 pending) |
+| Without: 5% bar on first-half spreads (decision 128) | 7-8-0 -0.68u (-4.7%, n=15, 2 pending) | 14-13-0 +0.79u (+1.9%, n=27, 5 pending) | 12-11-0 +0.33u (+1.2%, n=23, 3 pending) |
 
 **Units each switch would have changed against today's card** (positive: the switch would have earned more).
 
