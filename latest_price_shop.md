@@ -1,24 +1,23 @@
 # CBB price shop
 
-As of 2026-12-05T01:16+00:00. Every main-market side where one book's price beats the market's fair price (the median of 3+ books' own no-vig quotes) by at least 2%. No model is read: this is a slow book, not an opinion about the game. Advice only; the card does not read it.
+As of 2026-12-05T02:17+00:00. Every main-market side where one book's price beats the market's fair price (the median of 3+ books' own no-vig quotes) by at least 2%. No model is read: this is a slow book, not an opinion about the game. Advice only; the card does not read it.
 
 ## Right now
 
-From the capture of 2026-12-05T01:13:40+00:00.
+From the capture of 2026-12-05T02:13:42+00:00.
 
 | Tip (UTC) | Game | Side | Book | Price | Fair | Edge |
 |:---|:---|:---|:---|---:|---:|---:|
-| 2026-12-05 18:00 | Nebraska Cornhuskers at Creighton Bluejays | home -1.5 | betparx | +102 | -105 | +3.3% |
-| 2026-12-05 19:00 | Omaha Mavericks at Lindenwood Lions | home -1.5 | espnbet | +100 | -104 | +2.1% |
+| 2026-12-05 03:00 | Hawai'i Rainbow Warriors at Loyola Marymount Lions | away moneyline | hardrockbet | +150 | +144 | +2.5% |
+| 2026-12-05 17:30 | Florida Atlantic Owls at St. Bonaventure Bonnies | home -6.5 | espnbet | +100 | -108 | +3.7% |
+| 2026-12-05 19:00 | Omaha Mavericks at Lindenwood Lions | home +1.5 | espnbet | -105 | -111 | +2.6% |
 | 2026-12-05 20:00 | UTSA Roadrunners at South Alabama Jaguars | home -5.5 | betparx | +107 | -100 | +3.5% |
-| 2026-12-05 20:00 | Washington Huskies at Utah Utes | home -1.5 | draftkings | +115 | +109 | +3.1% |
-| 2026-12-05 20:00 | Washington Huskies at Utah Utes | away moneyline | draftkings | +114 | +109 | +2.4% |
 | 2026-12-06 01:00 | Purdue Boilermakers at Iowa State Cyclones | home -6.5 | courtside | -110 | -117 | +3.0% |
-| 2026-12-06 04:30 | Gonzaga Bulldogs at UCLA Bruins | away moneyline | espnbet | +115 | +110 | +2.5% |
+| 2026-12-06 02:00 | Idaho State Bengals at Utah Tech Trailblazers | home -2.5 | espnbet | +100 | -105 | +2.3% |
 
 ## Did the shops beat the close?
 
-Each side's first shop, graded against the fair price of the same side at the same line at the last capture before tip (473 capture(s) read). Per tier, clustered by game, corrected across 236 cumulative hypotheses (x1.8901); a tier needs 30 graded sides for an interval. Closing-line value is not a return.
+Each side's first shop, graded against the fair price of the same side at the same line at the last capture before tip (474 capture(s) read). Per tier, clustered by game, corrected across 236 cumulative hypotheses (x1.8901); a tier needs 30 graded sides for an interval. Closing-line value is not a return.
 
 | Tier | Shops | Graded | Games | Mean CLV | Corrected | Beat the close | Line gone at close |
 |:---|---:|---:|---:|---:|:---|---:|---:|
