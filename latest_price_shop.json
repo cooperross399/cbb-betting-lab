@@ -1,24 +1,8 @@
 {
   "alert_edge": 0.03,
-  "alerts": [
-    {
-      "american": -108,
-      "away_team": "Bethune-Cookman Wildcats",
-      "book": "lowvig",
-      "books": 6,
-      "commence": "2026-12-06T00:00:00+00:00",
-      "edge": 0.0538,
-      "event_id": "642621e985622dd4f02ef507ccfc34d3",
-      "fair_american": -121,
-      "game": "Bethune-Cookman Wildcats at Marshall Thundering Herd",
-      "home_team": "Marshall Thundering Herd",
-      "line": 153.5,
-      "market": "total_points",
-      "selection": "over"
-    }
-  ],
-  "as_of": "2026-12-05T15:42+00:00",
-  "captures": 477,
+  "alerts": [],
+  "as_of": "2026-12-05T17:13+00:00",
+  "captures": 478,
   "cells": [
     {
       "beat_close": 0.6538461538461539,
@@ -54,13 +38,13 @@
       "ungraded": 15
     },
     {
-      "beat_close": 0.6458333333333334,
-      "games": 39,
-      "graded": 48,
-      "high": 0.4102102287263598,
-      "low": -0.10378545039694029,
-      "mean": 0.15321238916470978,
-      "shops": 64,
+      "beat_close": 0.64,
+      "games": 41,
+      "graded": 50,
+      "high": 0.3937495922673775,
+      "low": -0.10025479040950627,
+      "mean": 0.14674740092893562,
+      "shops": 66,
       "tier": "unplaced",
       "ungraded": 16
     }
@@ -68,22 +52,37 @@
   "correction_factor": 1.8900513765805054,
   "current": [
     {
-      "american": -108,
-      "away_team": "Bethune-Cookman Wildcats",
-      "book": "lowvig",
-      "books": 6,
-      "commence": "2026-12-06T00:00:00+00:00",
-      "edge": 0.0538,
-      "event_id": "642621e985622dd4f02ef507ccfc34d3",
-      "fair_american": -121,
-      "game": "Bethune-Cookman Wildcats at Marshall Thundering Herd",
-      "home_team": "Marshall Thundering Herd",
-      "line": 153.5,
-      "market": "total_points",
-      "selection": "over"
+      "american": -152,
+      "away_team": "East Tennessee St Buccaneers",
+      "book": "fanduel",
+      "books": 20,
+      "commence": "2026-12-05T18:00:00+00:00",
+      "edge": 0.0283,
+      "event_id": "e1b19a0a2a77631c3f113ffa53b107bb",
+      "fair_american": -163,
+      "game": "East Tennessee St Buccaneers at VMI Keydets",
+      "home_team": "VMI Keydets",
+      "line": null,
+      "market": "moneyline",
+      "selection": "away"
+    },
+    {
+      "american": -110,
+      "away_team": "Youngstown St Penguins",
+      "book": "fanduel",
+      "books": 11,
+      "commence": "2026-12-05T18:00:00+00:00",
+      "edge": 0.0268,
+      "event_id": "2b26f11ddd1b81783c66f5014d244e08",
+      "fair_american": -116,
+      "game": "Youngstown St Penguins at Robert Morris Colonials",
+      "home_team": "Robert Morris Colonials",
+      "line": 1.5,
+      "market": "spread",
+      "selection": "away"
     }
   ],
-  "latest_capture": "2026-12-05T15:38:26+00:00",
+  "latest_capture": "2026-12-05T17:09:47+00:00",
   "looks": 236,
   "min_books": 3,
   "shop_edge": 0.02
