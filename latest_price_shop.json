@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-05T22:17+00:00",
-  "captures": 485,
+  "as_of": "2026-12-05T23:17+00:00",
+  "captures": 486,
   "cells": [
     {
       "beat_close": 0.6538461538461539,
@@ -50,24 +50,8 @@
     }
   ],
   "correction_factor": 1.8900513765805054,
-  "current": [
-    {
-      "american": 100,
-      "away_team": "NC State Wolfpack",
-      "book": "espnbet",
-      "books": 8,
-      "commence": "2026-12-07T00:00:00+00:00",
-      "edge": 0.0209,
-      "event_id": "5397f77906b07dc8d4f9f6ff01330db8",
-      "fair_american": -104,
-      "game": "NC State Wolfpack at Tennessee Volunteers",
-      "home_team": "Tennessee Volunteers",
-      "line": -4.5,
-      "market": "spread",
-      "selection": "home"
-    }
-  ],
-  "latest_capture": "2026-12-05T22:13:36+00:00",
+  "current": [],
+  "latest_capture": "2026-12-05T23:13:40+00:00",
   "looks": 236,
   "min_books": 3,
   "shop_edge": 0.02
