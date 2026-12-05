@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-05T18:03+00:00",
-  "captures": 480,
+  "as_of": "2026-12-05T18:49+00:00",
+  "captures": 481,
   "cells": [
     {
       "beat_close": 0.6538461538461539,
@@ -55,9 +55,9 @@
       "american": -110,
       "away_team": "TCU Horned Frogs",
       "book": "betmgm",
-      "books": 8,
+      "books": 9,
       "commence": "2026-12-05T19:00:00+00:00",
-      "edge": 0.0299,
+      "edge": 0.0287,
       "event_id": "8d8ed409a15127a371f18be12c576bf8",
       "fair_american": -117,
       "game": "TCU Horned Frogs at Notre Dame Fighting Irish",
@@ -65,6 +65,21 @@
       "line": 1.5,
       "market": "spread",
       "selection": "home"
+    },
+    {
+      "american": 105,
+      "away_team": "Furman Paladins",
+      "book": "fanatics",
+      "books": 7,
+      "commence": "2026-12-05T19:00:00+00:00",
+      "edge": 0.025,
+      "event_id": "383d2af36799a8f35e744b3e34a1c87c",
+      "fair_american": 100,
+      "game": "Furman Paladins at UNC Greensboro Spartans",
+      "home_team": "UNC Greensboro Spartans",
+      "line": -7.5,
+      "market": "spread",
+      "selection": "away"
     },
     {
       "american": 104,
@@ -82,7 +97,7 @@
       "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-05T18:00:47+00:00",
+  "latest_capture": "2026-12-05T18:45:51+00:00",
   "looks": 236,
   "min_books": 3,
   "shop_edge": 0.02
