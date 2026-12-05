@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-05T18:49+00:00",
-  "captures": 481,
+  "as_of": "2026-12-05T19:20+00:00",
+  "captures": 482,
   "cells": [
     {
       "beat_close": 0.6538461538461539,
@@ -38,66 +38,20 @@
       "ungraded": 15
     },
     {
-      "beat_close": 0.6296296296296297,
-      "games": 44,
-      "graded": 54,
-      "high": 0.36514948813844694,
-      "low": -0.0940708989655614,
-      "mean": 0.13553929458644276,
-      "shops": 73,
+      "beat_close": 0.6557377049180327,
+      "games": 50,
+      "graded": 61,
+      "high": 0.32581613391684067,
+      "low": -0.08155034172923885,
+      "mean": 0.12213289609380092,
+      "shops": 85,
       "tier": "unplaced",
-      "ungraded": 19
+      "ungraded": 24
     }
   ],
   "correction_factor": 1.8900513765805054,
-  "current": [
-    {
-      "american": -110,
-      "away_team": "TCU Horned Frogs",
-      "book": "betmgm",
-      "books": 9,
-      "commence": "2026-12-05T19:00:00+00:00",
-      "edge": 0.0287,
-      "event_id": "8d8ed409a15127a371f18be12c576bf8",
-      "fair_american": -117,
-      "game": "TCU Horned Frogs at Notre Dame Fighting Irish",
-      "home_team": "Notre Dame Fighting Irish",
-      "line": 1.5,
-      "market": "spread",
-      "selection": "home"
-    },
-    {
-      "american": 105,
-      "away_team": "Furman Paladins",
-      "book": "fanatics",
-      "books": 7,
-      "commence": "2026-12-05T19:00:00+00:00",
-      "edge": 0.025,
-      "event_id": "383d2af36799a8f35e744b3e34a1c87c",
-      "fair_american": 100,
-      "game": "Furman Paladins at UNC Greensboro Spartans",
-      "home_team": "UNC Greensboro Spartans",
-      "line": -7.5,
-      "market": "spread",
-      "selection": "away"
-    },
-    {
-      "american": 104,
-      "away_team": "Illinois St Redbirds",
-      "book": "lowvig",
-      "books": 15,
-      "commence": "2026-12-05T19:00:00+00:00",
-      "edge": 0.02,
-      "event_id": "f884475eeded731f66cb182bc7650b9c",
-      "fair_american": -100,
-      "game": "Illinois St Redbirds at Chicago St Cougars",
-      "home_team": "Chicago St Cougars",
-      "line": 15.5,
-      "market": "spread",
-      "selection": "home"
-    }
-  ],
-  "latest_capture": "2026-12-05T18:45:51+00:00",
+  "current": [],
+  "latest_capture": "2026-12-05T19:16:41+00:00",
   "looks": 236,
   "min_books": 3,
   "shop_edge": 0.02
