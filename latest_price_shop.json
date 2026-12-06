@@ -1,24 +1,8 @@
 {
   "alert_edge": 0.03,
-  "alerts": [
-    {
-      "american": 350,
-      "away_team": "Navy Midshipmen",
-      "book": "betrivers",
-      "books": 17,
-      "commence": "2026-12-06T19:00:00+00:00",
-      "edge": 0.0532,
-      "event_id": "cd67126739aba270c411f512e4e082cb",
-      "fair_american": 327,
-      "game": "Navy Midshipmen at Air Force Falcons",
-      "home_team": "Air Force Falcons",
-      "line": null,
-      "market": "moneyline",
-      "selection": "away"
-    }
-  ],
-  "as_of": "2026-12-06T17:46+00:00",
-  "captures": 494,
+  "alerts": [],
+  "as_of": "2026-12-06T17:57+00:00",
+  "captures": 495,
   "cells": [
     {
       "beat_close": 0.6440677966101694,
@@ -83,7 +67,7 @@
       "selection": "away"
     }
   ],
-  "latest_capture": "2026-12-06T17:41:45+00:00",
+  "latest_capture": "2026-12-06T17:53:39+00:00",
   "looks": 236,
   "min_books": 3,
   "shop_edge": 0.02
