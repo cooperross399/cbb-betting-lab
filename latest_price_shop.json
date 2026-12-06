@@ -1,8 +1,24 @@
 {
   "alert_edge": 0.03,
-  "alerts": [],
-  "as_of": "2026-12-06T00:17+00:00",
-  "captures": 487,
+  "alerts": [
+    {
+      "american": 155,
+      "away_team": "Louisiana Tech Bulldogs",
+      "book": "betparx",
+      "books": 10,
+      "commence": "2026-12-06T21:00:00+00:00",
+      "edge": 0.0457,
+      "event_id": "78df9738edeafb9fb76135058219a3dd",
+      "fair_american": 144,
+      "game": "Louisiana Tech Bulldogs at Jacksonville St Gamecocks",
+      "home_team": "Jacksonville St Gamecocks",
+      "line": null,
+      "market": "moneyline",
+      "selection": "away"
+    }
+  ],
+  "as_of": "2026-12-06T01:16+00:00",
+  "captures": 488,
   "cells": [
     {
       "beat_close": 0.6538461538461539,
@@ -44,14 +60,30 @@
       "high": 0.31006734791552387,
       "low": -0.07239309920866205,
       "mean": 0.11883712435343091,
-      "shops": 91,
+      "shops": 92,
       "tier": "unplaced",
-      "ungraded": 26
+      "ungraded": 27
     }
   ],
   "correction_factor": 1.8900513765805054,
-  "current": [],
-  "latest_capture": "2026-12-06T00:13:42+00:00",
+  "current": [
+    {
+      "american": 155,
+      "away_team": "Louisiana Tech Bulldogs",
+      "book": "betparx",
+      "books": 10,
+      "commence": "2026-12-06T21:00:00+00:00",
+      "edge": 0.0457,
+      "event_id": "78df9738edeafb9fb76135058219a3dd",
+      "fair_american": 144,
+      "game": "Louisiana Tech Bulldogs at Jacksonville St Gamecocks",
+      "home_team": "Jacksonville St Gamecocks",
+      "line": null,
+      "market": "moneyline",
+      "selection": "away"
+    }
+  ],
+  "latest_capture": "2026-12-06T01:13:37+00:00",
   "looks": 236,
   "min_books": 3,
   "shop_edge": 0.02
