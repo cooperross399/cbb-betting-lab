@@ -1,10 +1,10 @@
 {
  "as_of": "2026-12-06",
- "picks": 576,
+ "picks": 577,
  "comments_read": 1,
  "outcomes": {
   "lost": 348,
-  "pending": 6,
+  "pending": 7,
   "won": 222
  },
  "clv": {
@@ -12684,6 +12684,28 @@
    "result": null,
    "closeProbability": 0.2066,
    "clv": -0.0259
+  },
+  {
+   "date": "2026-12-06",
+   "slot": "morning",
+   "eventId": "9198417dd7472b014f6fce53360329da",
+   "home": "Quinnipiac Bobcats",
+   "away": "Siena Saints",
+   "market": "alternate_spread",
+   "segment": "game",
+   "category": "ATS",
+   "selection": "away",
+   "line": -13.5,
+   "price": 325.0,
+   "betDownTo": 322.0,
+   "book": "rebet",
+   "model": 0.14193385889096835,
+   "edge": 0.07880374940194046,
+   "tier": "low_major",
+   "outcome": "pending",
+   "result": null,
+   "closeProbability": 0.1817,
+   "clv": -0.0536
   }
  ],
  "notes": [
