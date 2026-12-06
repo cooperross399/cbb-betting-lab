@@ -12616,8 +12616,8 @@
    "tier": "mid_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.7934,
-   "clv": 0.0373
+   "closeProbability": 0.7665,
+   "clv": 0.0104
   },
   {
    "date": "2026-12-06",
@@ -12638,8 +12638,8 @@
    "tier": "low_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.4009,
-   "clv": 0.0438
+   "closeProbability": 0.3452,
+   "clv": -0.0119
   },
   {
    "date": "2026-12-06",
@@ -12660,8 +12660,8 @@
    "tier": "mid_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.8183,
-   "clv": 0.0406
+   "closeProbability": 0.8623,
+   "clv": 0.0846
   },
   {
    "date": "2026-12-06",
@@ -12682,8 +12682,8 @@
    "tier": "low_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.2066,
-   "clv": -0.0259
+   "closeProbability": 0.2335,
+   "clv": 0.001
   },
   {
    "date": "2026-12-06",
@@ -12704,8 +12704,8 @@
    "tier": "low_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.1817,
-   "clv": -0.0536
+   "closeProbability": 0.2066,
+   "clv": -0.0287
   }
  ],
  "notes": [
