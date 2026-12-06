@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-06T17:57+00:00",
-  "captures": 495,
+  "as_of": "2026-12-06T18:47+00:00",
+  "captures": 496,
   "cells": [
     {
       "beat_close": 0.6440677966101694,
@@ -52,22 +52,22 @@
   "correction_factor": 1.8900513765805054,
   "current": [
     {
-      "american": 350,
-      "away_team": "Navy Midshipmen",
-      "book": "betrivers",
-      "books": 17,
+      "american": -110,
+      "away_team": "Sacred Heart Pioneers",
+      "book": "betmgm",
+      "books": 9,
       "commence": "2026-12-06T19:00:00+00:00",
-      "edge": 0.0532,
-      "event_id": "cd67126739aba270c411f512e4e082cb",
-      "fair_american": 327,
-      "game": "Navy Midshipmen at Air Force Falcons",
-      "home_team": "Air Force Falcons",
-      "line": null,
-      "market": "moneyline",
-      "selection": "away"
+      "edge": 0.0206,
+      "event_id": "ac16ffa6bff52bd529f9d5792a27fd14",
+      "fair_american": -115,
+      "game": "Sacred Heart Pioneers at Saint Peter's Peacocks",
+      "home_team": "Saint Peter's Peacocks",
+      "line": 1.5,
+      "market": "spread",
+      "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-06T17:53:39+00:00",
+  "latest_capture": "2026-12-06T18:43:13+00:00",
   "looks": 236,
   "min_books": 3,
   "shop_edge": 0.02
