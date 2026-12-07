@@ -23,8 +23,6 @@ slate_date,card_slot,event_id,commence_time,home_team,away_team,market,segment,p
 2026-11-02,morning,,,Grand Canyon Antelopes,Texas Southern Tigers,alternate_total_points,game,,over,147.5,143.0,128.0,courtside,0.512,0.0872,mid_major,comment
 2026-11-02,morning,,,Murray St Racers,Tennessee St Tigers,moneyline,game,,away,,450.0,417.0,betus,0.385,0.0855,mid_major,comment
 2026-11-02,morning,,,Arizona Wildcats,UCLA Bruins,alternate_total_points,game,,under,141.5,245.0,230.0,fanduel,0.276,0.0692,high_major,comment
-2026-11-02,morning,5b4208115143f6568999034cb79d82d8,2026-11-03T00:30:00Z,Penn State Nittany Lions,Canisius Golden Griffins,alternate_spread,game,,home,-28.5,250.0,237.0,hardrockbet,0.151,0.061900000000000004,high_major,comment
-2026-11-02,morning,77dc931bac3660e66c7d2d5f6f0cbb6a,2026-11-03T00:00:00Z,Pittsburgh Panthers,Rider Broncs,alternate_spread,game,,away,21.5,220.0,208.0,hardrockbet,0.602,0.061500000000000006,high_major,comment
 2026-11-02,morning,,,SMU Mustangs,Southern Jaguars,alternate_total_points,game,,over,155.5,-110.0,-119.0,hardrockbet,0.469,0.059000000000000004,high_major,comment
 2026-11-02,evening,,,Louisville Cardinals,Chattanooga Mocs,alternate_spread,game,,away,25.5,225.0,178.0,hardrockbet,0.65,0.1961,high_major,comment
 2026-11-02,evening,41369f9374342e6dccca913bf4498c8c,2026-11-03T01:00:00Z,Kansas Jayhawks,Fordham Rams,total_points_h1,h1,,over,74.5,235.0,200.0,fanduel,0.203,0.1402,high_major,comment
@@ -243,20 +241,14 @@ slate_date,card_slot,event_id,commence_time,home_team,away_team,market,segment,p
 2026-11-10,evening,,,Arkansas St Red Wolves,Tenn-Martin Skyhawks,spread_h1,h1,,away,2.5,110.0,110.0,bovada,0.376,0.0235,mid_major,comment
 2026-11-10,evening,d59d81aa5d936c398264a0634ed0daf2,2026-11-11T02:00:00Z,Fresno St Bulldogs,Georgia St Panthers,moneyline_h1,h1,,away,,175.0,175.0,bovada,0.32799999999999996,0.0222,mid_major,comment
 2026-11-10,evening,604069251e105a4695deda046f92b38b,2026-11-11T00:00:00Z,Central Michigan Chippewas,Youngstown St Penguins,spread_h1,h1,,away,0.5,115.0,115.0,bovada,0.509,0.022099999999999998,mid_major,comment
-2026-11-11,morning,015a3bad9e6d4b3ce108f6e7c663ed88,2026-11-12T00:00:00Z,UNC Wilmington Seahawks,Kent State Golden Flashes,spread_h1,h1,,home,-6.5,130.0,107.0,bovada,0.36700000000000005,0.1387,mid_major,comment
 2026-11-11,morning,9e33af22fe8e08e53ec595237d2c8ee9,2026-11-12T00:00:00Z,Holy Cross Crusaders,Furman Paladins,moneyline,game,,home,,600.0,538.0,espnbet,0.10800000000000001,0.12,low_major,comment
 2026-11-11,morning,,,Massachusetts Minutemen,UMass Lowell River Hawks,moneyline,game,,away,,600.0,538.0,espnbet,0.22,0.12,mid_major,comment
-2026-11-11,morning,6f26440351de53a17fb83781075b7698,2026-11-12T00:00:00Z,Delaware Blue Hens,James Madison Dukes,total_points_h1,h1,,under,67.5,160.0,138.0,bovada,0.401,0.11779999999999999,mid_major,comment
 2026-11-11,morning,,,Cal Baptist Lancers,Chicago St Cougars,spread_h1,h1,,away,3.5,155.0,136.0,bovada,0.43200000000000005,0.1023,low_major,comment
 2026-11-11,morning,,,Sam Houston St Bearkats,Pepperdine Waves,spread_h1,h1,,away,-2.5,120.0,107.0,bovada,0.22,0.087,mid_major,comment
 2026-11-11,morning,759951fe63ce023850658a6be1c38e38,2026-11-11T16:30:00Z,East Texas A&M Lions,Fairleigh Dickinson Knights,moneyline,game,,away,,600.0,569.0,fanatics,0.051,0.0678,low_major,comment
 2026-11-11,morning,,,Southern Miss Golden Eagles,Jackson St Tigers,spread_h1,h1,,home,-7.5,130.0,120.0,bovada,0.41200000000000003,0.0667,mid_major,comment
-2026-11-11,morning,3701dfd3294546a83cc0c666d61f49eb,2026-11-12T00:00:00Z,East Tennessee St Buccaneers,Campbell Fighting Camels,team_total_h1,h1,,home_under,34.5,115.0,107.0,draftkings,0.29,0.0645,mid_major,comment
-2026-11-11,morning,7519c97618a3f43c4af47a05aeb69e78,2026-11-12T03:00:00Z,Seattle Redhawks,UTSA Roadrunners,moneyline_h1,h1,,away,,550.0,524.0,williamhill_us,0.134,0.0636,mid_major,comment
-2026-11-11,morning,b4a1814a6efc7eb096e5ac5e857915b5,2026-11-11T20:00:00Z,Air Force Falcons,Loyola (Chi) Ramblers,total_points_h1,h1,,over,78.5,148.0,140.0,fanduel,0.17800000000000002,0.0583,mid_major,comment
 2026-11-11,morning,,,South Dakota St Jackrabbits,Valparaiso Beacons,spread_h1,h1,,home,-0.5,115.0,109.0,bovada,0.552,0.053200000000000004,mid_major,comment
 2026-11-11,morning,66797ed562dc7033f7796ca495f88219,2026-11-12T02:00:00Z,Nebraska Cornhuskers,Lindenwood Lions,team_total_h1,h1,,away_over,26.5,103.0,-101.0,draftkings,0.606,0.0449,high_major,comment
-2026-11-11,morning,eb4ac6c20fe9cf690a2a2409335a3341,2026-11-11T17:00:00Z,Florida A&M Rattlers,UMKC Kangaroos,moneyline,game,,home,,310.0,303.0,fanduel,0.191,0.0382,low_major,comment
 2026-11-11,morning,,,VMI Keydets,North Carolina Central Eagles,moneyline,game,,away,,303.0,303.0,courtside,0.337,0.020499999999999997,low_major,comment
 2026-11-11,morning,6f26440351de53a17fb83781075b7698,2026-11-12T00:00:00Z,Delaware Blue Hens,James Madison Dukes,total_points_h1,h1,,over,72.5,148.0,126.0,fanduel,0.402,0.12119999999999999,mid_major,comment
 2026-11-11,morning,,,Cal Baptist Lancers,Chicago St Cougars,spread_h1,h1,,away,4.5,125.0,111.0,bovada,0.514,0.0895,low_major,comment
@@ -549,19 +541,10 @@ slate_date,card_slot,event_id,commence_time,home_team,away_team,market,segment,p
 2026-12-04,morning,d1c0ca9a5a1ccc50b9529a5b15c2c630,2026-12-05T03:00:00Z,Loyola Marymount Lions,Hawai'i Rainbow Warriors,moneyline,game,,away,,155.0,153.0,circasports,0.27984209804864346,0.029821877870526592,mid_major,state
 2026-12-04,morning,7ffdaf144caf6d5958269a1c24a56d02,2026-12-05T00:00:00Z,Canisius Golden Griffins,Rider Broncs,spread,game,,away,2.5,109.0,109.0,lowvig,0.5020241909776616,0.021754858929818655,low_major,state
 2026-12-04,evening,7ffdaf144caf6d5958269a1c24a56d02,2026-12-05T00:00:00Z,Canisius Golden Griffins,Rider Broncs,moneyline,game,,home,,-140.0,-141.0,betonlineag,0.5890997046101822,0.02555086784022209,low_major,state
-2026-12-05,morning,130c882a01e15cd814881b528c23f252,2026-12-05T19:00:00Z,Lindenwood Lions,Omaha Mavericks,alternate_spread,game,,home,-13.5,500.0,467.0,williamhill_us,0.17563938272553975,0.1340668539898986,low_major,state
-2026-12-05,morning,6c2257ee73b58ab90dfba8da0ee07dc2,2026-12-05T19:00:00Z,Morehead St Eagles,Presbyterian Blue Hose,alternate_spread,game,,away,-12.5,340.0,321.0,bovada,0.21404129603101943,0.1191856305361303,low_major,state
 2026-12-05,morning,d8168638a3dd403a92a72adea7937daf,2026-12-06T00:00:00Z,Wichita St Shockers,Boise State Broncos,alternate_spread,game,,home,2.5,-260.0,-292.0,bovada,0.7461115188830593,0.08315048732643415,mid_major,state
-2026-12-05,morning,ecf86402b7d4ff4f0464f30627ba5d0c,2026-12-05T19:00:00Z,Green Bay Phoenix,Wright St Raiders,alternate_spread,game,,away,3.5,-320.0,-342.0,bovada,0.8793399570068847,0.0670003846672711,low_major,state
-2026-12-05,morning,00e0f6c67559be80f40a1cffc89bddfe,2026-12-05T19:00:00Z,SE Louisiana Lions,Incarnate Word Cardinals,alternate_spread,game,,home,3.5,-370.0,-392.0,bovada,0.7801365551898634,0.06272557655318933,low_major,state
 2026-12-05,morning,721332f422224b30c84505e76178c549,2026-12-05T20:00:00Z,Coastal Carolina Chanticleers,Winthrop Eagles,alternate_spread,game,,home,3.5,-250.0,-259.0,bovada,0.715062331210407,0.06077055669856901,mid_major,state
-2026-12-05,morning,0ea8f4e1ec02add89dd06f66a26f9d7a,2026-12-05T19:00:00Z,Delaware St Hornets,UMBC Retrievers,alternate_spread,game,,away,3.5,-250.0,-259.0,bovada,0.7383335013132742,0.060635790034796244,low_major,state
-2026-12-05,morning,58a98f438d123252a52b3677dbe5f3c1,2026-12-05T20:00:00Z,Central Michigan Chippewas,Ohio Bobcats,moneyline,game,,home,,120.0,116.0,betrivers,0.4404936312432695,0.04004917222101123,mid_major,state
-2026-12-05,morning,b837971ee6cd0cdbadd28a1cc27e175d,2026-12-05T21:00:00Z,Oregon Ducks,USC Trojans,alternate_spread,game,,away,3.5,-300.0,-311.0,bovada,0.7070297944815633,0.06004444893387717,high_major,state
 2026-12-05,morning,90b424f31cf7a0ba3bfbb7066dd30838,2026-12-06T00:00:00Z,CSU Fullerton Titans,Long Beach St 49ers,moneyline,game,,home,,-335.0,-350.0,fanduel,0.7916522683258552,0.030720753336139994,low_major,state
 2026-12-05,morning,2446b1aebafd2acd3f2d77f6a685372d,2026-12-05T20:00:00Z,Utah Utes,Washington Huskies,moneyline,game,,away,,110.0,109.0,rebet,0.52196611102381,0.028449426970851288,high_major,state
-2026-12-05,morning,2f209995ee97215bf5a6cda465b115f6,2026-12-05T19:00:00Z,Lehigh Mountain Hawks,Monmouth Hawks,moneyline,game,,away,,110.0,109.0,espnbet,0.5139750541156527,0.024948537427574857,mid_major,state
-2026-12-05,morning,e368a501444a8a2d0ab5f7af02a532af,2026-12-05T21:00:00Z,Nicholls St Colonels,Texas A&M-CC Islanders,moneyline,game,,home,,112.0,112.0,fanduel,0.428155681175866,0.023793412481176945,low_major,state
 2026-12-05,morning,383d2af36799a8f35e744b3e34a1c87c,2026-12-05T19:00:00Z,UNC Greensboro Spartans,Furman Paladins,moneyline,game,,away,,-305.0,-305.0,betonlineag,0.7632641047053468,0.020701870017958868,low_major,state
 2026-12-05,morning,cf3bb129aa080815b9483f68e384ef76,2026-12-05T19:15:00Z,New Mexico Lobos,New Mexico St Aggies,spread,game,,away,19.0,-101.0,-101.0,lowvig,0.646931396904166,0.021343054270954953,mid_major,state
 2026-12-05,morning,130c882a01e15cd814881b528c23f252,2026-12-05T19:00:00Z,Lindenwood Lions,Omaha Mavericks,alternate_spread,game,,away,-12.5,500.0,492.0,williamhill_us,0.08258726172581118,0.08520137971710384,low_major,state
@@ -570,9 +553,6 @@ slate_date,card_slot,event_id,commence_time,home_team,away_team,market,segment,p
 2026-12-05,evening,5afccd4f8edce7c495ceb57ee0c9bba5,2026-12-06T00:00:00Z,Lamar Cardinals,Northwestern St Demons,alternate_spread,game,,away,5.5,330.0,321.0,bovada,0.3151162312215675,0.094656540318933,low_major,state
 2026-12-05,evening,d8168638a3dd403a92a72adea7937daf,2026-12-06T00:00:00Z,Wichita St Shockers,Boise State Broncos,team_total_h1,h1,,away_over,36.5,104.0,-104.0,draftkings,0.5110544684612283,0.06550170843037195,mid_major,state
 2026-12-05,evening,feea164a9672e0e50627c7552d6dc622,2026-12-05T22:00:00Z,CSU Bakersfield Roadrunners,CSU Northridge Matadors,alternate_spread,game,,home,5.5,-175.0,-178.0,betmgm,0.6975637326306986,0.05738946049707372,low_major,state
-2026-12-06,morning,9198417dd7472b014f6fce53360329da,2026-12-06T19:00:00Z,Quinnipiac Bobcats,Siena Saints,alternate_spread,game,,away,-12.5,330.0,290.0,bovada,0.16172395118379868,0.18082041838420881,low_major,state
-2026-12-06,morning,cd67126739aba270c411f512e4e082cb,2026-12-06T19:00:00Z,Air Force Falcons,Navy Midshipmen,alternate_spread,game,,home,3.5,-350.0,-375.0,bovada,0.8396503118742974,0.06619537178748391,mid_major,state
 2026-12-06,morning,42cb4e04908218f8acca5bb57ff95e77,2026-12-06T20:30:00Z,Central Connecticut St Blue Devils,Brown Bears,alternate_spread,game,,away,3.5,-310.0,-324.0,bovada,0.7288423767766881,0.061919939292670145,mid_major,state
-2026-12-06,morning,67f5824f8cf577542f7c69584149bbfe,2026-12-06T21:00:00Z,Texas A&M Aggies,Arkansas-Pine Bluff Golden Lions,alternate_spread,game,,away,49.5,-110.0,-112.0,hardrockbet,0.628167690239946,0.059918947164615544,high_major,state
 2026-12-06,morning,47a2cbe2f72d31e2da1a4e76f588ff16,2026-12-06T18:00:00Z,Canisius Golden Griffins,Mt. St. Mary's Mountaineers,moneyline,game,,home,,180.0,178.0,circasports,0.5481862296094139,0.02892643455255639,low_major,state
 2026-12-06,morning,9198417dd7472b014f6fce53360329da,2026-12-06T19:00:00Z,Quinnipiac Bobcats,Siena Saints,alternate_spread,game,,away,-13.5,325.0,322.0,rebet,0.14193385889096835,0.07880374940194046,low_major,state
