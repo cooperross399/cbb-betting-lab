@@ -556,3 +556,4 @@ slate_date,card_slot,event_id,commence_time,home_team,away_team,market,segment,p
 2026-12-06,morning,42cb4e04908218f8acca5bb57ff95e77,2026-12-06T20:30:00Z,Central Connecticut St Blue Devils,Brown Bears,alternate_spread,game,,away,3.5,-310.0,-324.0,bovada,0.7288423767766881,0.061919939292670145,mid_major,state
 2026-12-06,morning,47a2cbe2f72d31e2da1a4e76f588ff16,2026-12-06T18:00:00Z,Canisius Golden Griffins,Mt. St. Mary's Mountaineers,moneyline,game,,home,,180.0,178.0,circasports,0.5481862296094139,0.02892643455255639,low_major,state
 2026-12-06,morning,9198417dd7472b014f6fce53360329da,2026-12-06T19:00:00Z,Quinnipiac Bobcats,Siena Saints,alternate_spread,game,,away,-13.5,325.0,322.0,rebet,0.14193385889096835,0.07880374940194046,low_major,state
+2026-12-07,evening,de448c5be050e1d5b535f85ec5e00c58,2026-12-08T00:00:00Z,VCU Rams,North Carolina Central Eagles,total_points_h1,h1,,over,67.5,145.0,142.0,bovada,0.42117041172519143,0.06674889118077298,mid_major,state

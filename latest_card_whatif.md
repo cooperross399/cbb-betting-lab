@@ -2,20 +2,20 @@
 
 Each slot's candidates (every wager that cleared the flat 2% bar and every gate except the stricter bars) replayed through the card's rules as they stand today, and again with each rule switched the other way, one at a time. Graded by the forward ledger's settlement at the candidate's own price, sized on the record's 1u ladder. **Per tier; the column under each rule is what switching it would have changed**, in units. A small sample, and not a demonstrated effect either way.
 
-**Window:** 2026-11-26 to 2026-12-07 (12 slate day(s), 697 candidate(s)).
+**Window:** 2026-11-26 to 2026-12-07 (12 slate day(s), 715 candidate(s)).
 
 | Variant | high-major | mid-major | low-major |
 |:---|---:|---:|---:|
-| Today's card | 7-5-0 +2.32u (+20.5%, n=12) | 17-12-0 +2.04u (+4.2%, n=29) | 16-14-0 +2.05u (+5.5%, n=30) |
-| Without: 5% bar on alt ladders and team totals (decision 116) | 25-13-0 +6.51u (+9.1%, n=38, 1 pending) | 42-30-0 -16.57u (-10.0%, n=72, 2 pending) | 40-29-0 -7.60u (-5.8%, n=69, 1 pending) |
-| With: 4% bar at -150 or shorter (decision 116, off since 120) | 7-5-0 +2.32u (+20.5%, n=12) | 12-11-0 -0.54u (-1.6%, n=23) | 15-13-0 +4.40u (+14.2%, n=28) |
-| Without: 4% bar on the evening card's new games (decision 116) | 7-8-0 +1.02u (+8.1%, n=15) | 17-13-0 +1.53u (+3.1%, n=30) | 21-15-0 +3.30u (+7.9%, n=36) |
-| Without: evening re-lists only at the morning's number (decision 116) | 7-5-0 +2.32u (+20.5%, n=12) | 17-12-0 +2.04u (+4.2%, n=29) | 16-14-0 +2.05u (+5.5%, n=30) |
-| Without: 7% bar on alt spreads at +200 or longer (decision 120) | 8-6-0 +3.22u (+25.7%, n=14) | 17-13-0 +1.22u (+2.5%, n=30) | 16-14-0 +2.05u (+5.5%, n=30) |
-| Without: big edges shrunk, moneylines first, for a game's slot (decision 120) | 7-5-0 +2.32u (+20.5%, n=12) | 17-12-0 +2.04u (+4.2%, n=29) | 16-14-0 +2.00u (+5.3%, n=30) |
-| Without: evening new games at half size (decision 120) | 7-5-0 +3.37u (+27.3%, n=12) | 17-12-0 +2.02u (+4.0%, n=29) | 16-14-0 +1.66u (+4.3%, n=30) |
-| Without: 5% bar on first-half totals (decision 126) | 8-11-0 -3.31u (-18.3%, n=19) | 19-15-0 +1.56u (+2.9%, n=34) | 16-14-0 +2.05u (+5.5%, n=30) |
-| Without: 5% bar on first-half spreads (decision 128) | 7-11-0 -3.68u (-21.2%, n=18) | 17-17-0 -3.00u (-5.5%, n=34) | 16-14-0 +2.05u (+5.5%, n=30) |
+| Today's card | 7-5-0 +2.32u (+20.5%, n=12, 1 pending) | 17-12-0 +2.04u (+4.2%, n=29, 1 pending) | 16-14-0 +2.05u (+5.5%, n=30) |
+| Without: 5% bar on alt ladders and team totals (decision 116) | 25-13-0 +6.51u (+9.1%, n=38, 1 pending) | 42-30-0 -16.57u (-10.0%, n=72, 3 pending) | 40-29-0 -7.60u (-5.8%, n=69, 1 pending) |
+| With: 4% bar at -150 or shorter (decision 116, off since 120) | 7-5-0 +2.32u (+20.5%, n=12, 1 pending) | 12-11-0 -0.54u (-1.6%, n=23, 1 pending) | 15-13-0 +4.40u (+14.2%, n=28) |
+| Without: 4% bar on the evening card's new games (decision 116) | 7-8-0 +1.02u (+8.1%, n=15, 1 pending) | 17-13-0 +1.53u (+3.1%, n=30, 1 pending) | 21-15-0 +3.30u (+7.9%, n=36) |
+| Without: evening re-lists only at the morning's number (decision 116) | 7-5-0 +2.32u (+20.5%, n=12, 1 pending) | 17-12-0 +2.04u (+4.2%, n=29, 1 pending) | 16-14-0 +2.05u (+5.5%, n=30) |
+| Without: 7% bar on alt spreads at +200 or longer (decision 120) | 8-6-0 +3.22u (+25.7%, n=14, 1 pending) | 17-13-0 +1.22u (+2.5%, n=30, 1 pending) | 16-14-0 +2.05u (+5.5%, n=30) |
+| Without: big edges shrunk, moneylines first, for a game's slot (decision 120) | 7-5-0 +2.32u (+20.5%, n=12, 1 pending) | 17-12-0 +2.04u (+4.2%, n=29, 1 pending) | 16-14-0 +2.00u (+5.3%, n=30) |
+| Without: evening new games at half size (decision 120) | 7-5-0 +3.37u (+27.3%, n=12, 1 pending) | 17-12-0 +2.02u (+4.0%, n=29, 1 pending) | 16-14-0 +1.66u (+4.3%, n=30) |
+| Without: 5% bar on first-half totals (decision 126) | 8-11-0 -3.31u (-18.3%, n=19, 1 pending) | 19-15-0 +1.56u (+2.9%, n=34, 1 pending) | 16-14-0 +2.05u (+5.5%, n=30, 1 pending) |
+| Without: 5% bar on first-half spreads (decision 128) | 7-11-0 -3.68u (-21.2%, n=18, 2 pending) | 17-17-0 -3.00u (-5.5%, n=34, 1 pending) | 16-14-0 +2.05u (+5.5%, n=30) |
 
 **Units each switch would have changed against today's card** (positive: the switch would have earned more).
 

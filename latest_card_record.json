@@ -1,10 +1,10 @@
 {
  "as_of": "2026-12-07",
- "picks": 557,
+ "picks": 558,
  "comments_read": 1,
  "outcomes": {
   "lost": 342,
-  "pending": 1,
+  "pending": 2,
   "won": 214
  },
  "clv": {
@@ -12266,6 +12266,28 @@
    "result": "win",
    "closeProbability": 0.2066,
    "clv": -0.0287
+  },
+  {
+   "date": "2026-12-07",
+   "slot": "evening",
+   "eventId": "de448c5be050e1d5b535f85ec5e00c58",
+   "home": "VCU Rams",
+   "away": "North Carolina Central Eagles",
+   "market": "total_points_h1",
+   "segment": "h1",
+   "category": "Totals",
+   "selection": "over",
+   "line": 67.5,
+   "price": 145.0,
+   "betDownTo": 142.0,
+   "book": "bovada",
+   "model": 0.42117041172519143,
+   "edge": 0.06674889118077298,
+   "tier": "mid_major",
+   "outcome": "pending",
+   "result": null,
+   "closeProbability": null,
+   "clv": null
   }
  ],
  "notes": [
