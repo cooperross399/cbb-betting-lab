@@ -297,6 +297,73 @@ def merge(*sources: Iterable[Mapping] | pd.DataFrame) -> pd.DataFrame:
     return data[keep].drop(columns=["_slot", "_src"]).reset_index(drop=True)
 
 
+#: How long before tip a later card of the same slot must have been made for
+#: its silence about a pick to count. Inside this window the card's own tip
+#: guard refuses the game (`gates.IMMINENT_MINUTES`), so a pick it did not
+#: re-list there was dropped for timing, not judgement, and is kept.
+SUPERSEDE_LEAD_MINUTES = 60
+
+
+def comment_slot(text: str) -> tuple[str, str] | None:
+    """The day and slot a published card names in its header, whether or not
+    it carries a *Selections* table: a no-selections card supersedes too."""
+    header = _HEADER.search(text or "")
+    if not header:
+        return None
+    return header.group(1), header.group(2).lower()
+
+
+def _utc(value: object) -> pd.Timestamp | None:
+    try:
+        stamp = pd.Timestamp(str(value or ""))
+    except (ValueError, TypeError):
+        return None
+    if pd.isna(stamp):
+        return None
+    return stamp.tz_localize("UTC") if stamp.tzinfo is None else stamp.tz_convert("UTC")
+
+
+def supersede(
+    carried: Iterable[Mapping] | pd.DataFrame,
+    republished: Iterable[Mapping] | pd.DataFrame,
+    *,
+    slate_date: str,
+    card_slot: str,
+    published_at: object,
+) -> pd.DataFrame:
+    """A slot published again replaces its earlier publication.
+
+    Found 2026-12-07: on 5 and 6 December the morning slot was published twice
+    about twenty minutes apart (a dispatched run, then the late scheduled
+    primary), and the card that reached the chat was the second. The record
+    kept every pick of the first as well, so it graded nine picks on 5 December
+    and three on 6 December that no delivered card ever carried.
+
+    A carried pick of the same day and slot is dropped when the later card
+    does not re-list it AND its game tipped more than
+    `SUPERSEDE_LEAD_MINUTES` after the later card was published, so the later
+    card saw the game and declined it. A pick whose game had tipped, or was
+    inside the tip guard, or whose tip time is unknown, is kept: the later card
+    could not have re-listed it. Every other day and slot is untouched."""
+    data = frame(carried)
+    if data.empty:
+        return data
+    when = _utc(published_at)
+    if when is None:
+        return data
+    later = frame(republished)
+    keys = set(map(tuple, _identity(later).itertuples(index=False))) if not later.empty else set()
+    ident = _identity(data)
+    same = (data["slate_date"].astype(str) == str(slate_date)) & (
+        data["card_slot"].astype(str).str.lower() == str(card_slot).lower()
+    )
+    tips = data["commence_time"].map(_utc)
+    seen = tips.map(lambda t: t is not None and t > when + pd.Timedelta(minutes=SUPERSEDE_LEAD_MINUTES))
+    relisted = pd.Series([tuple(k) in keys for k in ident.itertuples(index=False)], index=data.index)
+    drop = same & seen & ~relisted
+    return data[~drop].reset_index(drop=True)
+
+
 def read_selections(path: Path | str) -> pd.DataFrame:
     target = Path(path)
     if not target.is_file() or target.stat().st_size == 0:
