@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-07T22:57+00:00",
-  "captures": 511,
+  "as_of": "2026-12-07T23:50+00:00",
+  "captures": 512,
   "cells": [
     {
       "beat_close": 0.6440677966101694,
@@ -50,8 +50,39 @@
     }
   ],
   "correction_factor": 1.8900513765805054,
-  "current": [],
-  "latest_capture": "2026-12-07T22:54:05+00:00",
+  "current": [
+    {
+      "american": 110,
+      "away_team": "Houston Christian Huskies",
+      "book": "betrivers",
+      "books": 14,
+      "commence": "2026-12-08T00:00:00+00:00",
+      "edge": 0.0293,
+      "event_id": "4954a86f1ab3bf47807680c44f4e4e28",
+      "fair_american": 104,
+      "game": "Houston Christian Huskies at SE Louisiana Lions",
+      "home_team": "SE Louisiana Lions",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    },
+    {
+      "american": 106,
+      "away_team": "Fairleigh Dickinson Knights",
+      "book": "lowvig",
+      "books": 8,
+      "commence": "2026-12-08T00:00:00+00:00",
+      "edge": 0.0253,
+      "event_id": "de9ed11fb8698d10e806fb10858a5b7e",
+      "fair_american": 101,
+      "game": "Fairleigh Dickinson Knights at Fordham Rams",
+      "home_team": "Fordham Rams",
+      "line": 143.5,
+      "market": "total_points",
+      "selection": "under"
+    }
+  ],
+  "latest_capture": "2026-12-07T23:47:20+00:00",
   "looks": 236,
   "min_books": 3,
   "shop_edge": 0.02
