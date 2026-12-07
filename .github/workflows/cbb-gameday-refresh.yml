@@ -1037,7 +1037,25 @@ jobs:
           if [ -f card_comment.md ]; then
             cp card_comment.md "$COMMENTS/this_run.md"
           fi
-          python scripts/run_card_record.py --comments-dir "$COMMENTS"
+          # A slot card-feed holds more than once (5 and 6 December 2026: a
+          # dispatched morning run, then the late scheduled one) is graded as
+          # its LAST publication, the card that reached the chat. The newest
+          # hundred publications are listed (newest first) and, for each day
+          # and slot seen twice, the newest is written out under its
+          # publication time (`card_record.supersede`). Soft like the rest.
+          REPUB="$RUNNER_TEMP/card_republished"
+          mkdir -p "$REPUB"
+          gh api "repos/${{ github.repository }}/commits?sha=card-feed&path=latest_card_comment.md&per_page=100" \
+            --jq '.[] | [.sha, .commit.committer.date, .commit.message] | @tsv' 2>/dev/null \
+            | awk -F'\t' '$3 ~ /^card [0-9-]+ (morning|evening)/ { split($3, w, " "); key = w[2] " " w[3]; n[key]++; if (n[key] == 1) first[key] = $1 "\t" $2 }
+                END { for (k in n) if (n[k] > 1) print first[k] }' \
+            | while IFS="$(printf '\t')" read -r sha when; do
+                gh api -H "Accept: application/vnd.github.raw" \
+                  "repos/${{ github.repository }}/contents/latest_card_comment.md?ref=$sha" > "$REPUB/$when.md" \
+                  || rm -f "$REPUB/$when.md"
+              done || true
+          echo "Slots published more than once: $(ls "$REPUB" | wc -l)."
+          python scripts/run_card_record.py --comments-dir "$COMMENTS" --republished-dir "$REPUB"
 
       - name: Replay the card's rules on its candidates
         # What each card rule did (Cooper, 2026-11-26: "all 3"): every slot's

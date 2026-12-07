@@ -193,3 +193,56 @@ def test_without_a_card_record_the_board_is_the_record(tmp_path):
     assert site.load_card_record(tmp_path / "absent.json") is None
     assert site.card_tracker_rows(None) == []
     assert site.tracker_page([], 0)["source"] == "board"
+
+
+REPUBLISHED = """# CBB card — 2026-12-06 (morning)
+
+## Selections
+
+| Tip (ET) | Game | Market | Selection | Price | Bet down to | Size | When | Book | Model | Edge | Push mass | Prior weight | Tier |
+|:---|:---|:---|:---|---:|---:|---:|:---|:---|---:|---:|---:|---:|:---|
+| 2:00 PM | Siena Saints at Quinnipiac Bobcats | alternate_spread (game) | away -13.5 | +325 | +322 | 0.60u | Near tip | rebet | 14.2% | +7.88% | 0.00% | 39% | low_major |
+"""
+
+
+def _carried(**overrides):
+    base = {
+        "slate_date": "2026-12-06", "card_slot": "morning", "event_id": "e", "commence_time": "2026-12-06T19:00:00Z",
+        "home_team": "Quinnipiac Bobcats", "away_team": "Siena Saints", "market": "alternate_spread",
+        "segment": "game", "player": "", "selection": "away", "line": -13.5, "american_odds": 325.0, "source": "state",
+    }
+    base.update(overrides)
+    return base
+
+
+def test_a_slot_published_again_keeps_only_what_the_later_card_carried():
+    carried = [
+        _carried(),  # re-listed by the later card
+        _carried(line=-12.5, american_odds=330.0),  # dropped by it, game still to tip
+        _carried(home_team="Air Force Falcons", away_team="Navy Midshipmen", selection="home", line=3.5),
+        _carried(card_slot="evening", line=-12.5),  # another slot
+        _carried(slate_date="2026-12-05", line=-12.5),  # another day
+    ]
+    later = cr.parse_comment(REPUBLISHED)
+    kept = cr.supersede(carried, later, slate_date="2026-12-06", card_slot="morning", published_at="2026-12-06T13:14:36Z")
+    assert len(kept) == 3
+    assert set(zip(kept["slate_date"], kept["card_slot"], kept["line"].astype(float))) == {
+        ("2026-12-06", "morning", -13.5), ("2026-12-06", "evening", -12.5), ("2026-12-05", "morning", -12.5),
+    }
+
+
+def test_a_later_card_cannot_supersede_a_pick_it_could_not_have_listed():
+    carried = [
+        _carried(line=-12.5, commence_time="2026-12-06T13:30:00Z"),  # inside the tip guard of the later card
+        _carried(line=-11.5, commence_time="2026-12-06T12:00:00Z"),  # already tipped
+        _carried(line=-10.5, commence_time=""),  # tip unknown
+    ]
+    kept = cr.supersede(carried, [], slate_date="2026-12-06", card_slot="morning", published_at="2026-12-06T13:14:36Z")
+    assert len(kept) == 3
+    # A publication with no readable time supersedes nothing.
+    assert len(cr.supersede([_carried(line=-9.5)], [], slate_date="2026-12-06", card_slot="morning", published_at="")) == 1
+
+
+def test_a_card_with_no_selections_still_names_its_slot():
+    assert cr.comment_slot("# CBB card — 2026-12-06 (evening)\n\n## Selections\n\n**None.**\n") == ("2026-12-06", "evening")
+    assert cr.comment_slot("no card at all") is None
