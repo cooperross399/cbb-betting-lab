@@ -1,24 +1,8 @@
 {
   "alert_edge": 0.03,
-  "alerts": [
-    {
-      "american": 225,
-      "away_team": "Milwaukee Panthers",
-      "book": "circasports",
-      "books": 20,
-      "commence": "2026-12-09T01:00:00+00:00",
-      "edge": 0.0409,
-      "event_id": "8f70dcd5dab5a9b347e3156141810d7c",
-      "fair_american": 212,
-      "game": "Milwaukee Panthers at South Dakota St Jackrabbits",
-      "home_team": "South Dakota St Jackrabbits",
-      "line": null,
-      "market": "moneyline",
-      "selection": "away"
-    }
-  ],
-  "as_of": "2026-12-08T21:29+00:00",
-  "captures": 527,
+  "alerts": [],
+  "as_of": "2026-12-08T21:59+00:00",
+  "captures": 528,
   "cells": [
     {
       "beat_close": 0.6440677966101694,
@@ -68,22 +52,37 @@
   "correction_factor": 1.8900513765805054,
   "current": [
     {
-      "american": 225,
-      "away_team": "Milwaukee Panthers",
-      "book": "circasports",
+      "american": 210,
+      "away_team": "Hofstra Pride",
+      "book": "betparx",
       "books": 20,
-      "commence": "2026-12-09T01:00:00+00:00",
-      "edge": 0.0409,
-      "event_id": "8f70dcd5dab5a9b347e3156141810d7c",
-      "fair_american": 212,
-      "game": "Milwaukee Panthers at South Dakota St Jackrabbits",
-      "home_team": "South Dakota St Jackrabbits",
+      "commence": "2026-12-09T00:00:00+00:00",
+      "edge": 0.0264,
+      "event_id": "ccff338277b780f655e21df475c466bc",
+      "fair_american": 202,
+      "game": "Hofstra Pride at Columbia Lions",
+      "home_team": "Columbia Lions",
       "line": null,
       "market": "moneyline",
       "selection": "away"
+    },
+    {
+      "american": 110,
+      "away_team": "Loyola (MD) Greyhounds",
+      "book": "hardrockbet",
+      "books": 11,
+      "commence": "2026-12-09T00:00:00+00:00",
+      "edge": 0.0256,
+      "event_id": "8cb12c1507bfe9b7c1fbbddba8294517",
+      "fair_american": 105,
+      "game": "Loyola (MD) Greyhounds at Manhattan Jaspers",
+      "home_team": "Manhattan Jaspers",
+      "line": -5.5,
+      "market": "spread",
+      "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-08T21:24:07+00:00",
+  "latest_capture": "2026-12-08T21:55:56+00:00",
   "looks": 236,
   "min_books": 3,
   "shop_edge": 0.02
