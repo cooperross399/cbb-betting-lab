@@ -1,24 +1,8 @@
 {
   "alert_edge": 0.03,
-  "alerts": [
-    {
-      "american": 110,
-      "away_team": "Loyola (MD) Greyhounds",
-      "book": "hardrockbet",
-      "books": 11,
-      "commence": "2026-12-09T00:00:00+00:00",
-      "edge": 0.05,
-      "event_id": "8cb12c1507bfe9b7c1fbbddba8294517",
-      "fair_american": -100,
-      "game": "Loyola (MD) Greyhounds at Manhattan Jaspers",
-      "home_team": "Manhattan Jaspers",
-      "line": -5.5,
-      "market": "spread",
-      "selection": "home"
-    }
-  ],
-  "as_of": "2026-12-08T22:45+00:00",
-  "captures": 530,
+  "alerts": [],
+  "as_of": "2026-12-08T23:36+00:00",
+  "captures": 531,
   "cells": [
     {
       "beat_close": 0.6440677966101694,
@@ -68,37 +52,22 @@
   "correction_factor": 1.8900513765805054,
   "current": [
     {
-      "american": 110,
-      "away_team": "Loyola (MD) Greyhounds",
-      "book": "hardrockbet",
-      "books": 11,
-      "commence": "2026-12-09T00:00:00+00:00",
-      "edge": 0.05,
-      "event_id": "8cb12c1507bfe9b7c1fbbddba8294517",
-      "fair_american": -100,
-      "game": "Loyola (MD) Greyhounds at Manhattan Jaspers",
-      "home_team": "Manhattan Jaspers",
-      "line": -5.5,
-      "market": "spread",
-      "selection": "home"
-    },
-    {
-      "american": 210,
-      "away_team": "South Dakota Coyotes",
-      "book": "betrivers",
-      "books": 20,
-      "commence": "2026-12-09T02:00:00+00:00",
-      "edge": 0.0266,
-      "event_id": "4a93af598c64d556089452d6ffeb3752",
-      "fair_american": 202,
-      "game": "South Dakota Coyotes at Montana Grizzlies",
-      "home_team": "Montana Grizzlies",
+      "american": -110,
+      "away_team": "Binghamton Bearcats",
+      "book": "williamhill_us",
+      "books": 17,
+      "commence": "2026-12-09T00:30:00+00:00",
+      "edge": 0.0206,
+      "event_id": "0219000e6b22769493b85841219e0676",
+      "fair_american": -115,
+      "game": "Binghamton Bearcats at Delaware St Hornets",
+      "home_team": "Delaware St Hornets",
       "line": null,
       "market": "moneyline",
-      "selection": "away"
+      "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-08T22:42:02+00:00",
+  "latest_capture": "2026-12-08T23:32:22+00:00",
   "looks": 236,
   "min_books": 3,
   "shop_edge": 0.02
