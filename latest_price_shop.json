@@ -1,8 +1,24 @@
 {
   "alert_edge": 0.03,
-  "alerts": [],
-  "as_of": "2026-12-08T02:02+00:00",
-  "captures": 514,
+  "alerts": [
+    {
+      "american": -110,
+      "away_team": "South Dakota Coyotes",
+      "book": "espnbet",
+      "books": 4,
+      "commence": "2026-12-09T02:00:00+00:00",
+      "edge": 0.0586,
+      "event_id": "4a93af598c64d556089452d6ffeb3752",
+      "fair_american": -124,
+      "game": "South Dakota Coyotes at Montana Grizzlies",
+      "home_team": "Montana Grizzlies",
+      "line": 4.5,
+      "market": "spread",
+      "selection": "away"
+    }
+  ],
+  "as_of": "2026-12-08T02:45+00:00",
+  "captures": 515,
   "cells": [
     {
       "beat_close": 0.6440677966101694,
@@ -50,8 +66,24 @@
     }
   ],
   "correction_factor": 1.8900513765805054,
-  "current": [],
-  "latest_capture": "2026-12-08T01:58:38+00:00",
+  "current": [
+    {
+      "american": -110,
+      "away_team": "South Dakota Coyotes",
+      "book": "espnbet",
+      "books": 4,
+      "commence": "2026-12-09T02:00:00+00:00",
+      "edge": 0.0586,
+      "event_id": "4a93af598c64d556089452d6ffeb3752",
+      "fair_american": -124,
+      "game": "South Dakota Coyotes at Montana Grizzlies",
+      "home_team": "Montana Grizzlies",
+      "line": 4.5,
+      "market": "spread",
+      "selection": "away"
+    }
+  ],
+  "latest_capture": "2026-12-08T02:41:37+00:00",
   "looks": 236,
   "min_books": 3,
   "shop_edge": 0.02
