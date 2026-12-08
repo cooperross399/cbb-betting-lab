@@ -1,8 +1,24 @@
 {
   "alert_edge": 0.03,
-  "alerts": [],
-  "as_of": "2026-12-08T20:25+00:00",
-  "captures": 526,
+  "alerts": [
+    {
+      "american": 225,
+      "away_team": "Milwaukee Panthers",
+      "book": "circasports",
+      "books": 20,
+      "commence": "2026-12-09T01:00:00+00:00",
+      "edge": 0.0409,
+      "event_id": "8f70dcd5dab5a9b347e3156141810d7c",
+      "fair_american": 212,
+      "game": "Milwaukee Panthers at South Dakota St Jackrabbits",
+      "home_team": "South Dakota St Jackrabbits",
+      "line": null,
+      "market": "moneyline",
+      "selection": "away"
+    }
+  ],
+  "as_of": "2026-12-08T21:29+00:00",
+  "captures": 527,
   "cells": [
     {
       "beat_close": 0.6440677966101694,
@@ -52,22 +68,22 @@
   "correction_factor": 1.8900513765805054,
   "current": [
     {
-      "american": 109,
-      "away_team": "Robert Morris Colonials",
-      "book": "lowvig",
-      "books": 7,
-      "commence": "2026-12-10T01:30:00+00:00",
-      "edge": 0.0214,
-      "event_id": "c1295e19a97b7faaf394c5b00fd8061d",
-      "fair_american": 105,
-      "game": "Robert Morris Colonials at Duquesne Dukes",
-      "home_team": "Duquesne Dukes",
-      "line": 10.5,
-      "market": "spread",
+      "american": 225,
+      "away_team": "Milwaukee Panthers",
+      "book": "circasports",
+      "books": 20,
+      "commence": "2026-12-09T01:00:00+00:00",
+      "edge": 0.0409,
+      "event_id": "8f70dcd5dab5a9b347e3156141810d7c",
+      "fair_american": 212,
+      "game": "Milwaukee Panthers at South Dakota St Jackrabbits",
+      "home_team": "South Dakota St Jackrabbits",
+      "line": null,
+      "market": "moneyline",
       "selection": "away"
     }
   ],
-  "latest_capture": "2026-12-08T20:22:03+00:00",
+  "latest_capture": "2026-12-08T21:24:07+00:00",
   "looks": 236,
   "min_books": 3,
   "shop_edge": 0.02
