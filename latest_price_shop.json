@@ -1,24 +1,8 @@
 {
   "alert_edge": 0.03,
-  "alerts": [
-    {
-      "american": -110,
-      "away_team": "La Salle Explorers",
-      "book": "betmgm",
-      "books": 7,
-      "commence": "2026-12-09T00:00:00+00:00",
-      "edge": 0.0304,
-      "event_id": "a183b41c19753c4c04fbd7383804828a",
-      "fair_american": -117,
-      "game": "La Salle Explorers at Monmouth Hawks",
-      "home_team": "Monmouth Hawks",
-      "line": 1.5,
-      "market": "spread",
-      "selection": "away"
-    }
-  ],
-  "as_of": "2026-12-08T17:45+00:00",
-  "captures": 524,
+  "alerts": [],
+  "as_of": "2026-12-08T18:31+00:00",
+  "captures": 525,
   "cells": [
     {
       "beat_close": 0.6440677966101694,
@@ -83,7 +67,7 @@
       "selection": "away"
     }
   ],
-  "latest_capture": "2026-12-08T17:42:03+00:00",
+  "latest_capture": "2026-12-08T18:26:26+00:00",
   "looks": 236,
   "min_books": 3,
   "shop_edge": 0.02
