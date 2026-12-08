@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-08T03:02+00:00",
-  "captures": 516,
+  "as_of": "2026-12-08T03:33+00:00",
+  "captures": 517,
   "cells": [
     {
       "beat_close": 0.6440677966101694,
@@ -52,6 +52,21 @@
   "correction_factor": 1.8900513765805054,
   "current": [
     {
+      "american": -215,
+      "away_team": "Hofstra Pride",
+      "book": "fanduel",
+      "books": 16,
+      "commence": "2026-12-09T00:00:00+00:00",
+      "edge": 0.0207,
+      "event_id": "ccff338277b780f655e21df475c466bc",
+      "fair_american": -230,
+      "game": "Hofstra Pride at Columbia Lions",
+      "home_team": "Columbia Lions",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    },
+    {
       "american": -110,
       "away_team": "South Dakota Coyotes",
       "book": "espnbet",
@@ -67,7 +82,7 @@
       "selection": "away"
     }
   ],
-  "latest_capture": "2026-12-08T02:57:34+00:00",
+  "latest_capture": "2026-12-08T03:30:05+00:00",
   "looks": 236,
   "min_books": 3,
   "shop_edge": 0.02
