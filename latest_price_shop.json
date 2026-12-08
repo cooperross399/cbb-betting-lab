@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-08T21:59+00:00",
-  "captures": 528,
+  "as_of": "2026-12-08T22:31+00:00",
+  "captures": 529,
   "cells": [
     {
       "beat_close": 0.6440677966101694,
@@ -52,21 +52,6 @@
   "correction_factor": 1.8900513765805054,
   "current": [
     {
-      "american": 210,
-      "away_team": "Hofstra Pride",
-      "book": "betparx",
-      "books": 20,
-      "commence": "2026-12-09T00:00:00+00:00",
-      "edge": 0.0264,
-      "event_id": "ccff338277b780f655e21df475c466bc",
-      "fair_american": 202,
-      "game": "Hofstra Pride at Columbia Lions",
-      "home_team": "Columbia Lions",
-      "line": null,
-      "market": "moneyline",
-      "selection": "away"
-    },
-    {
       "american": 110,
       "away_team": "Loyola (MD) Greyhounds",
       "book": "hardrockbet",
@@ -82,7 +67,7 @@
       "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-08T21:55:56+00:00",
+  "latest_capture": "2026-12-08T22:25:45+00:00",
   "looks": 236,
   "min_books": 3,
   "shop_edge": 0.02
