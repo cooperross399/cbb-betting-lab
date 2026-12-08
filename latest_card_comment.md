@@ -1,5 +1,5 @@
-**NCAA Division I men's basketball — 2026-12-08, morning slot.** Decision: `selections`. The card itself rendered without a problem; `latest_status.json` carries the run's health, which this process cannot see.
-# CBB card — 2026-12-08 (morning)
+**NCAA Division I men's basketball — 2026-12-08, evening slot.** Decision: `selections`. The card itself rendered without a problem; `latest_status.json` carries the run's health, which this process cannot see.
+# CBB card — 2026-12-08 (evening)
 
 This card is **accumulating evidence, not making recommendations.**
 
@@ -9,14 +9,10 @@ This card is **accumulating evidence, not making recommendations.**
 
 | Tip (ET) | Game | Market | Selection | Price | Bet down to | Size | When | Book | Model | Edge | Push mass | Prior weight | Tier |
 |:---|:---|:---|:---|---:|---:|---:|:---|:---|---:|---:|---:|---:|:---|
-| 7:00 PM | Morgan St Bears at George Mason Patriots | alternate_spread (game) | away +18.5 | +275 | +232 | 0.60u | Now | bovada | 23.7% | +20.87% | 0.00% | 39% | mid_major |
-| 7:00 PM | La Salle Explorers at Monmouth Hawks | spread (game) | away -1.5 | +106 | +105 | 1.00u | Now | betparx | 31.7% | +2.85% | 0.00% | 36% | mid_major |
-| 7:00 PM | Albany Great Danes at Cornell Big Red | spread (game) | home -11.5 | +100 | +100 | 1.00u | Near tip | espnbet | 70.6% | +2.39% | 0.00% | 34% | mid_major |
-| 8:00 PM | Milwaukee Panthers at South Dakota St Jackrabbits | alternate_spread (game) | home +3.5 | -330 | -352 | 1.00u | Near tip | bovada | 83.5% | +6.57% | 0.00% | 35% | low_major |
-| 8:00 PM | UTSA Roadrunners at SMU Mustangs | team_total_h1 (h1) | home_over +42.5 | +100 | +100 | 1.00u | Near tip | fanduel | 48.8% | +2.24% | 0.00% | 32% | high_major |
-| 9:00 PM | IUPUI Jaguars at Kansas St Wildcats | team_total_h1 (h1) | away_over +34.5 | +100 | +100 | 1.00u | Near tip | fanduel | 44.6% | +2.24% | 0.00% | 34% | high_major |
+| 6:00 PM | Bucknell Bison at UMBC Retrievers | moneyline (game) | away | +170 | +167 | 0.50u | Near tip | betparx | 35.2% | +5.26% | 0.00% | 29% | low_major |
+| 8:00 PM | Milwaukee Panthers at South Dakota St Jackrabbits | moneyline (game) | home | -210 | -211 | 1.00u | Near tip | hardrockbet | 75.2% | +2.23% | 0.00% | 35% | low_major |
 
-**Total risk: 5.60u across 6 game(s).** It is the sum of the Size column, the units to risk on each pick. Rows are in tip order, and a tip is the provider's listed start time in Eastern; a game whose tip could not be read says *not found* and is listed last.
+**Total risk: 1.50u across 2 game(s).** It is the sum of the Size column, the units to risk on each pick. Rows are in tip order, and a tip is the provider's listed start time in Eastern; a game whose tip could not be read says *not found* and is listed last.
 
 **Bet down to** is the worst price at which the wager still clears the card's 2% edge bar on the probability the bar read, floored at the price band's -400. Below it the same wager would not be a selection.
 
@@ -30,28 +26,28 @@ The push mass is the probability the joint distribution puts on the line landing
 
 ## Exposure
 
-6 position(s) across 6 game(s); the cap is 1 per game and 20 per slate. 16 wager(s) cleared every bar and were held back by a cap. Spread, moneyline, team total, game total and a player's points are one event seen five ways: these are counted per game and per slate, and their edges are never summed.
+2 position(s) across 2 game(s); the cap is 1 per game and 20 per slate. 0 wager(s) cleared every bar and were held back by a cap. Spread, moneyline, team total, game total and a player's points are one event seen five ways: these are counted per game and per slate, and their edges are never summed.
 
 ## The accounting identity
 
-14,927 priced = 10,395 no opinion + 4,510 below threshold + 0 unparseable + 0 ambiguous + 16 gated + 6 bets (reconciles).
+25,198 priced = 19,324 no opinion + 5,872 below threshold + 0 unparseable + 0 ambiguous + 0 gated + 2 bets (reconciles).
 
-The unit is a **wager**, plus the price rows on this slate day that could not be made into one: 14,927 wager(s) and 0 unreadable row(s). A wager is one bet however many books hang it — twenty-one books quoting one game is not twenty-one bets, and counting quotes as bets is what made every interval in the NHL lab's first store √2.83 too narrow.
+The unit is a **wager**, plus the price rows on this slate day that could not be made into one: 25,198 wager(s) and 0 unreadable row(s). A wager is one bet however many books hang it — twenty-one books quoting one game is not twenty-one bets, and counting quotes as bets is what made every interval in the NHL lab's first store √2.83 too narrow.
 
 **This is the second of two identities and they are deliberately not merged.** The board section below carries the first, over the provider's *outcomes*: `outcomes = staged + unwired market + unknown selection + unreadable price + unplaceable event`. It reconciles on its own. Folding it into this one would put two populations on either side of a single equals sign — the outcomes are counted across every day the read saw, and these wagers are this slate day only — and an identity whose two sides describe different populations reconciles over whichever population survived. The count that joins them is the off-slate figure below.
 
 | Bar | Wagers | Bucket |
 |:---|---:|:---|
 | the market is not allowlisted by a reviewed policy | 0 | gated |
-| the model has no opinion on this selection | 10,395 | no_opinion |
-| no price on it clears the declared edge threshold | 4,510 | below_threshold |
+| the model has no opinion on this selection | 19,324 | no_opinion |
+| no price on it clears the declared edge threshold | 5,872 | below_threshold |
 | every clearing price is outside the declared band | 0 | ambiguous |
 | availability cannot be confirmed | 0 | gated |
 | the game has tipped, is imminent, or has no readable tip time | 0 | gated |
-| a position is already taken on this game | 16 | gated |
+| a position is already taken on this game | 0 | gated |
 | the slate's declared position cap is already full | 0 | gated |
 
-0 staged row(s) belong to a slate day other than 2026-12-08 and were not considered here. The bulk endpoint returns every upcoming game, not tonight's; a row for tomorrow frozen under today's date would look unfrozen tomorrow and be priced twice.
+974 staged row(s) belong to a slate day other than 2026-12-08 and were not considered here. The bulk endpoint returns every upcoming game, not tonight's; a row for tomorrow frozen under today's date would look unfrozen tomorrow and be priced twice.
 
 ## The gates, each of which fails closed
 
@@ -65,7 +61,7 @@ It is judged twice — once when the bars are applied and once again on a freshl
 
 **Venue.** A game whose venue state is unknown or contradictory is quarantined rather than defaulted to neutral. Venue has three values in this sport and not two: of 709 games flagged neutral in 2025-26, 39 were in a participant's own city and 7 in their own arena.
 
-**Tier.** Tiers from season(s) [2024, 2025, 2026], strictly before this one: high_major=23, low_major=8, mid_major=12. A game takes the higher of its two sides' tiers, because the board's attention follows the stronger programme.
+**Tier.** Tiers from season(s) [2024, 2025, 2026], strictly before this one: high_major=32, low_major=12, mid_major=28. A game takes the higher of its two sides' tiers, because the board's attention follows the stronger programme.
 
 No pooled headline across the whole of Division I is ever reported. High-major, mid-major and low-major are different distributions, and `unplaced` is a state reported separately rather than folded into a tier's number.
 
@@ -73,35 +69,42 @@ No pooled headline across the whole of Division I is ever reported. High-major, 
 
 Source: the provider.
 
-43 game(s) priced on this slate day, out of 43 the read saw — the board carries every upcoming game, not tonight's. 33,197 staged quote(s) over 86 event block(s).
+43 game(s) priced on this slate day, out of 72 the read saw — the board carries every upcoming game, not tonight's. 60,220 staged quote(s) over 115 event block(s).
 
-86 event(s), 1,156 bookmaker block(s), 33,197 outcome(s) = 33,197 staged + 0 unwired market + 0 unknown selection + 0 unreadable price + 0 unplaceable event (reconciles).
+115 event(s), 1,460 bookmaker block(s), 60,220 outcome(s) = 60,220 staged + 0 unwired market + 0 unknown selection + 0 unreadable price + 0 unplaceable event (reconciles).
 
 Every outcome in this response was staged.
 
-1,157 credit(s) actually spent over 45 request(s); the pessimistic pre-flight bound was 4,137; 4920953 remaining.
+1,633 credit(s) actually spent over 45 request(s); the pessimistic pre-flight bound was 4,137; 4916674 remaining.
 
 The cap is enforced inside the provider adapter before every request, against the **measured** running total from the response headers, never against the pre-flight estimate.
 
 Ladders, halves and props were asked for on 43 of 43 game(s).
 
-Reference prices: 118 quote(s) from `pinnacle`, read for the fair price only.
+Reference prices: 224 quote(s) from `pinnacle`, read for the fair price only.
 
-Frozen: `2026-12-08.csv`, from 14,927 wager(s) offered. **The first opinion of the day for a game is never retroactively replaced** — this run may add a game the earlier slot could not reach and may never re-price one it did.
+Frozen: `2026-12-08.csv`, from 25,198 wager(s) offered. **The first opinion of the day for a game is never retroactively replaced** — this run may add a game the earlier slot could not reach and may never re-price one it did.
 
-The whole board, every book, was written to `/home/runner/work/cbb-betting-lab/cbb-betting-lab/data/staging/cbb/2026-12-08_morning.csv` — which the card cannot read. Line shopping and price survival are measured from there; the freeze keeps one row per wager at the best price, which is the price this card would have taken.
+The whole board, every book, was written to `/home/runner/work/cbb-betting-lab/cbb-betting-lab/data/staging/cbb/2026-12-08_evening.csv` — which the card cannot read. Line shopping and price survival are measured from there; the freeze keeps one row per wager at the best price, which is the price this card would have taken.
 
 ## Each book's ladder against itself
 
-**2 quote(s) are dominated on their own book's ladder**: another rung on the same side offers a better line at a better price. This is a fact about the book's prices and is never an edge or a selection.
-- Milwaukee Panthers at South Dakota St Jackrabbits: bovada spread (game) away +5 at -110 is beaten by +5.5 at -105
-- Milwaukee Panthers at South Dakota St Jackrabbits: bovada total_points (game) under +146 at -115 is beaten by +146.5 at -110
+**9 quote(s) are dominated on their own book's ladder**: another rung on the same side offers a better line at a better price. This is a fact about the book's prices and is never an edge or a selection.
+- Long Beach St 49ers at San José St Spartans: williamhill_us total_points (game) over +146 at -110 is beaten by +145.5 at +100
+- Long Beach St 49ers at San José St Spartans: williamhill_us total_points (game) under +145.5 at -130 is beaten by +146 at -110
+- Mercer Bears at Arizona St Sun Devils: hardrockbet total_points (game) under +149.5 at +110 is beaten by +150.5 at +115
+- Alabama Crimson Tide at Houston Cougars: hardrockbet total_points (game) over +158.5 at -105 is beaten by +157.5 at +100
+- Jackson St Tigers at Texas Longhorns: bovada total_points_h1 (h1) under +74 at -105 is beaten by +74.5 at +100
+- Queens University Royals at Colorado St Rams: bovada spread_h1 (h1) home -6 at -110 is beaten by -5.5 at +100
+- Purdue Boilermakers at Wisconsin Badgers: courtside total_points (game) under +138.5 at -108 is beaten by +139.5 at -103
+- Purdue Boilermakers at Wisconsin Badgers: courtside total_points (game) under +138.5 at -108 is beaten by +139.5 at -103
+- Purdue Boilermakers at Wisconsin Badgers: draftkings total_points (game) under +138.5 at -110 is beaten by +139.5 at -105
 
 ## What the model said
 
-Model `cbb_betting_lab.models.ratings:matchups_for` asked about 43 event(s) on 2026-12-08: 43 resolved to a scheduled game, 0 named no game on the schedule that day, 0 name(s) did not resolve. It returned 43 matchup(s), 43 priceable. History: 41,676 team-game row(s) strictly before 2026-12-08, through 2026-12-07, from `/home/runner/work/cbb-betting-lab/cbb-betting-lab/data/processed/cbb_team_games.csv`.
+Model `cbb_betting_lab.models.ratings:matchups_for` asked about 72 event(s) on 2026-12-08: 43 resolved to a scheduled game, 29 named no game on the schedule that day, 0 name(s) did not resolve. It returned 43 matchup(s), 43 priceable. History: 41,676 team-game row(s) strictly before 2026-12-08, through 2026-12-07, from `/home/runner/work/cbb-betting-lab/cbb-betting-lab/data/processed/cbb_team_games.csv`.
 
-13,738 of 14,927 priced wager(s) carry a modelled opinion. An absent opinion is **not** a probability of zero: it is the model declining, or never being asked.
+20,948 of 25,198 priced wager(s) carry a modelled opinion. An absent opinion is **not** a probability of zero: it is the model declining, or never being asked.
 
 Design 4's structural check was not asked: this card built no player distribution.
 
@@ -111,21 +114,21 @@ No scoring-event dispersion was chosen on this card: it built no player distribu
 
 | Why the model has no opinion | Wagers |
 |:---|---:|
-| the model was never asked about this event's athletes, so this prop carries no opinion: the model returned matchups only, so it was never asked about any athlete and no projection exists for this day. An absent projection is not a probability of zero | 1,164 |
-| the player model is registered against ten markets and this is not one of them, so it was never asked about this line: player_points, player_rebounds, player_assists, player_threes, player_steals, player_turnovers, player_pra, player_points_rebounds, player_points_assists, player_rebounds_assists. An unregistered market is not a refusal and it is not a pass, an avoid or a no-value call | 16 |
-| refused: the store holds two quotes on one player-game. There is nothing to measure, and pricing it would add a pre-registered hypothesis -- widening every other interval in the lab -- in exchange for a sample of one. | 9 |
+| the model was never asked about this event's athletes, so this prop carries no opinion: the model returned matchups only, so it was never asked about any athlete and no projection exists for this day. An absent projection is not a probability of zero | 4,214 |
+| the player model is registered against ten markets and this is not one of them, so it was never asked about this line: player_points, player_rebounds, player_assists, player_threes, player_steals, player_turnovers, player_pra, player_points_rebounds, player_points_assists, player_rebounds_assists. An unregistered market is not a refusal and it is not a pass, an avoid or a no-value call | 23 |
+| refused: the store holds two quotes on one player-game. There is nothing to measure, and pricing it would add a pre-registered hypothesis -- widening every other interval in the lab -- in exchange for a sample of one. | 13 |
 
-9,206 wager(s) the model priced were taken out of the edge bar's reach before it read them, so the identity above counts them under `no_opinion` with the wagers the model declined:
+15,074 wager(s) the model priced were taken out of the edge bar's reach before it read them, so the identity above counts them under `no_opinion` with the wagers the model declined:
 
 | Withdrawn before the edge bar | Wagers |
 |:---|---:|
-| no fair price: fewer than the trust table's minimum of books quote both sides | 9,206 |
+| no fair price: fewer than the trust table's minimum of books quote both sides | 15,074 |
 
 Recorded verdicts in force: calibration_correction=off, champion_model=off, conference_tier_fits=off, endgame_segment_model=off, november_prior_schedule=off, overtime_segment_model=off, props_selectable_when_unconfirmed=off, schedule_state_adjustment=off, venue_home_effect=off.
 
 Trust in the model against the price, per tier (0 is the market, 1 is the model as it stands): high-major 0.000 (seed 0.046, 150,210 settled forward row(s), 77,060 closing-line row(s)); low-major 0.087 (seed 0.011, 79,032 settled forward row(s), 39,760 closing-line row(s)); mid-major 0.017 (seed 0.032, 174,244 settled forward row(s), 88,526 closing-line row(s)). Every wager's probability is pulled to market + trust x (model - market) before the edge bar; a wager with no two-sided price carries no trusted opinion.
 
-Line movement: 1,683 event(s) carry a move since their first capture; 268 lean(s) the market moved against were halved before the edge bar (a move of at least 2% on a moneyline or 1 point(s) on a spread or total).
+Line movement: 1,683 event(s) carry a move since their first capture; 472 lean(s) the market moved against were halved before the edge bar (a move of at least 2% on a moneyline or 1 point(s) on a spread or total).
 
 **This is a November-regime slate.** Roster turnover in this sport is enormous and the win/loss graph is nearly disconnected between conferences this early, so a rating now is identified almost entirely by the preseason prior. Every price on this card carries the prior's weight beside it, and a price whose rating records no prior weight is refused rather than shown — a November number must never be presentable as a February one.
 
@@ -140,4 +143,4 @@ No earlier card for this slate day was available to this run, so nothing is clai
 * Every market above was allowlisted by a reviewed policy with a human acceptance receipt behind it — verified when the policy was loaded, not asserted: a receipt file naming the market, citing an evidence record whose sha256 still matches the file on disk, signed by a person who is not Claude, and dated. A policy with one allowlisted market lacking any of that loads manual-only in its entirety. Claude may withdraw an allowlist and may never grant one.
 
 ---
-Run: https://github.com/cooperross399/cbb-betting-lab/actions/runs/48062249110
+Run: https://github.com/cooperross399/cbb-betting-lab/actions/runs/48156633965

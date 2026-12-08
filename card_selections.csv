@@ -563,3 +563,5 @@ slate_date,card_slot,event_id,commence_time,home_team,away_team,market,segment,p
 2026-12-08,morning,804d8d9b758a25982596f7cf322489a0,2026-12-09T00:00:00Z,Cornell Big Red,Albany Great Danes,spread,game,,home,-11.5,100.0,100.0,espnbet,0.705624434081406,0.023862302011850245,mid_major,state
 2026-12-08,morning,7602bc502660d2b83ff1d9a904a1b0e8,2026-12-09T02:00:00Z,Kansas St Wildcats,IUPUI Jaguars,team_total_h1,h1,,away_over,34.5,100.0,100.0,fanduel,0.4460225321013348,0.02240802295751365,high_major,state
 2026-12-08,morning,7fcd8aff11e3000fb28c948e020126a6,2026-12-09T01:00:00Z,SMU Mustangs,UTSA Roadrunners,team_total_h1,h1,,home_over,42.5,100.0,100.0,fanduel,0.4876152946888572,0.02240802295751365,high_major,state
+2026-12-08,evening,57abd0a5798d605b1221c7193a5d7953,2026-12-08T23:00:00Z,UMBC Retrievers,Bucknell Bison,moneyline,game,,away,,170.0,167.0,betparx,0.3520231848174762,0.0526382460459478,low_major,state
+2026-12-08,evening,8f70dcd5dab5a9b347e3156141810d7c,2026-12-09T01:00:00Z,South Dakota St Jackrabbits,Milwaukee Panthers,moneyline,game,,home,,-210.0,-211.0,hardrockbet,0.7519989424329624,0.022265573529670624,low_major,state

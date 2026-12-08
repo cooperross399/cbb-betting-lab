@@ -1,10 +1,10 @@
 {
  "as_of": "2026-12-08",
- "picks": 564,
+ "picks": 566,
  "comments_read": 1,
  "outcomes": {
   "lost": 342,
-  "pending": 7,
+  "pending": 9,
   "won": 215
  },
  "clv": {
@@ -12308,8 +12308,8 @@
    "tier": "mid_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.4728,
-   "clv": -0.0272
+   "closeProbability": 0.4638,
+   "clv": -0.0362
   },
   {
    "date": "2026-12-08",
@@ -12352,8 +12352,8 @@
    "tier": "mid_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.5,
-   "clv": 0.0146
+   "closeProbability": 0.4279,
+   "clv": -0.0576
   },
   {
    "date": "2026-12-08",
@@ -12396,8 +12396,8 @@
    "tier": "mid_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.1427,
-   "clv": -0.1239
+   "closeProbability": 0.1817,
+   "clv": -0.085
   },
   {
    "date": "2026-12-08",
@@ -12420,6 +12420,50 @@
    "result": null,
    "closeProbability": null,
    "clv": null
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "evening",
+   "eventId": "57abd0a5798d605b1221c7193a5d7953",
+   "home": "UMBC Retrievers",
+   "away": "Bucknell Bison",
+   "market": "moneyline",
+   "segment": "game",
+   "category": "Straight up",
+   "selection": "away",
+   "line": null,
+   "price": 170.0,
+   "betDownTo": 167.0,
+   "book": "betparx",
+   "model": 0.3520231848174762,
+   "edge": 0.0526382460459478,
+   "tier": "low_major",
+   "outcome": "pending",
+   "result": null,
+   "closeProbability": 0.4028,
+   "clv": 0.0324
+  },
+  {
+   "date": "2026-12-08",
+   "slot": "evening",
+   "eventId": "8f70dcd5dab5a9b347e3156141810d7c",
+   "home": "South Dakota St Jackrabbits",
+   "away": "Milwaukee Panthers",
+   "market": "moneyline",
+   "segment": "game",
+   "category": "Straight up",
+   "selection": "home",
+   "line": null,
+   "price": -210.0,
+   "betDownTo": -211.0,
+   "book": "hardrockbet",
+   "model": 0.7519989424329624,
+   "edge": 0.022265573529670624,
+   "tier": "low_major",
+   "outcome": "pending",
+   "result": null,
+   "closeProbability": 0.6675,
+   "clv": -0.0099
   }
  ],
  "notes": [
