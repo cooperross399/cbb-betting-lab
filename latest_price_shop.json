@@ -1,8 +1,24 @@
 {
   "alert_edge": 0.03,
-  "alerts": [],
-  "as_of": "2026-12-08T05:03+00:00",
-  "captures": 519,
+  "alerts": [
+    {
+      "american": 104,
+      "away_team": "Colgate Raiders",
+      "book": "lowvig",
+      "books": 8,
+      "commence": "2026-12-09T00:00:00+00:00",
+      "edge": 0.0437,
+      "event_id": "b32a1e870eec103dd44f9175e1220aac",
+      "fair_american": -105,
+      "game": "Colgate Raiders at Syracuse Orange",
+      "home_team": "Syracuse Orange",
+      "line": 14.5,
+      "market": "spread",
+      "selection": "away"
+    }
+  ],
+  "as_of": "2026-12-08T05:44+00:00",
+  "captures": 520,
   "cells": [
     {
       "beat_close": 0.6440677966101694,
@@ -52,12 +68,27 @@
   "correction_factor": 1.8900513765805054,
   "current": [
     {
-      "american": -115,
+      "american": 104,
+      "away_team": "Colgate Raiders",
+      "book": "lowvig",
+      "books": 8,
+      "commence": "2026-12-09T00:00:00+00:00",
+      "edge": 0.0437,
+      "event_id": "b32a1e870eec103dd44f9175e1220aac",
+      "fair_american": -105,
+      "game": "Colgate Raiders at Syracuse Orange",
+      "home_team": "Syracuse Orange",
+      "line": 14.5,
+      "market": "spread",
+      "selection": "away"
+    },
+    {
+      "american": -110,
       "away_team": "South Dakota Coyotes",
       "book": "espnbet",
       "books": 5,
       "commence": "2026-12-09T02:00:00+00:00",
-      "edge": 0.0366,
+      "edge": 0.0586,
       "event_id": "4a93af598c64d556089452d6ffeb3752",
       "fair_american": -124,
       "game": "South Dakota Coyotes at Montana Grizzlies",
@@ -67,7 +98,7 @@
       "selection": "away"
     }
   ],
-  "latest_capture": "2026-12-08T04:59:22+00:00",
+  "latest_capture": "2026-12-08T05:40:27+00:00",
   "looks": 236,
   "min_books": 3,
   "shop_edge": 0.02
