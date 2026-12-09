@@ -309,7 +309,10 @@ SHOT_QUALITY_ZONES = ("rim", "mid")
 #: the two teams' market ratings, fitted from closing lines of games already
 #: played, say of tonight. Margin and total both, so the totals side of the
 #: card reads the market's view of each team's pace and scoring too.
-MARKET_BLEND_WEIGHT = 0.5
+#: **0.4 from 2026-12-09 (decision 130)**: the audit of 2026-12-07 measured
+#: 0.5 best scaled by 0.70 over 797 games, which is 0.35; 0.4 rounds toward
+#: the old weight, as decision 112 did.
+MARKET_BLEND_WEIGHT = 0.4
 #: `kenpom` (decision 96): the share of the way from the card's margin and
 #: total to KenPom's own projected score (FanMatch) for the game. The same
 #: mechanic as `market_ratings`. Declared at 0.5 before any price was read;
@@ -318,7 +321,9 @@ MARKET_BLEND_WEIGHT = 0.5
 #: which is 0.89 of the way, and 0.85 rounds that down rather than up.
 #: **0.65 from 2026-11-19 (decision 112)**: the next morning's audit measured
 #: 0.85 best scaled by 0.77 over 774 games (z +1.92), which is 0.65.
-KENPOM_BLEND_WEIGHT = 0.65
+#: **0.7 from 2026-12-09 (decision 130)**: the audit of 2026-12-07 measured
+#: 0.65 best scaled by 1.08 over 1,273 games (z +3.09), which is 0.70.
+KENPOM_BLEND_WEIGHT = 0.7
 #: `margin_stretch` (decision 109): the card's margin, after every other
 #: layer, multiplied by this, the total untouched. Over the first fortnight of
 #: 2026-27 the card's margins ran about 0.7 times the closing spread's, and a
@@ -339,9 +344,20 @@ LAYER_AUDIT_MAX_AGE_DAYS = 3
 READ_LAYER_AUDIT = True
 
 
+#: Decision 130 (Cooper, 2026-12-09, *"do all 4"*): two candidates are
+#: declared ON and one correction declared OFF, so the audit now has to
+#: measure them out (or back in) rather than in. KenPom's projection and the
+#: ratings from the betting lines were the candidates the audit rated best
+#: (z +3.09 and +1.68 over 28 days to 2026-12-07); the spread-bias correction
+#: was measured slightly hurting the projections (z -1.48, best scale x0.16).
+DECLARED_ON: frozenset = frozenset({"kenpom", "market_ratings"})
+DECLARED_OFF: frozenset = frozenset({"spread_bias"})
+
+
 def default_switches() -> dict:
-    """The declared card: the six layers on, the candidates off."""
-    core = {key for key, _ in LAYERS + CORRECTIONS}
+    """The declared card: the six layers on, the candidates off, then
+    :data:`DECLARED_ON` on and :data:`DECLARED_OFF` off (decision 130)."""
+    core = ({key for key, _ in LAYERS + CORRECTIONS} | DECLARED_ON) - DECLARED_OFF
     return {key: key in core for key in SWITCHABLE}
 
 

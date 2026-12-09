@@ -2154,6 +2154,142 @@ HYPOTHESES: tuple[E.Hypothesis, ...] = (
         predicted_direction="higher",
         stage="discovery",
     ),
+    # ---------------------------------------------------------------------
+    E.Hypothesis(
+        search="ladder_fair_2026_12_09",
+        name=(
+            "high-major: an alternate rung's fair price taken as the less favourable of its own two-sided de-vig and the price its main market implies on a normal (models/trust.py LADDER_ON; the card's alternate ladders lost 1.6% to 3.3% of closing-line value in every tier to 2026-12-07) raises the return of the card's team selections against the card-time price (forward ledger only)"
+        ),
+        tested_on="2026-12-09",
+        seasons=FORWARD,
+        outcome="pending",
+        predicted_direction="higher",
+        stage="discovery",
+    ),
+    E.Hypothesis(
+        search="ladder_fair_2026_12_09",
+        name=(
+            "mid-major: an alternate rung's fair price taken as the less favourable of its own two-sided de-vig and the price its main market implies on a normal (models/trust.py LADDER_ON; the card's alternate ladders lost 1.6% to 3.3% of closing-line value in every tier to 2026-12-07) raises the return of the card's team selections against the card-time price (forward ledger only)"
+        ),
+        tested_on="2026-12-09",
+        seasons=FORWARD,
+        outcome="pending",
+        predicted_direction="higher",
+        stage="discovery",
+    ),
+    E.Hypothesis(
+        search="ladder_fair_2026_12_09",
+        name=(
+            "low-major: an alternate rung's fair price taken as the less favourable of its own two-sided de-vig and the price its main market implies on a normal (models/trust.py LADDER_ON; the card's alternate ladders lost 1.6% to 3.3% of closing-line value in every tier to 2026-12-07) raises the return of the card's team selections against the card-time price (forward ledger only)"
+        ),
+        tested_on="2026-12-09",
+        seasons=FORWARD,
+        outcome="pending",
+        predicted_direction="higher",
+        stage="discovery",
+    ),
+    # ---------------------------------------------------------------------
+    E.Hypothesis(
+        search="evening_bar_2026_12_09",
+        name=(
+            "high-major: raising the evening card's new-game bar from 4% to 6% (models/card_bars.py EVENING_NEW_GAME_EDGE; the evening card lost 17.1u over 268 picks to 2026-12-07 against the morning card's +35.5u over 288) raises the return of the card's team selections against the card-time price (forward ledger only)"
+        ),
+        tested_on="2026-12-09",
+        seasons=FORWARD,
+        outcome="pending",
+        predicted_direction="higher",
+        stage="discovery",
+    ),
+    E.Hypothesis(
+        search="evening_bar_2026_12_09",
+        name=(
+            "mid-major: raising the evening card's new-game bar from 4% to 6% (models/card_bars.py EVENING_NEW_GAME_EDGE; the evening card lost 17.1u over 268 picks to 2026-12-07 against the morning card's +35.5u over 288) raises the return of the card's team selections against the card-time price (forward ledger only)"
+        ),
+        tested_on="2026-12-09",
+        seasons=FORWARD,
+        outcome="pending",
+        predicted_direction="higher",
+        stage="discovery",
+    ),
+    E.Hypothesis(
+        search="evening_bar_2026_12_09",
+        name=(
+            "low-major: raising the evening card's new-game bar from 4% to 6% (models/card_bars.py EVENING_NEW_GAME_EDGE; the evening card lost 17.1u over 268 picks to 2026-12-07 against the morning card's +35.5u over 288) raises the return of the card's team selections against the card-time price (forward ledger only)"
+        ),
+        tested_on="2026-12-09",
+        seasons=FORWARD,
+        outcome="pending",
+        predicted_direction="higher",
+        stage="discovery",
+    ),
+    # ---------------------------------------------------------------------
+    E.Hypothesis(
+        search="projection_lean_2026_12_09",
+        name=(
+            "high-major: declaring the kenpom and market_ratings candidate layers on (card_factors.DECLARED_ON), with KENPOM_BLEND_WEIGHT 0.65 -> 0.7 and MARKET_BLEND_WEIGHT 0.5 -> 0.4 from the 2026-12-07 layer audit's best scales, raises the return of the card's team selections against the card-time price (forward ledger only)"
+        ),
+        tested_on="2026-12-09",
+        seasons=FORWARD,
+        outcome="pending",
+        predicted_direction="higher",
+        stage="discovery",
+    ),
+    E.Hypothesis(
+        search="projection_lean_2026_12_09",
+        name=(
+            "mid-major: declaring the kenpom and market_ratings candidate layers on (card_factors.DECLARED_ON), with KENPOM_BLEND_WEIGHT 0.65 -> 0.7 and MARKET_BLEND_WEIGHT 0.5 -> 0.4 from the 2026-12-07 layer audit's best scales, raises the return of the card's team selections against the card-time price (forward ledger only)"
+        ),
+        tested_on="2026-12-09",
+        seasons=FORWARD,
+        outcome="pending",
+        predicted_direction="higher",
+        stage="discovery",
+    ),
+    E.Hypothesis(
+        search="projection_lean_2026_12_09",
+        name=(
+            "low-major: declaring the kenpom and market_ratings candidate layers on (card_factors.DECLARED_ON), with KENPOM_BLEND_WEIGHT 0.65 -> 0.7 and MARKET_BLEND_WEIGHT 0.5 -> 0.4 from the 2026-12-07 layer audit's best scales, raises the return of the card's team selections against the card-time price (forward ledger only)"
+        ),
+        tested_on="2026-12-09",
+        seasons=FORWARD,
+        outcome="pending",
+        predicted_direction="higher",
+        stage="discovery",
+    ),
+    # ---------------------------------------------------------------------
+    E.Hypothesis(
+        search="spread_bias_off_2026_12_09",
+        name=(
+            "high-major: declaring the spread_bias correction off (card_factors.DECLARED_OFF; the 2026-12-07 layer audit measured it hurting the margin and total against the final score, z -1.48) raises the return of the card's team selections against the card-time price (forward ledger only)"
+        ),
+        tested_on="2026-12-09",
+        seasons=FORWARD,
+        outcome="pending",
+        predicted_direction="higher",
+        stage="discovery",
+    ),
+    E.Hypothesis(
+        search="spread_bias_off_2026_12_09",
+        name=(
+            "mid-major: declaring the spread_bias correction off (card_factors.DECLARED_OFF; the 2026-12-07 layer audit measured it hurting the margin and total against the final score, z -1.48) raises the return of the card's team selections against the card-time price (forward ledger only)"
+        ),
+        tested_on="2026-12-09",
+        seasons=FORWARD,
+        outcome="pending",
+        predicted_direction="higher",
+        stage="discovery",
+    ),
+    E.Hypothesis(
+        search="spread_bias_off_2026_12_09",
+        name=(
+            "low-major: declaring the spread_bias correction off (card_factors.DECLARED_OFF; the 2026-12-07 layer audit measured it hurting the margin and total against the final score, z -1.48) raises the return of the card's team selections against the card-time price (forward ledger only)"
+        ),
+        tested_on="2026-12-09",
+        seasons=FORWARD,
+        outcome="pending",
+        predicted_direction="higher",
+        stage="discovery",
+    ),
 )
 
 

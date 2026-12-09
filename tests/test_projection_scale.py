@@ -19,8 +19,9 @@ DAY = "2026-03-12"
 
 def test_kenpom_carries_the_weight_the_audit_measured():
     # The 2026-11-19 audit: best at 0.77 times a 0.85 blend, so 0.65 (decision 112).
-    assert CF.KENPOM_BLEND_WEIGHT == pytest.approx(0.65)
-    assert CF.KENPOM_BLEND_WEIGHT == pytest.approx(0.85 * 0.77, abs=0.01)
+    # The 2026-12-07 audit: best at 1.08 times a 0.65 blend, so 0.7 (decision 130).
+    assert CF.KENPOM_BLEND_WEIGHT == pytest.approx(0.7)
+    assert CF.KENPOM_BLEND_WEIGHT == pytest.approx(0.65 * 1.08, abs=0.01)
 
 
 def test_the_second_opinion_carries_the_weight_the_audit_measured():
