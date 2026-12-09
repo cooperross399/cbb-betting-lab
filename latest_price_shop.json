@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-09T03:47+00:00",
-  "captures": 538,
+  "as_of": "2026-12-09T04:11+00:00",
+  "captures": 539,
   "cells": [
     {
       "beat_close": 0.6440677966101694,
@@ -57,7 +57,7 @@
       "book": "hardrockbet",
       "books": 18,
       "commence": "2026-12-09T23:00:00+00:00",
-      "edge": 0.0239,
+      "edge": 0.0227,
       "event_id": "499bd3db45602bb13785b2bcefc51deb",
       "fair_american": 115,
       "game": "West Virginia Mountaineers at Pittsburgh Panthers",
@@ -67,7 +67,7 @@
       "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-09T03:41:51+00:00",
+  "latest_capture": "2026-12-09T04:06:58+00:00",
   "looks": 236,
   "min_books": 3,
   "shop_edge": 0.02
