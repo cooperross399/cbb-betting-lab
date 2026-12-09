@@ -12,9 +12,9 @@ Generated 2026-09-18T00:22:10Z.
 
 **The discovery record does not name the model that priced it.** The agreement between the two runs on that one point is asserted by the operator who passed `--model`, not verified by this report, and it is said here rather than left implicit.
 
-**Family correction: 248 cumulative hypotheses** in the experiment ledger, widening every 95% interval by x1.90. That is the ledger's **cumulative** count and never the day's — a search that runs every week is not twelve tests, it is twelve tests a week, forever. 32 of them are this run's own holdout looks: putting a discovery finding to the holdout **is** a second look and is counted as one.
+**Family correction: 251 cumulative hypotheses** in the experiment ledger, widening every 95% interval by x1.90. That is the ledger's **cumulative** count and never the day's — a search that runs every week is not twelve tests, it is twelve tests a week, forever. 32 of them are this run's own holdout looks: putting a discovery finding to the holdout **is** a second look and is counted as one.
 
-**The verdicts below are stated at the ledger's count as of this render, not the one this run was scored at.** The run itself was scored at 133 cumulative hypotheses (x1.8145), and `cbb_replication.json` still records that — it is the measurement and it does not move. Every corrected interval and every verdict below is re-derived from that run's own point estimates and standard errors at 248 hypotheses (x1.8965), the ledger's cumulative count at render time. Nothing was re-measured to do it, and a wider correction can only ever retract a claim — never make one.
+**The verdicts below are stated at the ledger's count as of this render, not the one this run was scored at.** The run itself was scored at 133 cumulative hypotheses (x1.8145), and `cbb_replication.json` still records that — it is the measurement and it does not move. Every corrected interval and every verdict below is re-derived from that run's own point estimates and standard errors at 251 hypotheses (x1.8980), the ledger's cumulative count at render time. Nothing was re-measured to do it, and a wider correction can only ever retract a claim — never make one.
 
 **Below 2,000 held-out bets there is no number**, only the words *not enough evidence*. That floor is `promotion.Criteria.minimum_bets`, declared 2026-09-01 in `/Users/cooperross/Projects/cbb-betting-lab/data/manual/promotion_criteria.json`. This module reads that bar rather than inventing a second one — a bar written here would be a bar chosen after the first one existed.
 
@@ -50,7 +50,7 @@ The **Discovery** column quotes the backtest's own figure at the backtest's own 
 | low_major | alternate_total_points | -10.0% over 3,763 (no claim) | 0 | 0 | — | — | — | — | **untestable** |
 | low_major | moneyline | -9.6% over 4,226 (no claim) | 2,741 | 2,740 | -10.0% | -15.8% to -4.2% | -21.0% to +0.9% | no demonstrated edge | **not enough evidence** |
 | low_major | moneyline_h1 | — | 0 | 0 | — | — | — | — | **untestable** |
-| low_major | spread | -1.0% over 8,690 (no claim) | 5,906 | 2,705 | -0.3% | -4.2% to +3.5% | -7.6% to +7.0% | no demonstrated edge | **nothing to replicate** |
+| low_major | spread | -1.0% over 8,690 (no claim) | 5,906 | 2,705 | -0.3% | -4.2% to +3.5% | -7.7% to +7.0% | no demonstrated edge | **nothing to replicate** |
 | low_major | spread_h1 | +5.2% over 370 (no claim) | 0 | 0 | — | — | — | — | **untestable** |
 | low_major | team_total | -4.9% over 1,861 (no claim) | 7,181 | 212 | -3.5% | -6.8% to -0.3% | -9.7% to +2.7% | no demonstrated edge | **nothing to replicate** |
 | low_major | total_points | -5.3% over 10,688 (no claim) | 7,290 | 226 | -5.1% | -8.9% to -1.2% | -12.3% to +2.2% | no demonstrated edge | **nothing to replicate** |
@@ -117,13 +117,13 @@ Every state below carries its sample size, and every cell whose held-out interva
 | high_major | moneyline_h1 | 2025 | 0 | 0 | — | — | — | untestable |
 | high_major | moneyline_h1 | 2026 | 0 | 0 | — | — | — | untestable |
 | high_major | spread | 2025 | 2,456 | 938 | -1.7% | -8.1% to +4.6% | -13.8% to +10.3% | nothing to replicate |
-| high_major | spread | 2026 | 2,042 | 817 | -6.1% | -13.1% to +0.8% | -19.3% to +7.0% | nothing to replicate |
+| high_major | spread | 2026 | 2,042 | 817 | -6.1% | -13.1% to +0.8% | -19.3% to +7.1% | nothing to replicate |
 | high_major | spread_h1 | 2025 | 0 | 0 | — | — | — | untestable |
 | high_major | spread_h1 | 2026 | 0 | 0 | — | — | — | untestable |
 | high_major | team_total | 2025 | 2,224 | 966 | -4.1% | -8.6% to +0.3% | -12.6% to +4.3% | nothing to replicate |
 | high_major | team_total | 2026 | 2,363 | 833 | -3.1% | -8.0% to +1.8% | -12.3% to +6.2% | nothing to replicate |
 | high_major | total_points | 2025 | 2,660 | 127 | -4.6% | -11.0% to +1.8% | -16.8% to +7.6% | nothing to replicate |
-| high_major | total_points | 2026 | 2,296 | 119 | -2.4% | -9.5% to +4.7% | -15.9% to +11.0% | nothing to replicate |
+| high_major | total_points | 2026 | 2,296 | 119 | -2.4% | -9.5% to +4.7% | -15.9% to +11.1% | nothing to replicate |
 | high_major | total_points_h1 | 2025 | 0 | 0 | — | — | — | untestable |
 | high_major | total_points_h1 | 2026 | 0 | 0 | — | — | — | untestable |
 | mid_major | alternate_spread | 2025 | 0 | 0 | — | — | — | untestable |
@@ -143,7 +143,7 @@ Every state below carries its sample size, and every cell whose held-out interva
 | mid_major | team_total | 2025 | 3,421 | 115 | -6.6% | -10.6% to -2.7% | -14.1% to +0.8% | nothing to replicate |
 | mid_major | team_total | 2026 | 4,429 | 1,659 | -6.9% | -10.6% to -3.2% | -13.9% to +0.1% | nothing to replicate |
 | mid_major | total_points | 2025 | 4,220 | 129 | -8.5% | -13.8% to -3.2% | -18.5% to +1.6% | nothing to replicate |
-| mid_major | total_points | 2026 | 4,047 | 1,592 | -4.5% | -9.5% to +0.5% | -14.0% to +4.9% | nothing to replicate |
+| mid_major | total_points | 2026 | 4,047 | 1,592 | -4.5% | -9.5% to +0.5% | -14.0% to +5.0% | nothing to replicate |
 | mid_major | total_points_h1 | 2025 | 0 | 0 | — | — | — | untestable |
 | mid_major | total_points_h1 | 2026 | 0 | 0 | — | — | — | untestable |
 | low_major | alternate_spread | 2025 | 0 | 0 | — | — | — | untestable |

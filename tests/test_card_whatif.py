@@ -10,7 +10,7 @@ from cbb_betting_lab.reports import card_whatif as W
 from cbb_betting_lab.reports.card_pricing import Quote, Wager, select
 
 
-def _row(event, market, selection, price, edge, *, line="", slot="morning", tier="high_major",
+def _row(event, market, selection, price, edge, *, line="", slot="morning", tier="low_major",
          home="Iowa State Cyclones", away="Memphis Tigers", day="2026-11-27"):
     payout = price / 100.0 if price > 0 else 100.0 / -price
     return {
@@ -25,7 +25,7 @@ def test_select_keeps_every_candidate_that_cleared_the_flat_bar():
     alt = Wager(
         key=("h", "a", "alternate_spread", "game", "home", -12.5), event_id="e1", slate_date="2026-11-27",
         commence_time="2026-11-28T00:00:00Z", home_team="h", away_team="a", market="alternate_spread",
-        segment="game", player="", selection="home", line=-12.5, tier="high_major",
+        segment="game", player="", selection="home", line=-12.5, tier="low_major",
         quotes=(Quote(book="b", american_odds=250.0),),
     )
     # p = 0.30 at +250 is a 5% edge: clears the flat bar, not the 7% long-alt bar.
@@ -50,7 +50,7 @@ def test_switching_one_rule_changes_only_what_that_rule_touches():
     result = W.build(candidates, outcomes)
     long_alt = next(v for v in result["variants"] if v["key"] == "long_alt")
     # The rung at +250 is sized 0.6u on the ladder and would have won 1.5u.
-    assert abs(long_alt["delta"]["high_major"] - 1.5) < 1e-9
+    assert abs(long_alt["delta"]["low_major"] - 1.5) < 1e-9
     assert "Without: 7% bar" in W.render(result)
 
 

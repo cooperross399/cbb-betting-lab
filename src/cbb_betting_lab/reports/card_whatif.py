@@ -76,6 +76,8 @@ RULE_NAMES: dict[str, str] = {
     "evening_size": "evening new games at half size (decision 120)",
     "half_total": "5% bar on first-half totals (decision 126)",
     "half_spread": "5% bar on first-half spreads (decision 128)",
+    "mid_alt": "7% bar on mid-major alt spreads (decision 131)",
+    "high_floor": "4% floor on high-major picks (decision 131)",
 }
 
 
@@ -137,7 +139,7 @@ def _wager(row: Mapping) -> SimpleNamespace:
     return SimpleNamespace(
         market=str(row.get("market", "")), segment=str(row.get("segment", "")),
         home_team=str(row.get("home_team", "")), away_team=str(row.get("away_team", "")),
-        selection=str(row.get("selection", "")), line=line,
+        selection=str(row.get("selection", "")), line=line, tier=str(row.get("tier", "")),
     )
 
 

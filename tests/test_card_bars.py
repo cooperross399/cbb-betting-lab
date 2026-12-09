@@ -14,7 +14,7 @@ def _wager(market="moneyline", selection="home", line=None, odds=(150,), segment
     return Wager(
         key=(home, away, market, segment, selection, line), event_id="e1", slate_date="2026-11-20",
         commence_time="2026-11-21T00:00:00Z", home_team=home, away_team=away, market=market,
-        segment=segment, player="", selection=selection, line=line, tier="high_major",
+        segment=segment, player="", selection=selection, line=line, tier="low_major",
         quotes=tuple(Quote(book=f"b{i}", american_odds=float(o)) for i, o in enumerate(odds)),
     )
 
@@ -157,3 +157,25 @@ def test_off_is_the_old_card():
     for wager, price in ((_wager(market="alternate_spread", line=-7.5), 150), (_wager(odds=(-300,)), -300),
                          (_wager(home="X", away="Y"), 150)):
         assert off.threshold(wager, price) == 0.02
+
+
+def test_tier_bars_since_decision_131():
+    from types import SimpleNamespace as NS
+
+    bars = CB.Bars(base=0.02, card_slot="morning", morning=None)
+
+    def w(market, tier, segment="game"):
+        return NS(market=market, segment=segment, tier=tier, home_team="H", away_team="A",
+                  selection="home", line=-3.5)
+
+    assert bars.wager_threshold(w("alternate_spread", "mid_major")) == CB.MID_ALT_EDGE == 0.07
+    assert bars.wager_threshold(w("alternate_spread", "low_major")) == CB.HIGH_HOLD_EDGE
+    assert bars.wager_threshold(w("moneyline", "high_major")) == CB.HIGH_MAJOR_FLOOR == 0.04
+    assert bars.wager_threshold(w("moneyline", "mid_major")) == 0.02
+    assert bars.wager_threshold(w("moneyline", "low_major")) == 0.02
+    # A higher bar elsewhere still wins.
+    assert bars.wager_threshold(w("alternate_spread", "high_major")) == CB.HIGH_HOLD_EDGE
+    off = CB.Bars(base=0.02, card_slot="morning", morning=None,
+                  rules=CB.default_rules() - {"mid_alt", "high_floor"})
+    assert off.wager_threshold(w("moneyline", "high_major")) == 0.02
+    assert off.wager_threshold(w("alternate_spread", "mid_major")) == CB.HIGH_HOLD_EDGE

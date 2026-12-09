@@ -4,11 +4,11 @@
 
 College basketball's large sample makes this **more** urgent, not less. A bigger n narrows every interval, including the intervals of the hypotheses that are wrong. Sample size buys power, never innocence.
 
-**248 distinct hypotheses tested.** Any new 95% interval must be widened by **x1.90** before it means what it says.
+**251 distinct hypotheses tested.** Any new 95% interval must be widened by **x1.90** before it means what it says.
 
 **Alpha budget: 6 new hypotheses a week**, declared 2026-09-01. Six new hypotheses a week, declared before the season opened and before a single price had been measured. Six is what a weekly refit-and-measure can genuinely pre-register with a falsifiable direction for each; the queue that feeds it is `data/manual/weekly_search_queue.json`, which the loop reads and never writes. When that queue is empty the loop spends nothing, which is the steady state — re-measuring a hypothesis already in this ledger on another week's data is the same look, not a new one, and `Hypothesis.key()` makes that structural rather than a promise.
 
-**207 discovery, 41 holdout.** Putting a discovery finding to the holdout is a second look and is counted as one.
+**210 discovery, 41 holdout.** Putting a discovery finding to the holdout is a second look and is counted as one.
 
 | Search | Hypotheses |
 |:---|---:|
@@ -58,6 +58,7 @@ College basketball's large sample makes this **more** urgent, not less. A bigger
 | evening_bar_2026_12_09 | 3 |
 | projection_lean_2026_12_09 | 3 |
 | spread_bias_off_2026_12_09 | 3 |
+| tier_bars_2026_12_09 | 3 |
 | november_prior | 2 |
 | reachability | 1 |
 | champion_challenger | 1 |
@@ -314,6 +315,9 @@ College basketball's large sample makes this **more** urgent, not less. A bigger
 | 246 | spread_bias_off_2026_12_09 | high-major: declaring the spread_bias correction off (card_factors.DECLARED_OFF; the 2026-12-07 layer audit measured it hurting the margin and total against the final score, z -1.48) raises the return of the card's team selections against the card-time price (forward ledger only) | discovery | higher | — | 2027, 2028, 2029 | 2026-12-09 | pending |
 | 247 | spread_bias_off_2026_12_09 | mid-major: declaring the spread_bias correction off (card_factors.DECLARED_OFF; the 2026-12-07 layer audit measured it hurting the margin and total against the final score, z -1.48) raises the return of the card's team selections against the card-time price (forward ledger only) | discovery | higher | — | 2027, 2028, 2029 | 2026-12-09 | pending |
 | 248 | spread_bias_off_2026_12_09 | low-major: declaring the spread_bias correction off (card_factors.DECLARED_OFF; the 2026-12-07 layer audit measured it hurting the margin and total against the final score, z -1.48) raises the return of the card's team selections against the card-time price (forward ledger only) | discovery | higher | — | 2027, 2028, 2029 | 2026-12-09 | pending |
+| 249 | tier_bars_2026_12_09 | high-major: the decision-131 tier bars (models/card_bars.py rules mid_alt, a 7% bar on mid-major full-game alternate spreads that went 21-41 -12.8u over 62 picks, and high_floor, a 4% floor on high-major picks whose sub-4% claims lost 6.1u over 74) raise the return of the card's team selections against the card-time price (forward ledger only) | discovery | higher | — | 2027, 2028, 2029 | 2026-12-09 | pending |
+| 250 | tier_bars_2026_12_09 | mid-major: the decision-131 tier bars (models/card_bars.py rules mid_alt, a 7% bar on mid-major full-game alternate spreads that went 21-41 -12.8u over 62 picks, and high_floor, a 4% floor on high-major picks whose sub-4% claims lost 6.1u over 74) raise the return of the card's team selections against the card-time price (forward ledger only) | discovery | higher | — | 2027, 2028, 2029 | 2026-12-09 | pending |
+| 251 | tier_bars_2026_12_09 | low-major: the decision-131 tier bars (models/card_bars.py rules mid_alt, a 7% bar on mid-major full-game alternate spreads that went 21-41 -12.8u over 62 picks, and high_floor, a 4% floor on high-major picks whose sub-4% claims lost 6.1u over 74) raise the return of the card's team selections against the card-time price (forward ledger only) | discovery | higher | — | 2027, 2028, 2029 | 2026-12-09 | pending |
 
 ## 7 quantities declared descriptive-only
 

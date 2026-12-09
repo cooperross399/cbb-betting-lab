@@ -65,6 +65,18 @@ new-game bar, `EVENING_NEW_GAME_EDGE`, from 4% to 6%: over the season to
 2026-12-07 the evening card lost 17.1u over 268 picks in all three tiers while
 the morning card made 35.5u over 288. Registered first as
 `evening_bar_2026_12_09`, one per tier. A higher bar, never a closure.
+
+**Decision 131 (Cooper, 2026-12-09, *"do them both"*)** added two bars that
+read the game's tier, from the card's season record to 2026-12-08:
+
+1. **Mid-major alternate spreads need `MID_ALT_EDGE`** (rule `mid_alt`): they
+   went 21-41, -12.8u over 62 picks, against +11.9u over 94 in high-major and
+   +4.5u over 38 in low-major.
+2. **High-major picks need `HIGH_MAJOR_FLOOR`** (rule `high_floor`): the ones
+   claiming under 4% lost 6.1u over 74, those claiming 4-8% made 15.4u over 76.
+
+Registered first as `tier_bars_2026_12_09`, one per tier. Higher bars, never
+a closure.
 """
 
 from __future__ import annotations
@@ -89,6 +101,13 @@ HALF_TOTAL_EDGE = 0.05
 #: Decision 128: first-half spreads need the same bar.
 HALF_SPREAD_MARKETS = frozenset({"spread_h1"})
 HALF_SPREAD_EDGE = 0.05
+
+#: Decision 131: tier-specific bars.
+MID_ALT_TIER = "mid_major"
+MID_ALT_MARKET = "alternate_spread"
+MID_ALT_EDGE = 0.07
+HIGH_MAJOR_TIER = "high_major"
+HIGH_MAJOR_FLOOR = 0.04
 
 #: A price this short or shorter is a heavy favourite.
 HEAVY_FAVOURITE_ODDS = -150.0
@@ -122,6 +141,8 @@ RULES = (
     "evening_size",       # decision 120: evening new games at half size
     "half_total",         # decision 126: 5% on first-half game totals
     "half_spread",        # decision 128: 5% on first-half spreads
+    "mid_alt",            # decision 131: 7% on mid-major full-game alt spreads
+    "high_floor",         # decision 131: 4% on every high-major pick
 )
 
 
@@ -209,6 +230,12 @@ class Bars:
             threshold = max(threshold, HALF_TOTAL_EDGE)
         if self._has("half_spread") and str(wager.market) in HALF_SPREAD_MARKETS:
             threshold = max(threshold, HALF_SPREAD_EDGE)
+        tier = str(getattr(wager, "tier", "") or "")
+        if (self._has("mid_alt") and tier == MID_ALT_TIER and str(wager.market) == MID_ALT_MARKET
+                and str(wager.segment) in FULL_GAME):
+            threshold = max(threshold, MID_ALT_EDGE)
+        if self._has("high_floor") and tier == HIGH_MAJOR_TIER:
+            threshold = max(threshold, HIGH_MAJOR_FLOOR)
         if self._has("evening_new_game") and self.card_slot == EVENING and self.morning is not None:
             if _game(wager.home_team, wager.away_team) not in self.morning.games:
                 threshold = max(threshold, EVENING_NEW_GAME_EDGE)

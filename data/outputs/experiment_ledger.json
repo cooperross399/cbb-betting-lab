@@ -3556,6 +3556,48 @@
       "predicted_direction": "higher",
       "stage": "discovery",
       "realised_direction": ""
+    },
+    {
+      "search": "tier_bars_2026_12_09",
+      "name": "high-major: the decision-131 tier bars (models/card_bars.py rules mid_alt, a 7% bar on mid-major full-game alternate spreads that went 21-41 -12.8u over 62 picks, and high_floor, a 4% floor on high-major picks whose sub-4% claims lost 6.1u over 74) raise the return of the card's team selections against the card-time price (forward ledger only)",
+      "tested_on": "2026-12-09",
+      "seasons": [
+        2027,
+        2028,
+        2029
+      ],
+      "outcome": "pending",
+      "predicted_direction": "higher",
+      "stage": "discovery",
+      "realised_direction": ""
+    },
+    {
+      "search": "tier_bars_2026_12_09",
+      "name": "mid-major: the decision-131 tier bars (models/card_bars.py rules mid_alt, a 7% bar on mid-major full-game alternate spreads that went 21-41 -12.8u over 62 picks, and high_floor, a 4% floor on high-major picks whose sub-4% claims lost 6.1u over 74) raise the return of the card's team selections against the card-time price (forward ledger only)",
+      "tested_on": "2026-12-09",
+      "seasons": [
+        2027,
+        2028,
+        2029
+      ],
+      "outcome": "pending",
+      "predicted_direction": "higher",
+      "stage": "discovery",
+      "realised_direction": ""
+    },
+    {
+      "search": "tier_bars_2026_12_09",
+      "name": "low-major: the decision-131 tier bars (models/card_bars.py rules mid_alt, a 7% bar on mid-major full-game alternate spreads that went 21-41 -12.8u over 62 picks, and high_floor, a 4% floor on high-major picks whose sub-4% claims lost 6.1u over 74) raise the return of the card's team selections against the card-time price (forward ledger only)",
+      "tested_on": "2026-12-09",
+      "seasons": [
+        2027,
+        2028,
+        2029
+      ],
+      "outcome": "pending",
+      "predicted_direction": "higher",
+      "stage": "discovery",
+      "realised_direction": ""
     }
   ]
 }
