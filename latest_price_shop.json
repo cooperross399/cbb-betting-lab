@@ -1,8 +1,24 @@
 {
   "alert_edge": 0.03,
-  "alerts": [],
-  "as_of": "2026-12-09T17:46+00:00",
-  "captures": 541,
+  "alerts": [
+    {
+      "american": -110,
+      "away_team": "Arkansas-Pine Bluff Golden Lions",
+      "book": "fanatics",
+      "books": 6,
+      "commence": "2026-12-10T01:00:00+00:00",
+      "edge": 0.037,
+      "event_id": "18ac1039371187d227f88f53df0c7c8a",
+      "fair_american": -119,
+      "game": "Arkansas-Pine Bluff Golden Lions at Murray St Racers",
+      "home_team": "Murray St Racers",
+      "line": -44.5,
+      "market": "spread",
+      "selection": "home"
+    }
+  ],
+  "as_of": "2026-12-09T21:04+00:00",
+  "captures": 542,
   "cells": [
     {
       "beat_close": 0.6301369863013698,
@@ -50,8 +66,24 @@
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [],
-  "latest_capture": "2026-12-09T17:42:02+00:00",
+  "current": [
+    {
+      "american": -110,
+      "away_team": "Arkansas-Pine Bluff Golden Lions",
+      "book": "fanatics",
+      "books": 6,
+      "commence": "2026-12-10T01:00:00+00:00",
+      "edge": 0.037,
+      "event_id": "18ac1039371187d227f88f53df0c7c8a",
+      "fair_american": -119,
+      "game": "Arkansas-Pine Bluff Golden Lions at Murray St Racers",
+      "home_team": "Murray St Racers",
+      "line": -44.5,
+      "market": "spread",
+      "selection": "home"
+    }
+  ],
+  "latest_capture": "2026-12-09T20:59:05+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
