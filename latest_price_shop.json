@@ -1,24 +1,8 @@
 {
   "alert_edge": 0.03,
-  "alerts": [
-    {
-      "american": -116,
-      "away_team": "Fort Wayne Mastodons",
-      "book": "rebet",
-      "books": 5,
-      "commence": "2026-12-10T00:00:00+00:00",
-      "edge": 0.0668,
-      "event_id": "017f3a921e90f07143f930cf0f510d28",
-      "fair_american": -134,
-      "game": "Fort Wayne Mastodons at Xavier Musketeers",
-      "home_team": "Xavier Musketeers",
-      "line": 153.5,
-      "market": "total_points",
-      "selection": "over"
-    }
-  ],
-  "as_of": "2026-12-09T02:46+00:00",
-  "captures": 537,
+  "alerts": [],
+  "as_of": "2026-12-09T03:47+00:00",
+  "captures": 538,
   "cells": [
     {
       "beat_close": 0.6440677966101694,
@@ -68,22 +52,22 @@
   "correction_factor": 1.8900513765805054,
   "current": [
     {
-      "american": -116,
-      "away_team": "Fort Wayne Mastodons",
-      "book": "rebet",
-      "books": 5,
-      "commence": "2026-12-10T00:00:00+00:00",
-      "edge": 0.0668,
-      "event_id": "017f3a921e90f07143f930cf0f510d28",
-      "fair_american": -134,
-      "game": "Fort Wayne Mastodons at Xavier Musketeers",
-      "home_team": "Xavier Musketeers",
-      "line": 153.5,
-      "market": "total_points",
-      "selection": "over"
+      "american": 120,
+      "away_team": "West Virginia Mountaineers",
+      "book": "hardrockbet",
+      "books": 18,
+      "commence": "2026-12-09T23:00:00+00:00",
+      "edge": 0.0239,
+      "event_id": "499bd3db45602bb13785b2bcefc51deb",
+      "fair_american": 115,
+      "game": "West Virginia Mountaineers at Pittsburgh Panthers",
+      "home_team": "Pittsburgh Panthers",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-09T02:41:47+00:00",
+  "latest_capture": "2026-12-09T03:41:51+00:00",
   "looks": 236,
   "min_books": 3,
   "shop_edge": 0.02
