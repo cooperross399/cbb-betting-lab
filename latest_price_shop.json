@@ -1,8 +1,24 @@
 {
   "alert_edge": 0.03,
-  "alerts": [],
-  "as_of": "2026-12-09T02:35+00:00",
-  "captures": 536,
+  "alerts": [
+    {
+      "american": -116,
+      "away_team": "Fort Wayne Mastodons",
+      "book": "rebet",
+      "books": 5,
+      "commence": "2026-12-10T00:00:00+00:00",
+      "edge": 0.0668,
+      "event_id": "017f3a921e90f07143f930cf0f510d28",
+      "fair_american": -134,
+      "game": "Fort Wayne Mastodons at Xavier Musketeers",
+      "home_team": "Xavier Musketeers",
+      "line": 153.5,
+      "market": "total_points",
+      "selection": "over"
+    }
+  ],
+  "as_of": "2026-12-09T02:46+00:00",
+  "captures": 537,
   "cells": [
     {
       "beat_close": 0.6440677966101694,
@@ -52,22 +68,22 @@
   "correction_factor": 1.8900513765805054,
   "current": [
     {
-      "american": 104,
-      "away_team": "Campbell Fighting Camels",
-      "book": "betparx",
-      "books": 13,
-      "commence": "2026-12-10T00:30:00+00:00",
-      "edge": 0.02,
-      "event_id": "0a9fb63874032b43f8881d343760ab56",
-      "fair_american": -100,
-      "game": "Campbell Fighting Camels at Davidson Wildcats",
-      "home_team": "Davidson Wildcats",
-      "line": 141.5,
+      "american": -116,
+      "away_team": "Fort Wayne Mastodons",
+      "book": "rebet",
+      "books": 5,
+      "commence": "2026-12-10T00:00:00+00:00",
+      "edge": 0.0668,
+      "event_id": "017f3a921e90f07143f930cf0f510d28",
+      "fair_american": -134,
+      "game": "Fort Wayne Mastodons at Xavier Musketeers",
+      "home_team": "Xavier Musketeers",
+      "line": 153.5,
       "market": "total_points",
       "selection": "over"
     }
   ],
-  "latest_capture": "2026-12-09T02:32:08+00:00",
+  "latest_capture": "2026-12-09T02:41:47+00:00",
   "looks": 236,
   "min_books": 3,
   "shop_edge": 0.02
