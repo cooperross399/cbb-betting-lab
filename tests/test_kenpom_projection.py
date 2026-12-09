@@ -48,9 +48,10 @@ def test_an_off_day_is_an_empty_table_not_an_error():
     assert kenpom.parse_fanmatch(b"[]", day=DAY).empty
 
 
-def test_the_layer_is_a_candidate_and_off_on_the_declared_card():
+def test_the_layer_is_a_candidate_declared_on_since_decision_130():
     assert "kenpom" in dict(CF.CANDIDATE_LAYERS)
-    assert CF.default_switches()["kenpom"] is False
+    assert "kenpom" in CF.DECLARED_ON
+    assert CF.default_switches()["kenpom"] is True
 
 
 def test_only_the_day_being_priced_is_read(tmp_path, schedule):

@@ -57,7 +57,7 @@ import json
 import math
 from dataclasses import dataclass, field
 from pathlib import Path
-from statistics import median
+from statistics import NormalDist, median
 from typing import Iterable, Mapping
 
 import pandas as pd
@@ -360,6 +360,124 @@ def market_probabilities(
     return out
 
 
+#: Decision 130 (Cooper, 2026-12-09, *"do all 4"*): an alternate rung's own
+#: two-sided quotes carry the ladder's hold, and the card's alternate ladders
+#: lost 1.6% to 3.3% of closing-line value in every tier. A rung's fair price
+#: is now ALSO read off its main market: the main line's fair probability
+#: places the market's mean, a normal of `LADDER_SIGMA` points spreads it, and
+#: the rung's number is read off that curve. The card takes whichever fair
+#: price is LESS favourable to the wager, so this can only raise a rung's bar
+#: and never lower one; a rung with no fair price of its own still has none.
+#: `LADDER_ON = False` restores the rung's own de-vig everywhere.
+LADDER_ON = True
+#: Alternate market -> the main market its ladder hangs from.
+LADDER_ANCHOR: dict[str, str] = {
+    "alternate_spread": "spread",
+    "alternate_total_points": "total_points",
+    "alternate_team_total": "team_total",
+}
+#: The standard deviation of the final about the main market's line, in
+#: points, measured over this season's forward ledger to 2026-12-07: home
+#: margin about the spread 11.9 (1,455 games), total about the total 16.8
+#: (1,157), a team's points about its team total 10.6 (1,447).
+LADDER_SIGMA: dict[str, float] = {"spread": 12.0, "total_points": 17.0, "team_total": 10.5}
+_LADDER_CLIP = 0.01
+
+
+def _side_and_sign(selection: str) -> tuple[str, float] | None:
+    """(team, sign) for a selection: the sign is +1 where the wager wins
+    above the mean (home handicap, an over) and -1 where it wins below it."""
+    sel = str(selection or "")
+    if sel == "home":
+        return "", 1.0
+    if sel == "away":
+        return "", -1.0
+    if sel in ("over", "under"):
+        return "", 1.0 if sel == "over" else -1.0
+    if "_" in sel:
+        team, side = sel.split("_", 1)
+        if side in ("over", "under"):
+            return team, 1.0 if side == "over" else -1.0
+    return None
+
+
+def _ladder_mean(anchor: str, selection: str, line: float, p: float) -> tuple[str, float] | None:
+    """The market's mean (home margin, total, or one team's points) implied by
+    the fair probability `p` of one main-market wager."""
+    side = _side_and_sign(selection)
+    if side is None:
+        return None
+    team, sign = side
+    sigma = LADDER_SIGMA[anchor]
+    z = NormalDist().inv_cdf(min(max(p, _LADDER_CLIP), 1 - _LADDER_CLIP))
+    if anchor == "spread":
+        # home covers when M + line > 0; away covers when line - M > 0.
+        mean = sigma * z - line if sign > 0 else line - sigma * z
+    else:
+        # over wins when T > line; under wins when T < line.
+        mean = line + sign * sigma * z
+    return team, mean
+
+
+def _ladder_probability(anchor: str, selection: str, line: float, mean: float) -> float | None:
+    side = _side_and_sign(selection)
+    if side is None:
+        return None
+    _team, sign = side
+    sigma = LADDER_SIGMA[anchor]
+    if anchor == "spread":
+        z = (mean + line) / sigma if sign > 0 else (line - mean) / sigma
+    else:
+        z = sign * (mean - line) / sigma
+    return NormalDist().cdf(z)
+
+
+def ladder_probabilities(wagers: Iterable, market: Mapping) -> dict[tuple, float]:
+    """Alternate-rung key -> its fair probability read off the main market
+    (decision 130). A rung whose main market has no fair price is absent."""
+    if not LADDER_ON:
+        return {}
+    wagers = list(wagers)
+    anchors = set(LADDER_ANCHOR.values())
+    means: dict[tuple, list] = {}
+    for wager in wagers:
+        if wager.market not in anchors or wager.key not in market or wager.line is None:
+            continue
+        try:
+            line = float(wager.line)
+            p = float(market[wager.key])
+        except (TypeError, ValueError):
+            continue
+        if line != line or p != p:
+            continue
+        found = _ladder_mean(wager.market, wager.selection, line, p)
+        if found is None:
+            continue
+        team, mean = found
+        means.setdefault((wager.event_id, wager.segment, wager.market, team), []).append(mean)
+    out: dict[tuple, float] = {}
+    for wager in wagers:
+        anchor = LADDER_ANCHOR.get(wager.market)
+        if anchor is None or wager.line is None:
+            continue
+        side = _side_and_sign(wager.selection)
+        if side is None:
+            continue
+        found = means.get((wager.event_id, wager.segment, anchor, side[0]))
+        if not found:
+            continue
+        try:
+            line = float(wager.line)
+        except (TypeError, ValueError):
+            continue
+        if line != line:
+            continue
+        value = _ladder_probability(anchor, wager.selection, line, float(median(found)))
+        if value is not None:
+            out[wager.key] = value
+    return out
+
+
 def apply(
     probabilities: Mapping, wagers: Iterable, table: TrustTable | None, reference: Mapping | None = None
 ) -> dict:
@@ -370,6 +488,11 @@ def apply(
         return dict(probabilities or {})
     wagers = list(wagers)
     market = market_probabilities(wagers, reference=reference)
+    # Decision 130: a rung is held to the less favourable of its own fair
+    # price and the one its main market implies. Only ever raises a bar.
+    for key, value in ladder_probabilities(wagers, market).items():
+        if key in market:
+            market[key] = min(market[key], value)
     out: dict = {}
     for wager in wagers:
         raw = (probabilities or {}).get(wager.key)

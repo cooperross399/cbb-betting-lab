@@ -4,11 +4,11 @@
 
 College basketball's large sample makes this **more** urgent, not less. A bigger n narrows every interval, including the intervals of the hypotheses that are wrong. Sample size buys power, never innocence.
 
-**236 distinct hypotheses tested.** Any new 95% interval must be widened by **x1.89** before it means what it says.
+**248 distinct hypotheses tested.** Any new 95% interval must be widened by **x1.90** before it means what it says.
 
 **Alpha budget: 6 new hypotheses a week**, declared 2026-09-01. Six new hypotheses a week, declared before the season opened and before a single price had been measured. Six is what a weekly refit-and-measure can genuinely pre-register with a falsifiable direction for each; the queue that feeds it is `data/manual/weekly_search_queue.json`, which the loop reads and never writes. When that queue is empty the loop spends nothing, which is the steady state — re-measuring a hypothesis already in this ledger on another week's data is the same look, not a new one, and `Hypothesis.key()` makes that structural rather than a promise.
 
-**195 discovery, 41 holdout.** Putting a discovery finding to the holdout is a second look and is counted as one.
+**207 discovery, 41 holdout.** Putting a discovery finding to the holdout is a second look and is counted as one.
 
 | Search | Hypotheses |
 |:---|---:|
@@ -54,6 +54,10 @@ College basketball's large sample makes this **more** urgent, not less. A bigger
 | torvik_second_opinion_2026_11_26 | 3 |
 | half_total_2026_12_01 | 3 |
 | half_spread_2026_12_04 | 3 |
+| ladder_fair_2026_12_09 | 3 |
+| evening_bar_2026_12_09 | 3 |
+| projection_lean_2026_12_09 | 3 |
+| spread_bias_off_2026_12_09 | 3 |
 | november_prior | 2 |
 | reachability | 1 |
 | champion_challenger | 1 |
@@ -298,6 +302,18 @@ College basketball's large sample makes this **more** urgent, not less. A bigger
 | 234 | half_spread_2026_12_04 | high-major: a 5% edge bar on first-half spreads (models/card_bars.py rule half_spread; the card's first-half spread picks claiming under 5% went 10-18 over its first 28 graded) raises the return of the card's team selections against the card-time price (forward ledger only) | discovery | higher | — | 2027, 2028, 2029 | 2026-12-04 | pending |
 | 235 | half_spread_2026_12_04 | mid-major: a 5% edge bar on first-half spreads (models/card_bars.py rule half_spread; the card's first-half spread picks claiming under 5% went 10-18 over its first 28 graded) raises the return of the card's team selections against the card-time price (forward ledger only) | discovery | higher | — | 2027, 2028, 2029 | 2026-12-04 | pending |
 | 236 | half_spread_2026_12_04 | low-major: a 5% edge bar on first-half spreads (models/card_bars.py rule half_spread; the card's first-half spread picks claiming under 5% went 10-18 over its first 28 graded) raises the return of the card's team selections against the card-time price (forward ledger only) | discovery | higher | — | 2027, 2028, 2029 | 2026-12-04 | pending |
+| 237 | ladder_fair_2026_12_09 | high-major: an alternate rung's fair price taken as the less favourable of its own two-sided de-vig and the price its main market implies on a normal (models/trust.py LADDER_ON; the card's alternate ladders lost 1.6% to 3.3% of closing-line value in every tier to 2026-12-07) raises the return of the card's team selections against the card-time price (forward ledger only) | discovery | higher | — | 2027, 2028, 2029 | 2026-12-09 | pending |
+| 238 | ladder_fair_2026_12_09 | mid-major: an alternate rung's fair price taken as the less favourable of its own two-sided de-vig and the price its main market implies on a normal (models/trust.py LADDER_ON; the card's alternate ladders lost 1.6% to 3.3% of closing-line value in every tier to 2026-12-07) raises the return of the card's team selections against the card-time price (forward ledger only) | discovery | higher | — | 2027, 2028, 2029 | 2026-12-09 | pending |
+| 239 | ladder_fair_2026_12_09 | low-major: an alternate rung's fair price taken as the less favourable of its own two-sided de-vig and the price its main market implies on a normal (models/trust.py LADDER_ON; the card's alternate ladders lost 1.6% to 3.3% of closing-line value in every tier to 2026-12-07) raises the return of the card's team selections against the card-time price (forward ledger only) | discovery | higher | — | 2027, 2028, 2029 | 2026-12-09 | pending |
+| 240 | evening_bar_2026_12_09 | high-major: raising the evening card's new-game bar from 4% to 6% (models/card_bars.py EVENING_NEW_GAME_EDGE; the evening card lost 17.1u over 268 picks to 2026-12-07 against the morning card's +35.5u over 288) raises the return of the card's team selections against the card-time price (forward ledger only) | discovery | higher | — | 2027, 2028, 2029 | 2026-12-09 | pending |
+| 241 | evening_bar_2026_12_09 | mid-major: raising the evening card's new-game bar from 4% to 6% (models/card_bars.py EVENING_NEW_GAME_EDGE; the evening card lost 17.1u over 268 picks to 2026-12-07 against the morning card's +35.5u over 288) raises the return of the card's team selections against the card-time price (forward ledger only) | discovery | higher | — | 2027, 2028, 2029 | 2026-12-09 | pending |
+| 242 | evening_bar_2026_12_09 | low-major: raising the evening card's new-game bar from 4% to 6% (models/card_bars.py EVENING_NEW_GAME_EDGE; the evening card lost 17.1u over 268 picks to 2026-12-07 against the morning card's +35.5u over 288) raises the return of the card's team selections against the card-time price (forward ledger only) | discovery | higher | — | 2027, 2028, 2029 | 2026-12-09 | pending |
+| 243 | projection_lean_2026_12_09 | high-major: declaring the kenpom and market_ratings candidate layers on (card_factors.DECLARED_ON), with KENPOM_BLEND_WEIGHT 0.65 -> 0.7 and MARKET_BLEND_WEIGHT 0.5 -> 0.4 from the 2026-12-07 layer audit's best scales, raises the return of the card's team selections against the card-time price (forward ledger only) | discovery | higher | — | 2027, 2028, 2029 | 2026-12-09 | pending |
+| 244 | projection_lean_2026_12_09 | mid-major: declaring the kenpom and market_ratings candidate layers on (card_factors.DECLARED_ON), with KENPOM_BLEND_WEIGHT 0.65 -> 0.7 and MARKET_BLEND_WEIGHT 0.5 -> 0.4 from the 2026-12-07 layer audit's best scales, raises the return of the card's team selections against the card-time price (forward ledger only) | discovery | higher | — | 2027, 2028, 2029 | 2026-12-09 | pending |
+| 245 | projection_lean_2026_12_09 | low-major: declaring the kenpom and market_ratings candidate layers on (card_factors.DECLARED_ON), with KENPOM_BLEND_WEIGHT 0.65 -> 0.7 and MARKET_BLEND_WEIGHT 0.5 -> 0.4 from the 2026-12-07 layer audit's best scales, raises the return of the card's team selections against the card-time price (forward ledger only) | discovery | higher | — | 2027, 2028, 2029 | 2026-12-09 | pending |
+| 246 | spread_bias_off_2026_12_09 | high-major: declaring the spread_bias correction off (card_factors.DECLARED_OFF; the 2026-12-07 layer audit measured it hurting the margin and total against the final score, z -1.48) raises the return of the card's team selections against the card-time price (forward ledger only) | discovery | higher | — | 2027, 2028, 2029 | 2026-12-09 | pending |
+| 247 | spread_bias_off_2026_12_09 | mid-major: declaring the spread_bias correction off (card_factors.DECLARED_OFF; the 2026-12-07 layer audit measured it hurting the margin and total against the final score, z -1.48) raises the return of the card's team selections against the card-time price (forward ledger only) | discovery | higher | — | 2027, 2028, 2029 | 2026-12-09 | pending |
+| 248 | spread_bias_off_2026_12_09 | low-major: declaring the spread_bias correction off (card_factors.DECLARED_OFF; the 2026-12-07 layer audit measured it hurting the margin and total against the final score, z -1.48) raises the return of the card's team selections against the card-time price (forward ledger only) | discovery | higher | — | 2027, 2028, 2029 | 2026-12-09 | pending |
 
 ## 7 quantities declared descriptive-only
 

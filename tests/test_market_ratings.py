@@ -84,9 +84,12 @@ def test_too_few_games_is_no_rating_and_the_layer_moves_nothing():
     assert not len(empty) and empty.margin(1, 2, neutral=False) is None and empty.total(1, 2) is None
 
 
-def test_the_layer_is_a_candidate_and_off_on_the_declared_card():
+def test_the_layer_is_a_candidate_declared_on_since_decision_130():
     assert "market_ratings" in dict(CF.CANDIDATE_LAYERS)
-    assert CF.default_switches()["market_ratings"] is False
+    assert "market_ratings" in CF.DECLARED_ON
+    assert CF.default_switches()["market_ratings"] is True
+    # The 2026-12-07 audit: best at 0.70 times a 0.5 blend (0.35), so 0.4.
+    assert CF.MARKET_BLEND_WEIGHT == pytest.approx(0.4)
 
 
 def test_switched_on_the_layer_moves_the_margin_halfway_to_the_market_view(tmp_path, schedule):

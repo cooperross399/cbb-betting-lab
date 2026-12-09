@@ -69,7 +69,7 @@ TIERS: tuple[str, ...] = ("high_major", "mid_major", "low_major")
 RULE_NAMES: dict[str, str] = {
     "high_hold": "5% bar on alt ladders and team totals (decision 116)",
     "heavy_favourite": "4% bar at -150 or shorter (decision 116, off since 120)",
-    "evening_new_game": "4% bar on the evening card's new games (decision 116)",
+    "evening_new_game": "6% bar on the evening card's new games (decisions 116, 130)",
     "morning_floor": "evening re-lists only at the morning's number (decision 116)",
     "long_alt": "7% bar on alt spreads at +200 or longer (decision 120)",
     "rank": "big edges shrunk, moneylines first, for a game's slot (decision 120)",

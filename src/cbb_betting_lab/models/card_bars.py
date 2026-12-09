@@ -59,6 +59,12 @@ spreads: the picks claiming under 5% went 10-18 over 28 graded, losing in every
 tier (7-11 high-major, 3-5 mid-major, 0-2 low-major). A first-half spread
 (`HALF_SPREAD_MARKETS`) now needs `HALF_SPREAD_EDGE`, 5%. Registered first as
 `half_spread_2026_12_04`, one per tier. A higher bar, never a closure.
+
+**Decision 130 (Cooper, 2026-12-09, *"do all 4"*)** raised the evening card's
+new-game bar, `EVENING_NEW_GAME_EDGE`, from 4% to 6%: over the season to
+2026-12-07 the evening card lost 17.1u over 268 picks in all three tiers while
+the morning card made 35.5u over 288. Registered first as
+`evening_bar_2026_12_09`, one per tier. A higher bar, never a closure.
 """
 
 from __future__ import annotations
@@ -109,7 +115,7 @@ EVENING_NEW_GAME_SIZE = 0.5
 RULES = (
     "high_hold",          # decision 116: 5% on full-game ladders and team totals
     "heavy_favourite",    # decision 116: 4% at -150 or shorter (off since 120)
-    "evening_new_game",   # decision 116: 4% on the evening card's new games
+    "evening_new_game",   # decision 116: 4% (6% since 130) on the evening card's new games
     "morning_floor",      # decision 116: no evening re-list below the morning's number
     "long_alt",           # decision 120: 7% on full-game alt spreads at +200 or longer
     "rank",               # decision 120: big edges shrunk, moneylines first, for the slot
@@ -123,7 +129,9 @@ def default_rules() -> frozenset:
     """The rules the card applies today."""
     return frozenset(r for r in RULES if r != "heavy_favourite" or HEAVY_FAVOURITE_ON)
 
-EVENING_NEW_GAME_EDGE = 0.04
+#: 6% from 2026-12-09 (decision 130): season to 2026-12-07 the evening card
+#: was -17.1u over 268 picks against the morning's +35.5u over 288.
+EVENING_NEW_GAME_EDGE = 0.06
 EVENING = "evening"
 
 

@@ -77,6 +77,9 @@ def test_the_card_places_a_game_in_the_higher_tier():
     assert SB.higher_tier(None, "") == "unplaced"
 
 
-def test_it_is_a_declared_layer_on_by_default():
+def test_it_is_a_declared_correction_off_by_default_since_decision_130():
+    # Decision 130: the audit measured it hurting the projections (z -1.48),
+    # so it is declared off and the audit may add it back.
     assert "spread_bias" in dict(CF.CORRECTIONS) and "spread_bias" in CF.SWITCHABLE
-    assert CF.default_switches()["spread_bias"] is True
+    assert "spread_bias" in CF.DECLARED_OFF
+    assert CF.default_switches()["spread_bias"] is False
