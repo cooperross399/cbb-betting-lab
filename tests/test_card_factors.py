@@ -68,7 +68,10 @@ def test_every_priced_matchup_carries_the_layers_in_order_and_ends_at_its_price(
     assert priced, "the fixture prices nothing on this day, so the layers are untested"
     for game in priced:
         keys = [layer["key"] for layer in game.layers]
-        assert keys == [key for key, _ in CF.LAYERS], keys
+        # Decision 130: the declared-on candidates follow the six, in order.
+        assert keys == [key for key, _ in CF.LAYERS] + [
+            key for key, _ in CF.CANDIDATE_LAYERS if key in CF.DECLARED_ON
+        ], keys
         last = game.layers[-1]
         assert last["home"] == pytest.approx(game.home_points_per_possession * 100.0)
         assert last["away"] == pytest.approx(game.away_points_per_possession * 100.0)
@@ -331,7 +334,10 @@ def test_the_second_opinion_is_read_only_when_dated_for_the_day(tmp_path):
     assert sum(v[0] for v in read.teams.values()) == pytest.approx(0.0, abs=1e-6)
 
 
-def test_the_second_opinion_moves_the_price_at_the_blend_weight(lab, frames):
+def test_the_second_opinion_moves_the_price_at_the_blend_weight(lab, frames, monkeypatch):
+    # The six declared layers only, so the blend is the card's last step
+    # (decision 130 declares two candidates on after it).
+    monkeypatch.setattr(CF, "DECLARED_ON", frozenset())
     team_games, _, schedule = frames
     before = _priced(lab, frames, player=False)
     priced = {k: m for k, m in before.items() if m.priceable}

@@ -61,6 +61,14 @@ def _write_audit(lab: Path, as_of: str, switches: dict) -> None:
     path.write_text(json.dumps({"as_of": as_of, "switches": switches}))
 
 
+def _on_card(extra=()):
+    """The layer keys a priced game carries: the six, then every candidate
+    switched on, in the candidates' declared order (decision 130 declares
+    `CF.DECLARED_ON` on)."""
+    on = set(CF.DECLARED_ON) | set(extra)
+    return [k for k, _ in CF.LAYERS] + [k for k, _ in CF.CANDIDATE_LAYERS if k in on]
+
+
 def test_the_declared_card_is_the_six_layers_on_and_the_candidates_off():
     switches = CF.default_switches()
     assert set(switches) == set(CF.SWITCHABLE)
@@ -68,16 +76,17 @@ def test_the_declared_card_is_the_six_layers_on_and_the_candidates_off():
     for key, _ in CF.LAYERS[1:]:
         assert switches[key] is True
     for key, _ in CF.CANDIDATE_LAYERS:
-        assert switches[key] is False
+        # Decision 130: KenPom and the market ratings are declared on.
+        assert switches[key] is (key in CF.DECLARED_ON)
 
 
 def test_with_no_audit_the_card_prices_as_declared_and_keeps_the_candidates_in_the_shadow(lab, frames):
     priced = [m for m in _priced(lab, frames).values() if m.priceable]
     assert priced
     for game in priced:
-        assert [layer["key"] for layer in game.layers] == [key for key, _ in CF.LAYERS]
+        assert [layer["key"] for layer in game.layers] == _on_card()
         shadow = game.context["shadow"]
-        assert set(shadow) == {key for key, _ in CF.CANDIDATE_LAYERS}
+        assert set(shadow) == ({key for key, _ in CF.CANDIDATE_LAYERS} - set(CF.DECLARED_ON)) | set(CF.DECLARED_OFF)
         assert game.context["switches"] == CF.default_switches()
         assert game.context["audit_as_of"] is None
 
@@ -90,7 +99,7 @@ def test_a_layer_switched_off_stays_on_the_page_unmoved_and_its_move_goes_to_the
     moved = 0
     for key, game in after.items():
         keys = [layer["key"] for layer in game.layers]
-        assert keys == [k for k, _ in CF.LAYERS] + ["pace_form"], keys
+        assert keys == _on_card({"pace_form"}), keys
         form_at = keys.index("form")
         assert game.layers[form_at]["home"] == game.layers[form_at - 1]["home"]
         assert game.layers[form_at]["note"] == "switched off by the layer audit"
@@ -196,7 +205,7 @@ def test_the_strict_lineup_reading_replaces_the_single_game_one_rather_than_stac
         strict = game.context["lineup_strict"]
         single = game.context["lineup"]
         keys = [layer["key"] for layer in game.layers]
-        assert keys[-1] == "lineup_strict"
+        assert keys == _on_card({"lineup_strict"}), keys
         before = game.layers[keys.index("second_opinion")]
         after = game.layers[-1]
         # The single-game factor is undone and the strict one applied in its place.

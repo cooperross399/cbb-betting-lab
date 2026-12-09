@@ -57,7 +57,7 @@ def test_switching_one_rule_changes_only_what_that_rule_touches():
 def test_the_evening_card_reads_the_replayed_morning_and_is_sized_down():
     candidates = W.frame([
         _row("e1", "moneyline", "home", 150, 0.03),
-        _row("e2", "moneyline", "home", 150, 0.05, slot="evening", home="X", away="Y"),
+        _row("e2", "moneyline", "home", 150, 0.07, slot="evening", home="X", away="Y"),  # clears the 6% bar (decision 130)
     ])
     picks = W.replay(candidates, CB.default_rules())
     evening = picks[picks["card_slot"] == "evening"]

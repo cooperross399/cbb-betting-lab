@@ -33,6 +33,8 @@ from pathlib import Path
 
 import pandas as pd
 import pytest
+
+from cbb_betting_lab.models import card_factors as CF
 import yaml
 
 from cbb_betting_lab.models import ratings as R
@@ -117,7 +119,10 @@ def test_a_priced_game_carries_its_steps_ending_at_the_published_chance(built):
     assert priced, "the fixture priced nothing, so there is nothing to show"
     for g in priced:
         keys = [f["key"] for f in g["factors"]]
-        assert keys == ["strength", "home_court", "form", "rest", "lineup", "second_opinion"]
+        # Decision 130: the declared-on candidates follow the six, in order.
+        assert keys == ["strength", "home_court", "form", "rest", "lineup", "second_opinion"] + [
+            k for k, _ in CF.CANDIDATE_LAYERS if k in CF.DECLARED_ON
+        ]
         assert g["factors"][-1]["homeWin"] == pytest.approx(g["home"]["winProb"], abs=5e-4)
         assert g["factors"][0]["delta"] == pytest.approx(g["factors"][0]["homeWin"] - 0.5, abs=1e-6)
         for f in g["factors"]:
