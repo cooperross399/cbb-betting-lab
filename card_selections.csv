@@ -565,3 +565,5 @@ slate_date,card_slot,event_id,commence_time,home_team,away_team,market,segment,p
 2026-12-08,morning,7fcd8aff11e3000fb28c948e020126a6,2026-12-09T01:00:00Z,SMU Mustangs,UTSA Roadrunners,team_total_h1,h1,,home_over,42.5,100.0,100.0,fanduel,0.4876152946888572,0.02240802295751365,high_major,state
 2026-12-08,evening,57abd0a5798d605b1221c7193a5d7953,2026-12-08T23:00:00Z,UMBC Retrievers,Bucknell Bison,moneyline,game,,away,,170.0,167.0,betparx,0.3520231848174762,0.0526382460459478,low_major,state
 2026-12-08,evening,8f70dcd5dab5a9b347e3156141810d7c,2026-12-09T01:00:00Z,South Dakota St Jackrabbits,Milwaukee Panthers,moneyline,game,,home,,-210.0,-211.0,hardrockbet,0.7519989424329624,0.022265573529670624,low_major,state
+2026-12-09,morning,ca778b6c6660978323a776a226c9a0f5,2026-12-10T00:00:17Z,New Haven Chargers,NJIT Highlanders,alternate_spread,game,,home,3.5,-220.0,-227.0,bovada,0.7889942172139324,0.06041239170710688,low_major,state
+2026-12-09,morning,4a26b7aa77bd9fd89d94ab2610ce12be,2026-12-09T23:30:00Z,UMKC Kangaroos,Eastern Illinois Panthers,total_points,game,,over,142.5,100.0,100.0,betrivers,0.630186126402822,0.023072409507484792,low_major,state
