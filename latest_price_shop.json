@@ -1,74 +1,120 @@
 {
   "alert_edge": 0.03,
-  "alerts": [],
-  "as_of": "2026-12-09T04:11+00:00",
-  "captures": 539,
-  "cells": [
+  "alerts": [
     {
-      "beat_close": 0.6440677966101694,
-      "games": 51,
-      "graded": 59,
-      "high": 0.04193672335210393,
-      "low": -0.019063451072562923,
-      "mean": 0.011436636139770506,
-      "shops": 95,
-      "tier": "high_major",
-      "ungraded": 36
-    },
-    {
-      "beat_close": 0.6434782608695652,
-      "games": 101,
-      "graded": 115,
-      "high": 0.10905636450694901,
-      "low": -0.03723236816069321,
-      "mean": 0.0359119981731279,
-      "shops": 166,
-      "tier": "mid_major",
-      "ungraded": 51
-    },
-    {
-      "beat_close": 0.6721311475409836,
-      "games": 53,
-      "graded": 61,
-      "high": 0.03293963262035864,
-      "low": -0.01765156785901108,
-      "mean": 0.00764403238067378,
-      "shops": 81,
-      "tier": "low_major",
-      "ungraded": 20
-    },
-    {
-      "beat_close": 0.6296296296296297,
-      "games": 44,
-      "graded": 54,
-      "high": 0.36628204229994105,
-      "low": -0.09245862580310255,
-      "mean": 0.13691170824841925,
-      "shops": 73,
-      "tier": "unplaced",
-      "ungraded": 19
-    }
-  ],
-  "correction_factor": 1.8900513765805054,
-  "current": [
-    {
-      "american": 120,
-      "away_team": "West Virginia Mountaineers",
-      "book": "hardrockbet",
-      "books": 18,
-      "commence": "2026-12-09T23:00:00+00:00",
-      "edge": 0.0227,
-      "event_id": "499bd3db45602bb13785b2bcefc51deb",
-      "fair_american": 115,
-      "game": "West Virginia Mountaineers at Pittsburgh Panthers",
-      "home_team": "Pittsburgh Panthers",
+      "american": 150,
+      "away_team": "UMass Lowell River Hawks",
+      "book": "betparx",
+      "books": 17,
+      "commence": "2026-12-09T16:00:00+00:00",
+      "edge": 0.049,
+      "event_id": "2e987172d5fe1b06b64ba89bdbb4cff2",
+      "fair_american": 138,
+      "game": "UMass Lowell River Hawks at Sacred Heart Pioneers",
+      "home_team": "Sacred Heart Pioneers",
       "line": null,
       "market": "moneyline",
       "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-09T04:06:58+00:00",
-  "looks": 236,
+  "as_of": "2026-12-09T13:49+00:00",
+  "captures": 540,
+  "cells": [
+    {
+      "beat_close": 0.6301369863013698,
+      "games": 61,
+      "graded": 73,
+      "high": 0.2370764367792634,
+      "low": -0.07460335587126879,
+      "mean": 0.08123654045399731,
+      "shops": 113,
+      "tier": "high_major",
+      "ungraded": 40
+    },
+    {
+      "beat_close": 0.64,
+      "games": 109,
+      "graded": 125,
+      "high": 0.12727825581848806,
+      "low": -0.03529332819540923,
+      "mean": 0.045992463811539416,
+      "shops": 182,
+      "tier": "mid_major",
+      "ungraded": 57
+    },
+    {
+      "beat_close": 0.6666666666666666,
+      "games": 63,
+      "graded": 72,
+      "high": 0.032253140889426116,
+      "low": -0.013785000815436668,
+      "mean": 0.009234070036994724,
+      "shops": 94,
+      "tier": "low_major",
+      "ungraded": 22
+    },
+    {
+      "beat_close": 0.6842105263157895,
+      "games": 16,
+      "graded": 19,
+      "high": null,
+      "low": null,
+      "mean": 0.016841108976003112,
+      "shops": 26,
+      "tier": "unplaced",
+      "ungraded": 7
+    }
+  ],
+  "correction_factor": 1.89645672898604,
+  "current": [
+    {
+      "american": 150,
+      "away_team": "UMass Lowell River Hawks",
+      "book": "betparx",
+      "books": 17,
+      "commence": "2026-12-09T16:00:00+00:00",
+      "edge": 0.049,
+      "event_id": "2e987172d5fe1b06b64ba89bdbb4cff2",
+      "fair_american": 138,
+      "game": "UMass Lowell River Hawks at Sacred Heart Pioneers",
+      "home_team": "Sacred Heart Pioneers",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    },
+    {
+      "american": 100,
+      "away_team": "NJIT Highlanders",
+      "book": "espnbet",
+      "books": 16,
+      "commence": "2026-12-10T00:00:17+00:00",
+      "edge": 0.0232,
+      "event_id": "ca778b6c6660978323a776a226c9a0f5",
+      "fair_american": -105,
+      "game": "NJIT Highlanders at New Haven Chargers",
+      "home_team": "New Haven Chargers",
+      "line": -2.5,
+      "market": "spread",
+      "selection": "home"
+    },
+    {
+      "american": -130,
+      "away_team": "NJIT Highlanders",
+      "book": "espnbet",
+      "books": 16,
+      "commence": "2026-12-10T00:00:17+00:00",
+      "edge": 0.0217,
+      "event_id": "ca778b6c6660978323a776a226c9a0f5",
+      "fair_american": -137,
+      "game": "NJIT Highlanders at New Haven Chargers",
+      "home_team": "New Haven Chargers",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    }
+  ],
+  "latest_capture": "2026-12-09T13:42:05+00:00",
+  "looks": 248,
   "min_books": 3,
   "shop_edge": 0.02
 }
