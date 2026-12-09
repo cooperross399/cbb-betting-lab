@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-09T22:48+00:00",
-  "captures": 543,
+  "as_of": "2026-12-09T23:29+00:00",
+  "captures": 544,
   "cells": [
     {
       "beat_close": 0.6301369863013698,
@@ -38,36 +38,20 @@
       "ungraded": 22
     },
     {
-      "beat_close": 0.6842105263157895,
-      "games": 16,
-      "graded": 19,
+      "beat_close": 0.65,
+      "games": 17,
+      "graded": 20,
       "high": null,
       "low": null,
-      "mean": 0.016841108976003112,
-      "shops": 27,
+      "mean": 0.011243768594885056,
+      "shops": 28,
       "tier": "unplaced",
       "ungraded": 8
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [
-    {
-      "american": -105,
-      "away_team": "NJIT Highlanders",
-      "book": "espnbet",
-      "books": 11,
-      "commence": "2026-12-10T00:00:17+00:00",
-      "edge": 0.0208,
-      "event_id": "ca778b6c6660978323a776a226c9a0f5",
-      "fair_american": -110,
-      "game": "NJIT Highlanders at New Haven Chargers",
-      "home_team": "New Haven Chargers",
-      "line": 1.5,
-      "market": "spread",
-      "selection": "home"
-    }
-  ],
-  "latest_capture": "2026-12-09T22:42:06+00:00",
+  "current": [],
+  "latest_capture": "2026-12-09T23:25:33+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
