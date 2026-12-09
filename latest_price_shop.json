@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-09T01:23+00:00",
-  "captures": 534,
+  "as_of": "2026-12-09T01:54+00:00",
+  "captures": 535,
   "cells": [
     {
       "beat_close": 0.6440677966101694,
@@ -50,24 +50,8 @@
     }
   ],
   "correction_factor": 1.8900513765805054,
-  "current": [
-    {
-      "american": 100,
-      "away_team": "Loyola Marymount Lions",
-      "book": "hardrockbet",
-      "books": 13,
-      "commence": "2026-12-10T03:00:00+00:00",
-      "edge": 0.0208,
-      "event_id": "2fc127dcbfcf4166d38e3de79a27e540",
-      "fair_american": -104,
-      "game": "Loyola Marymount Lions at Nevada Wolf Pack",
-      "home_team": "Nevada Wolf Pack",
-      "line": 13.5,
-      "market": "spread",
-      "selection": "away"
-    }
-  ],
-  "latest_capture": "2026-12-09T01:17:29+00:00",
+  "current": [],
+  "latest_capture": "2026-12-09T01:50:31+00:00",
   "looks": 236,
   "min_books": 3,
   "shop_edge": 0.02
