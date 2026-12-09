@@ -6,18 +6,18 @@
 
 | Tier | Games | Margin miss (avg) | Margin bias | Total miss (avg) | Total bias | Winner called |
 |:---|---:|---:|---:|---:|---:|---:|
-| high-major | 5 | 12.7 | -12.7 | 9.7 | -1.4 | 80.0% |
-| mid-major | 11 | 14.9 | +3.4 | 14.1 | +0.1 | 72.7% |
-| low-major | 40 | 8.0 | +1.7 | 12.9 | -4.3 | 90.0% |
+| high-major | 5 | 8.4 | -8.4 | 11.7 | -0.7 | 80.0% |
+| mid-major | 11 | 15.4 | +5.4 | 13.8 | -0.1 | 63.6% |
+| low-major | 40 | 8.6 | +4.0 | 12.9 | -4.2 | 87.5% |
 
 Per tier, never pooled. These are forecast-accuracy figures on free data: they say how close the projections were, not whether any bet had an edge. Bets are graded on the Record tab and in the forward ledger.
 
 **Biggest misses:**
-- UTSA at SMU: projected +20.5 (home), finished +57; total 161.0 projected, 149 scored.
-- Nebraska at Penn State: projected -0.5 (home), finished -29; total 153.6 projected, 167 scored.
-- Grace (CA) at San Francisco: projected +33.2 (home), finished +61; total 138.6 projected, 161 scored.
-- Binghamton at Delaware State: projected -5.2 (home), finished +17; total 134.9 projected, 131 scored.
-- Hofstra at Columbia: projected +10.9 (home), finished -10; total 133.7 projected, 128 scored.
+- UTSA at SMU: projected +17.7 (home), finished +57; total 158.5 projected, 149 scored.
+- Grace (CA) at San Francisco: projected +31.8 (home), finished +61; total 138.6 projected, 161 scored.
+- North Dakota State at Idaho: projected +1.8 (home), finished +25; total 152.4 projected, 161 scored.
+- Nebraska at Penn State: projected -5.8 (home), finished -29; total 152.2 projected, 167 scored.
+- Binghamton at Delaware State: projected -2.9 (home), finished +17; total 135.6 projected, 131 scored.
 
 ## What the ratings took from it
 
@@ -58,8 +58,8 @@ Median share of each rating still carried by the preseason prior: offence 19% â†
 ## The other two learners
 
 - Trust in the model against the price, per tier (0 is the market, 1 is the model as it stands): high-major 0.016 (seed 0.046, 168,954 settled forward row(s), 82,536 closing-line row(s)); low-major 0.093 (seed 0.011, 88,958 settled forward row(s), 44,382 closing-line row(s)); mid-major 0.008 (seed 0.032, 190,694 settled forward row(s), 94,790 closing-line row(s)). Every wager's probability is pulled to market + trust x (model - market) before the edge bar; a wager with no two-sided price carries no trusted opinion.
-- Layer audit (2026-12-09): on the card: Home court, Rest, Who is missing, Second opinion, Close-game luck, KenPom's projection, Spread bias against the market.
-- Switched from the declared card: Last five games, Close-game luck, KenPom's projection.
+- Layer audit (2026-12-09): on the card: Home court, Last five games, Rest, Who is missing, Second opinion, Ratings from the betting lines, KenPom's projection.
+- Switched from the declared card: nothing.
 
 ## The season so far
 
@@ -78,4 +78,4 @@ Median share of each rating still carried by the preseason prior: offence 19% â†
 | 2026-12-05 | 120 | 10.56 | 12.20 | 70.0% | 20% |
 | 2026-12-06 | 41 | 11.35 | 12.99 | 70.7% | 19% |
 | 2026-12-07 | 20 | 10.19 | 17.22 | 90.0% | 19% |
-| 2026-12-08 | 56 | 9.76 | 12.88 | 85.7% | 18% |
+| 2026-12-08 | 56 | 9.89 | 12.95 | 82.1% | 18% |

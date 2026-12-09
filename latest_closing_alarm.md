@@ -1,6 +1,6 @@
 # CBB closing-line alarm
 
-As of 2026-12-09. Whether the model's leans (frozen full-game team rows with an edge of at least 2%) beat the closing line, per tier and main market, from the settled forward ledger and the line-movement captures (558 capture(s) read). Intervals are clustered by game and corrected across 236 cumulative hypotheses (x1.8901). Closing-line value is not a return, and a lean that beat the close can still lose.
+As of 2026-12-09. Whether the model's leans (frozen full-game team rows with an edge of at least 2%) beat the closing line, per tier and main market, from the settled forward ledger and the line-movement captures (560 capture(s) read). Intervals are clustered by game and corrected across 251 cumulative hypotheses (x1.8980). Closing-line value is not a return, and a lean that beat the close can still lose.
 
 **Alarm: high_major / alternate_spread, high_major / alternate_total_points, high_major / team_total, mid_major / alternate_spread, mid_major / alternate_total_points, mid_major / team_total, low_major / alternate_spread, low_major / alternate_total_points, low_major / team_total.** The corrected interval of closing-line value lies entirely below zero over enough leans and games. Each is a candidate for withdrawal from the allowlist; this report withdraws nothing, and the closing-line gate takes the cell off the card while the alarm holds.
 
@@ -8,8 +8,8 @@ As of 2026-12-09. Whether the model's leans (frozen full-game team rows with an 
 |:---|:---|---:|---:|---:|:---|---:|:---|
 | high-major | moneyline | 337 | 337 | -0.2% | -0.8% to +0.4% | 59% | 184 / 91 / 64 |
 | high-major | spread | 1,220 | 536 | +0.03 | -0.25 to +0.31 | 41% | 478 / 408 / 334 |
-| high-major | total_points | 1,162 | 476 | -0.22 | -0.54 to +0.10 | 36% | 523 / 365 / 274 |
-| high-major | alternate_spread | 13,192 | 558 | -2.0% | -2.8% to -1.3% | 35% | 0 / 0 / 13,192 |
+| high-major | total_points | 1,162 | 476 | -0.22 | -0.54 to +0.11 | 36% | 523 / 365 / 274 |
+| high-major | alternate_spread | 13,192 | 558 | -2.0% | -2.8% to -1.2% | 35% | 0 / 0 / 13,192 |
 | high-major | alternate_total_points | 11,371 | 496 | -2.8% | -3.4% to -2.1% | 19% | 0 / 0 / 11,371 |
 | high-major | team_total | 1,996 | 553 | -3.0% | -3.6% to -2.3% | 21% | 0 / 0 / 1,996 |
 | mid-major | moneyline | 505 | 504 | -0.1% | -0.5% to +0.4% | 51% | 230 / 152 / 123 |
