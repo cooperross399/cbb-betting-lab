@@ -1,73 +1,57 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-10T08:20+00:00",
-  "captures": 556,
+  "as_of": "2026-12-10T13:49+00:00",
+  "captures": 557,
   "cells": [
     {
-      "beat_close": 0.6301369863013698,
-      "games": 61,
-      "graded": 73,
-      "high": 0.2372038071010475,
-      "low": -0.07473072619305288,
-      "mean": 0.08123654045399731,
-      "shops": 113,
+      "beat_close": 0.6172839506172839,
+      "games": 68,
+      "graded": 81,
+      "high": 0.21440549072216109,
+      "low": -0.06750980182738081,
+      "mean": 0.07344784444739014,
+      "shops": 122,
       "tier": "high_major",
-      "ungraded": 40
+      "ungraded": 41
     },
     {
-      "beat_close": 0.64,
-      "games": 109,
-      "graded": 125,
-      "high": 0.1273446919348391,
-      "low": -0.03535976431176027,
-      "mean": 0.045992463811539416,
-      "shops": 182,
+      "beat_close": 0.6384615384615384,
+      "games": 113,
+      "graded": 130,
+      "high": 0.12385580052431994,
+      "low": -0.03259199664975539,
+      "mean": 0.045631901937282275,
+      "shops": 195,
       "tier": "mid_major",
-      "ungraded": 57
+      "ungraded": 65
     },
     {
-      "beat_close": 0.6666666666666666,
-      "games": 63,
-      "graded": 72,
-      "high": 0.03227195472677317,
-      "low": -0.01380381465278372,
-      "mean": 0.009234070036994724,
-      "shops": 94,
+      "beat_close": 0.6578947368421053,
+      "games": 67,
+      "graded": 76,
+      "high": 0.030101090791204106,
+      "low": -0.01609474957043793,
+      "mean": 0.007003170610383089,
+      "shops": 101,
       "tier": "low_major",
-      "ungraded": 22
+      "ungraded": 25
     },
     {
-      "beat_close": 0.5909090909090909,
-      "games": 19,
-      "graded": 22,
+      "beat_close": 0.8,
+      "games": 4,
+      "graded": 5,
       "high": null,
       "low": null,
-      "mean": 0.005349767467941186,
-      "shops": 36,
+      "mean": 0.009641947613628554,
+      "shops": 7,
       "tier": "unplaced",
-      "ungraded": 14
+      "ungraded": 2
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [
-    {
-      "american": -110,
-      "away_team": "William & Mary Tribe",
-      "book": "betmgm",
-      "books": 7,
-      "commence": "2026-12-11T00:00:00+00:00",
-      "edge": 0.0206,
-      "event_id": "6cfc245aadc665d8bde91bb99f490f98",
-      "fair_american": -115,
-      "game": "William & Mary Tribe at Delaware Blue Hens",
-      "home_team": "Delaware Blue Hens",
-      "line": -1.5,
-      "market": "spread",
-      "selection": "away"
-    }
-  ],
-  "latest_capture": "2026-12-10T08:16:48+00:00",
+  "current": [],
+  "latest_capture": "2026-12-10T13:45:46+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
