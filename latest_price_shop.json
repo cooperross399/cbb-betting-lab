@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-10T02:45+00:00",
-  "captures": 548,
+  "as_of": "2026-12-10T03:02+00:00",
+  "captures": 549,
   "cells": [
     {
       "beat_close": 0.6301369863013698,
@@ -38,13 +38,13 @@
       "ungraded": 22
     },
     {
-      "beat_close": 0.6190476190476191,
-      "games": 18,
-      "graded": 21,
+      "beat_close": 0.5909090909090909,
+      "games": 19,
+      "graded": 22,
       "high": null,
       "low": null,
-      "mean": 0.005604518299747919,
-      "shops": 35,
+      "mean": 0.005349767467941186,
+      "shops": 36,
       "tier": "unplaced",
       "ungraded": 14
     }
@@ -53,13 +53,28 @@
   "current": [
     {
       "american": 100,
+      "away_team": "Lamar Cardinals",
+      "book": "fanatics",
+      "books": 3,
+      "commence": "2026-12-10T21:00:00+00:00",
+      "edge": 0.0232,
+      "event_id": "595998e94b70feb115f143269af797b3",
+      "fair_american": -105,
+      "game": "Lamar Cardinals at Portland Pilots",
+      "home_team": "Portland Pilots",
+      "line": 161.0,
+      "market": "total_points",
+      "selection": "over"
+    },
+    {
+      "american": 100,
       "away_team": "William & Mary Tribe",
       "book": "hardrockbet",
-      "books": 13,
+      "books": 14,
       "commence": "2026-12-11T00:00:00+00:00",
-      "edge": 0.0232,
+      "edge": 0.0298,
       "event_id": "6cfc245aadc665d8bde91bb99f490f98",
-      "fair_american": -105,
+      "fair_american": -106,
       "game": "William & Mary Tribe at Delaware Blue Hens",
       "home_team": "Delaware Blue Hens",
       "line": null,
@@ -67,7 +82,7 @@
       "selection": "away"
     }
   ],
-  "latest_capture": "2026-12-10T02:41:29+00:00",
+  "latest_capture": "2026-12-10T02:59:17+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
