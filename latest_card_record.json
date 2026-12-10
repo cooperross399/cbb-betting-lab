@@ -1,16 +1,17 @@
 {
- "as_of": "2026-12-09",
- "picks": 572,
+ "as_of": "2026-12-10",
+ "picks": 574,
  "comments_read": 1,
  "outcomes": {
-  "lost": 345,
-  "pending": 7,
-  "won": 220
+  "lost": 346,
+  "pending": 2,
+  "unsettleable": 1,
+  "won": 225
  },
  "clv": {
-  "picks": 327,
-  "mean": -0.001,
-  "beatClosePct": 50.8
+  "picks": 329,
+  "mean": -0.0012,
+  "beatClosePct": 50.5
  },
  "rows": [
   {
@@ -10392,7 +10393,7 @@
    "model": 0.3765987782686826,
    "edge": 0.06028104609053386,
    "tier": "high_major",
-   "outcome": "pending",
+   "outcome": "unsettleable",
    "result": null,
    "closeProbability": 0.2854,
    "clv": -0.1146
@@ -12482,10 +12483,10 @@
    "model": 0.630186126402822,
    "edge": 0.023072409507484792,
    "tier": "low_major",
-   "outcome": "pending",
-   "result": null,
-   "closeProbability": 0.4134,
-   "clv": -0.0866
+   "outcome": "won",
+   "result": "win",
+   "closeProbability": 0.4256,
+   "clv": -0.0744
   },
   {
    "date": "2026-12-09",
@@ -12504,8 +12505,8 @@
    "model": 0.7889942172139324,
    "edge": 0.06041239170710688,
    "tier": "low_major",
-   "outcome": "pending",
-   "result": null,
+   "outcome": "won",
+   "result": "win",
    "closeProbability": 0.6753,
    "clv": -0.0122
   },
@@ -12526,8 +12527,8 @@
    "model": 0.6878285599190391,
    "edge": 0.06784902377973356,
    "tier": "high_major",
-   "outcome": "pending",
-   "result": null,
+   "outcome": "won",
+   "result": "win",
    "closeProbability": null,
    "clv": null
   },
@@ -12548,8 +12549,8 @@
    "model": 0.7683944016237255,
    "edge": 0.14440829009317224,
    "tier": "mid_major",
-   "outcome": "pending",
-   "result": null,
+   "outcome": "won",
+   "result": "win",
    "closeProbability": null,
    "clv": null
   },
@@ -12570,8 +12571,8 @@
    "model": 0.42631687380314504,
    "edge": 0.02649149358050007,
    "tier": "low_major",
-   "outcome": "pending",
-   "result": null,
+   "outcome": "won",
+   "result": "win",
    "closeProbability": null,
    "clv": null
   },
@@ -12592,6 +12593,50 @@
    "model": 0.7558285064681433,
    "edge": 0.2193324260806111,
    "tier": "high_major",
+   "outcome": "lost",
+   "result": "loss",
+   "closeProbability": null,
+   "clv": null
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "morning",
+   "eventId": "53f18257c0219e8f468a6aff140e1151",
+   "home": "Fordham Rams",
+   "away": "Bryant Bulldogs",
+   "market": "alternate_spread",
+   "segment": "game",
+   "category": "ATS",
+   "selection": "away",
+   "line": 6.5,
+   "price": 270.0,
+   "betDownTo": 270.0,
+   "book": "fanduel",
+   "model": 0.25237315599687404,
+   "edge": 0.07208824066731556,
+   "tier": "mid_major",
+   "outcome": "pending",
+   "result": null,
+   "closeProbability": 0.2927,
+   "clv": 0.0225
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "morning",
+   "eventId": "074fd7650b4925f14ffd91fff3591d8a",
+   "home": "McNeese Cowboys",
+   "away": "Southern Miss Golden Eagles",
+   "market": "total_points_h1",
+   "segment": "h1",
+   "category": "Totals",
+   "selection": "over",
+   "line": 72.5,
+   "price": 115.0,
+   "betDownTo": 106.0,
+   "book": "bovada",
+   "model": 0.5023233701413972,
+   "edge": 0.09862833962360074,
+   "tier": "mid_major",
    "outcome": "pending",
    "result": null,
    "closeProbability": null,
