@@ -1,8 +1,24 @@
 {
   "alert_edge": 0.03,
-  "alerts": [],
-  "as_of": "2026-12-10T13:49+00:00",
-  "captures": 557,
+  "alerts": [
+    {
+      "american": 330,
+      "away_team": "Air Force Falcons",
+      "book": "betanysports",
+      "books": 20,
+      "commence": "2026-12-11T01:00:00+00:00",
+      "edge": 0.0507,
+      "event_id": "16b1acc06d3c7493818831bfb6267448",
+      "fair_american": 309,
+      "game": "Air Force Falcons at Austin Peay Governors",
+      "home_team": "Austin Peay Governors",
+      "line": null,
+      "market": "moneyline",
+      "selection": "away"
+    }
+  ],
+  "as_of": "2026-12-10T17:46+00:00",
+  "captures": 558,
   "cells": [
     {
       "beat_close": 0.6172839506172839,
@@ -50,8 +66,24 @@
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [],
-  "latest_capture": "2026-12-10T13:45:46+00:00",
+  "current": [
+    {
+      "american": 330,
+      "away_team": "Air Force Falcons",
+      "book": "betanysports",
+      "books": 20,
+      "commence": "2026-12-11T01:00:00+00:00",
+      "edge": 0.0507,
+      "event_id": "16b1acc06d3c7493818831bfb6267448",
+      "fair_american": 309,
+      "game": "Air Force Falcons at Austin Peay Governors",
+      "home_team": "Austin Peay Governors",
+      "line": null,
+      "market": "moneyline",
+      "selection": "away"
+    }
+  ],
+  "latest_capture": "2026-12-10T17:41:54+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
