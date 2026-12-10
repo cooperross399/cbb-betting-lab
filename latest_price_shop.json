@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-10T05:05+00:00",
-  "captures": 551,
+  "as_of": "2026-12-10T05:44+00:00",
+  "captures": 552,
   "cells": [
     {
       "beat_close": 0.6301369863013698,
@@ -50,8 +50,24 @@
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [],
-  "latest_capture": "2026-12-10T05:00:37+00:00",
+  "current": [
+    {
+      "american": 105,
+      "away_team": "Lamar Cardinals",
+      "book": "bovada",
+      "books": 13,
+      "commence": "2026-12-10T21:00:00+00:00",
+      "edge": 0.0202,
+      "event_id": "595998e94b70feb115f143269af797b3",
+      "fair_american": 101,
+      "game": "Lamar Cardinals at Portland Pilots",
+      "home_team": "Portland Pilots",
+      "line": null,
+      "market": "moneyline",
+      "selection": "away"
+    }
+  ],
+  "latest_capture": "2026-12-10T05:41:08+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
