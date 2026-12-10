@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-10T01:38+00:00",
-  "captures": 547,
+  "as_of": "2026-12-10T02:45+00:00",
+  "captures": 548,
   "cells": [
     {
       "beat_close": 0.6301369863013698,
@@ -54,8 +54,8 @@
     {
       "american": 100,
       "away_team": "William & Mary Tribe",
-      "book": "circasports",
-      "books": 14,
+      "book": "hardrockbet",
+      "books": 13,
       "commence": "2026-12-11T00:00:00+00:00",
       "edge": 0.0232,
       "event_id": "6cfc245aadc665d8bde91bb99f490f98",
@@ -64,10 +64,10 @@
       "home_team": "Delaware Blue Hens",
       "line": null,
       "market": "moneyline",
-      "selection": "home"
+      "selection": "away"
     }
   ],
-  "latest_capture": "2026-12-10T01:32:01+00:00",
+  "latest_capture": "2026-12-10T02:41:29+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
