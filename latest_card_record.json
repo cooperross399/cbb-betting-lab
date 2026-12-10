@@ -12617,8 +12617,8 @@
    "tier": "mid_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.2927,
-   "clv": 0.0225
+   "closeProbability": 0.2773,
+   "clv": 0.007
   },
   {
    "date": "2026-12-10",
