@@ -1,24 +1,8 @@
 {
   "alert_edge": 0.03,
-  "alerts": [
-    {
-      "american": 330,
-      "away_team": "Air Force Falcons",
-      "book": "betanysports",
-      "books": 20,
-      "commence": "2026-12-11T01:00:00+00:00",
-      "edge": 0.0507,
-      "event_id": "16b1acc06d3c7493818831bfb6267448",
-      "fair_american": 309,
-      "game": "Air Force Falcons at Austin Peay Governors",
-      "home_team": "Austin Peay Governors",
-      "line": null,
-      "market": "moneyline",
-      "selection": "away"
-    }
-  ],
-  "as_of": "2026-12-10T17:46+00:00",
-  "captures": 558,
+  "alerts": [],
+  "as_of": "2026-12-10T22:46+00:00",
+  "captures": 559,
   "cells": [
     {
       "beat_close": 0.6172839506172839,
@@ -54,36 +38,36 @@
       "ungraded": 25
     },
     {
-      "beat_close": 0.8,
-      "games": 4,
-      "graded": 5,
+      "beat_close": 0.8333333333333334,
+      "games": 5,
+      "graded": 6,
       "high": null,
       "low": null,
-      "mean": 0.009641947613628554,
-      "shops": 7,
+      "mean": 0.020138213779916498,
+      "shops": 9,
       "tier": "unplaced",
-      "ungraded": 2
+      "ungraded": 3
     }
   ],
   "correction_factor": 1.8980067319667684,
   "current": [
     {
-      "american": 330,
-      "away_team": "Air Force Falcons",
+      "american": 105,
+      "away_team": "CSU Fullerton Titans",
       "book": "betanysports",
       "books": 20,
-      "commence": "2026-12-11T01:00:00+00:00",
-      "edge": 0.0507,
-      "event_id": "16b1acc06d3c7493818831bfb6267448",
-      "fair_american": 309,
-      "game": "Air Force Falcons at Austin Peay Governors",
-      "home_team": "Austin Peay Governors",
+      "commence": "2026-12-11T02:00:00+00:00",
+      "edge": 0.0298,
+      "event_id": "a528f019105cba71fb6a67d56709ce62",
+      "fair_american": -101,
+      "game": "CSU Fullerton Titans at Idaho State Bengals",
+      "home_team": "Idaho State Bengals",
       "line": null,
       "market": "moneyline",
-      "selection": "away"
+      "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-10T17:41:54+00:00",
+  "latest_capture": "2026-12-10T22:41:47+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
