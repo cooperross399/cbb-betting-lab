@@ -70,7 +70,7 @@ DIVISION_ONE_GROUP = "50"
 ESPN_CDN = "a.espncdn.com"
 COMMONS = "https://commons.wikimedia.org/w/api.php"
 COMMONS_USER_AGENT = (
-    "maverickhightower-logo-fetch/1.0 "
+    "hightowermodels-logo-fetch/1.0 "
     "(+https://github.com/cooperross399/cbb-betting-lab; contact via the repository's issues) python-urllib"
 )
 
