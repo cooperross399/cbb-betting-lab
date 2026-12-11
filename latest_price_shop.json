@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-11T22:47+00:00",
-  "captures": 575,
+  "as_of": "2026-12-11T23:35+00:00",
+  "captures": 576,
   "cells": [
     {
       "beat_close": 0.6172839506172839,
@@ -52,22 +52,22 @@
   "correction_factor": 1.8980067319667684,
   "current": [
     {
-      "american": 105,
-      "away_team": "Army Knights",
-      "book": "hardrockbet",
-      "books": 18,
-      "commence": "2026-12-12T00:00:00+00:00",
-      "edge": 0.0228,
-      "event_id": "e1091f31d4ae8e1e43076ded5e7eba25",
-      "fair_american": 100,
-      "game": "Army Knights at Columbia Lions",
-      "home_team": "Columbia Lions",
-      "line": 10.5,
+      "american": -105,
+      "away_team": "Minnesota Golden Gophers",
+      "book": "espnbet",
+      "books": 7,
+      "commence": "2026-12-12T18:30:00+00:00",
+      "edge": 0.0215,
+      "event_id": "b2ce605538a0bdeeb3fee5ca8640174a",
+      "fair_american": -110,
+      "game": "Minnesota Golden Gophers at SMU Mustangs",
+      "home_team": "SMU Mustangs",
+      "line": -1.5,
       "market": "spread",
       "selection": "away"
     }
   ],
-  "latest_capture": "2026-12-11T22:41:56+00:00",
+  "latest_capture": "2026-12-11T23:30:40+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
