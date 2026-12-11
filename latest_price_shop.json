@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-11T05:56+00:00",
-  "captures": 565,
+  "as_of": "2026-12-11T06:39+00:00",
+  "captures": 566,
   "cells": [
     {
       "beat_close": 0.6172839506172839,
@@ -50,8 +50,24 @@
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [],
-  "latest_capture": "2026-12-11T05:51:38+00:00",
+  "current": [
+    {
+      "american": 110,
+      "away_team": "South Carolina St Bulldogs",
+      "book": "hardrockbet",
+      "books": 11,
+      "commence": "2026-12-12T00:00:00+00:00",
+      "edge": 0.0256,
+      "event_id": "d5ac1b0d08861581572acb32e34e2068",
+      "fair_american": 105,
+      "game": "South Carolina St Bulldogs at Northern Kentucky Norse",
+      "home_team": "Northern Kentucky Norse",
+      "line": -9.5,
+      "market": "spread",
+      "selection": "home"
+    }
+  ],
+  "latest_capture": "2026-12-11T06:34:30+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
