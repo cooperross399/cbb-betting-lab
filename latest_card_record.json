@@ -1,9 +1,10 @@
 {
  "as_of": "2026-12-11",
- "picks": 574,
+ "picks": 575,
  "comments_read": 1,
  "outcomes": {
   "lost": 347,
+  "pending": 1,
   "unsettleable": 1,
   "won": 226
  },
@@ -12640,6 +12641,28 @@
    "result": "win",
    "closeProbability": null,
    "clv": null
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "morning",
+   "eventId": "b7cefeac1ab4006e71d0204c1b0a43f7",
+   "home": "Western Illinois Leathernecks",
+   "away": "Tennessee St Tigers",
+   "market": "alternate_spread",
+   "segment": "game",
+   "category": "ATS",
+   "selection": "home",
+   "line": 8.5,
+   "price": 165.0,
+   "betDownTo": 165.0,
+   "book": "fanduel",
+   "model": 0.4724447497860346,
+   "edge": 0.05281862022100614,
+   "tier": "low_major",
+   "outcome": "pending",
+   "result": null,
+   "closeProbability": 0.3581,
+   "clv": -0.0193
   }
  ],
  "notes": [

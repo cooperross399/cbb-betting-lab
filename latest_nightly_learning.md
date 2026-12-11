@@ -21,9 +21,39 @@ Per tier, never pooled. These are forecast-accuracy figures on free data: they s
 
 ## What the ratings took from it
 
-Refitted on 1,614 game(s) this season, through 2026-12-09 (was 1,614, through 2026-12-09). 0 team(s) moved by 0.05 points per 100 or more.
+Refitted on 1,629 game(s) this season, through 2026-12-10 (was 1,614, through 2026-12-09). 111 team(s) moved by 0.05 points per 100 or more.
 
 Median share of each rating still carried by the preseason prior: offence 18% → 18%, defence 33% → 33%, tempo 17% → 17%. This falls as the season's results take over.
+
+**Biggest risers** (net rating, points per 100 on a neutral floor):
+
+| Team | Tier | Before | After | Change |
+|:---|:---|---:|---:|---:|
+| Cal State Fullerton | low-major | +2.71 | +5.24 | +2.52 |
+| Iowa State | high-major | +23.42 | +25.20 | +1.78 |
+| Rice | mid-major | -0.00 | +1.70 | +1.71 |
+| Illinois State | mid-major | +8.23 | +9.81 | +1.58 |
+| Delaware | mid-major | -1.96 | -0.46 | +1.50 |
+| Vermont | low-major | -8.81 | -7.33 | +1.48 |
+| Loyola Chicago | mid-major | +3.31 | +4.20 | +0.89 |
+| Portland | mid-major | -0.75 | -0.11 | +0.63 |
+| Fordham | mid-major | +3.01 | +3.37 | +0.36 |
+| SE Louisiana | low-major | -9.32 | -9.00 | +0.32 |
+
+**Biggest fallers** (net rating, points per 100 on a neutral floor):
+
+| Team | Tier | Before | After | Change |
+|:---|:---|---:|---:|---:|
+| Idaho State | low-major | -6.14 | -8.74 | -2.61 |
+| Iowa | high-major | +27.40 | +25.53 | -1.87 |
+| Nicholls | low-major | -12.26 | -13.80 | -1.55 |
+| William & Mary | mid-major | +2.08 | +0.73 | -1.35 |
+| Merrimack | low-major | -2.76 | -4.05 | -1.29 |
+| Long Beach State | low-major | -4.47 | -5.52 | -1.06 |
+| Howard | low-major | -0.27 | -1.16 | -0.90 |
+| Lamar | low-major | +2.12 | +1.59 | -0.53 |
+| California | high-major | +14.37 | +14.05 | -0.32 |
+| Austin Peay | low-major | -3.67 | -3.94 | -0.27 |
 
 ## The other two learners
 
