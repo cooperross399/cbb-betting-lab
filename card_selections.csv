@@ -574,3 +574,4 @@ slate_date,card_slot,event_id,commence_time,home_team,away_team,market,segment,p
 2026-12-10,morning,074fd7650b4925f14ffd91fff3591d8a,2026-12-11T00:30:00Z,McNeese Cowboys,Southern Miss Golden Eagles,total_points_h1,h1,,over,72.5,115.0,106.0,bovada,0.5023233701413972,0.09862833962360074,mid_major,state
 2026-12-10,morning,53f18257c0219e8f468a6aff140e1151,2026-12-11T00:00:00Z,Fordham Rams,Bryant Bulldogs,alternate_spread,game,,away,6.5,270.0,270.0,fanduel,0.25237315599687404,0.07208824066731556,mid_major,state
 2026-12-11,morning,b7cefeac1ab4006e71d0204c1b0a43f7,2026-12-12T00:00:00Z,Western Illinois Leathernecks,Tennessee St Tigers,alternate_spread,game,,home,8.5,165.0,165.0,fanduel,0.4724447497860346,0.05281862022100614,low_major,state
+2026-12-11,evening,b464ae57f9535d0f7ebd67c98340d571,2026-12-12T03:00:00Z,UC Irvine Anteaters,Northern Iowa Panthers,alternate_spread,game,,away,3.5,360.0,356.0,fanduel,0.23122982173115264,0.0795187016580372,mid_major,state

@@ -1,10 +1,10 @@
 {
  "as_of": "2026-12-11",
- "picks": 575,
+ "picks": 576,
  "comments_read": 1,
  "outcomes": {
   "lost": 347,
-  "pending": 1,
+  "pending": 2,
   "unsettleable": 1,
   "won": 226
  },
@@ -12661,8 +12661,30 @@
    "tier": "low_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.3581,
-   "clv": -0.0193
+   "closeProbability": 0.3925,
+   "clv": 0.0152
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "evening",
+   "eventId": "b464ae57f9535d0f7ebd67c98340d571",
+   "home": "UC Irvine Anteaters",
+   "away": "Northern Iowa Panthers",
+   "market": "alternate_spread",
+   "segment": "game",
+   "category": "ATS",
+   "selection": "away",
+   "line": 3.5,
+   "price": 360.0,
+   "betDownTo": 356.0,
+   "book": "fanduel",
+   "model": 0.23122982173115264,
+   "edge": 0.0795187016580372,
+   "tier": "mid_major",
+   "outcome": "pending",
+   "result": null,
+   "closeProbability": 0.2335,
+   "clv": 0.0161
   }
  ],
  "notes": [
