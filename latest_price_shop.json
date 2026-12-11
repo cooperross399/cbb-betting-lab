@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-11T01:33+00:00",
-  "captures": 561,
+  "as_of": "2026-12-11T02:44+00:00",
+  "captures": 562,
   "cells": [
     {
       "beat_close": 0.6172839506172839,
@@ -38,51 +38,20 @@
       "ungraded": 25
     },
     {
-      "beat_close": 0.7,
-      "games": 7,
-      "graded": 10,
+      "beat_close": 0.7272727272727273,
+      "games": 8,
+      "graded": 11,
       "high": null,
       "low": null,
-      "mean": 0.015260987550105642,
-      "shops": 13,
+      "mean": 0.015820874931305705,
+      "shops": 15,
       "tier": "unplaced",
-      "ungraded": 3
+      "ungraded": 4
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [
-    {
-      "american": -110,
-      "away_team": "CSU Fullerton Titans",
-      "book": "betanysports",
-      "books": 5,
-      "commence": "2026-12-11T02:00:00+00:00",
-      "edge": 0.0245,
-      "event_id": "a528f019105cba71fb6a67d56709ce62",
-      "fair_american": -116,
-      "game": "CSU Fullerton Titans at Idaho State Bengals",
-      "home_team": "Idaho State Bengals",
-      "line": 1.5,
-      "market": "spread",
-      "selection": "home"
-    },
-    {
-      "american": 105,
-      "away_team": "CSU Fullerton Titans",
-      "book": "betanysports",
-      "books": 16,
-      "commence": "2026-12-11T02:00:00+00:00",
-      "edge": 0.0214,
-      "event_id": "a528f019105cba71fb6a67d56709ce62",
-      "fair_american": 101,
-      "game": "CSU Fullerton Titans at Idaho State Bengals",
-      "home_team": "Idaho State Bengals",
-      "line": null,
-      "market": "moneyline",
-      "selection": "home"
-    }
-  ],
-  "latest_capture": "2026-12-11T01:30:42+00:00",
+  "current": [],
+  "latest_capture": "2026-12-11T02:39:19+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
