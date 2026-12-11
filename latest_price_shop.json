@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-11T09:46+00:00",
-  "captures": 572,
+  "as_of": "2026-12-11T13:52+00:00",
+  "captures": 573,
   "cells": [
     {
       "beat_close": 0.6172839506172839,
@@ -50,8 +50,24 @@
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [],
-  "latest_capture": "2026-12-11T09:42:50+00:00",
+  "current": [
+    {
+      "american": 105,
+      "away_team": "Wyoming Cowboys",
+      "book": "hardrockbet",
+      "books": 16,
+      "commence": "2026-12-12T01:00:00+00:00",
+      "edge": 0.025,
+      "event_id": "adf01c25c0ca7bdb5fbf0f78b54f5fe9",
+      "fair_american": -100,
+      "game": "Wyoming Cowboys at Colorado St Rams",
+      "home_team": "Colorado St Rams",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    }
+  ],
+  "latest_capture": "2026-12-11T13:47:45+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
