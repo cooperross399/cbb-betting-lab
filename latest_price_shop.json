@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-11T06:39+00:00",
-  "captures": 566,
+  "as_of": "2026-12-11T07:09+00:00",
+  "captures": 567,
   "cells": [
     {
       "beat_close": 0.6172839506172839,
@@ -67,7 +67,7 @@
       "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-11T06:34:30+00:00",
+  "latest_capture": "2026-12-11T07:06:10+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
