@@ -1,8 +1,24 @@
 {
   "alert_edge": 0.03,
-  "alerts": [],
-  "as_of": "2026-12-12T02:46+00:00",
-  "captures": 579,
+  "alerts": [
+    {
+      "american": -140,
+      "away_team": "Toledo Rockets",
+      "book": "williamhill_us",
+      "books": 16,
+      "commence": "2026-12-12T19:00:00+00:00",
+      "edge": 0.0343,
+      "event_id": "62044ddaf042fbb92d821ff42619e810",
+      "fair_american": -152,
+      "game": "Toledo Rockets at Western Michigan Broncos",
+      "home_team": "Western Michigan Broncos",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    }
+  ],
+  "as_of": "2026-12-12T03:23+00:00",
+  "captures": 580,
   "cells": [
     {
       "beat_close": 0.6172839506172839,
@@ -52,22 +68,37 @@
   "correction_factor": 1.8980067319667684,
   "current": [
     {
-      "american": 150,
-      "away_team": "Kansas Jayhawks",
-      "book": "betrivers",
-      "books": 17,
-      "commence": "2026-12-13T01:00:00+00:00",
-      "edge": 0.0283,
-      "event_id": "d64d91fa755cd70d0be7edd0c70a9376",
-      "fair_american": 143,
-      "game": "Kansas Jayhawks at UConn Huskies",
-      "home_team": "UConn Huskies",
+      "american": -140,
+      "away_team": "Toledo Rockets",
+      "book": "williamhill_us",
+      "books": 16,
+      "commence": "2026-12-12T19:00:00+00:00",
+      "edge": 0.0343,
+      "event_id": "62044ddaf042fbb92d821ff42619e810",
+      "fair_american": -152,
+      "game": "Toledo Rockets at Western Michigan Broncos",
+      "home_team": "Western Michigan Broncos",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    },
+    {
+      "american": -295,
+      "away_team": "UNC Wilmington Seahawks",
+      "book": "fanduel",
+      "books": 15,
+      "commence": "2026-12-12T22:00:00+00:00",
+      "edge": 0.0213,
+      "event_id": "89539d4f8230b49a0d09c259401435ca",
+      "fair_american": -321,
+      "game": "UNC Wilmington Seahawks at Georgia Southern Eagles",
+      "home_team": "Georgia Southern Eagles",
       "line": null,
       "market": "moneyline",
       "selection": "away"
     }
   ],
-  "latest_capture": "2026-12-12T02:41:43+00:00",
+  "latest_capture": "2026-12-12T03:18:04+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
