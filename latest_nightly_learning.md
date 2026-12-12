@@ -21,9 +21,39 @@ Per tier, never pooled. These are forecast-accuracy figures on free data: they s
 
 ## What the ratings took from it
 
-Refitted on 1,629 game(s) this season, through 2026-12-10 (was 1,629, through 2026-12-10). 0 team(s) moved by 0.05 points per 100 or more.
+Refitted on 1,640 game(s) this season, through 2026-12-11 (was 1,629, through 2026-12-10). 110 team(s) moved by 0.05 points per 100 or more.
 
-Median share of each rating still carried by the preseason prior: offence 18% → 18%, defence 32% → 32%, tempo 17% → 17%. This falls as the season's results take over.
+Median share of each rating still carried by the preseason prior: offence 18% → 18%, defence 33% → 32%, tempo 17% → 17%. This falls as the season's results take over.
+
+**Biggest risers** (net rating, points per 100 on a neutral floor):
+
+| Team | Tier | Before | After | Change |
+|:---|:---|---:|---:|---:|
+| Purdue | high-major | +21.24 | +23.46 | +2.23 |
+| Kansas State | high-major | +5.97 | +7.22 | +1.25 |
+| Oregon State | mid-major | +14.15 | +15.13 | +0.99 |
+| San Diego State | mid-major | +19.30 | +20.22 | +0.92 |
+| Denver | low-major | -4.23 | -3.37 | +0.87 |
+| Army | low-major | -16.86 | -16.01 | +0.86 |
+| NC State | high-major | +19.15 | +19.81 | +0.66 |
+| San Diego | mid-major | +5.39 | +5.97 | +0.58 |
+| UC Irvine | low-major | +6.13 | +6.56 | +0.43 |
+| Drake | mid-major | +0.18 | +0.47 | +0.29 |
+
+**Biggest fallers** (net rating, points per 100 on a neutral floor):
+
+| Team | Tier | Before | After | Change |
+|:---|:---|---:|---:|---:|
+| Tennessee | high-major | +20.45 | +18.45 | -1.99 |
+| Wichita State | mid-major | +19.05 | +17.63 | -1.42 |
+| UNC Greensboro | low-major | -9.98 | -11.10 | -1.12 |
+| Montana State | low-major | +6.00 | +5.07 | -0.93 |
+| Lamar | low-major | +1.63 | +0.71 | -0.92 |
+| Columbia | mid-major | +0.97 | +0.19 | -0.77 |
+| UTSA | mid-major | -10.27 | -10.82 | -0.55 |
+| Prairie View A&M | low-major | -12.32 | -12.85 | -0.53 |
+| Western Illinois | low-major | -20.49 | -20.74 | -0.25 |
+| North Carolina Central | low-major | -19.81 | -20.01 | -0.20 |
 
 ## The other two learners
 
