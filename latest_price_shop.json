@@ -2,23 +2,23 @@
   "alert_edge": 0.03,
   "alerts": [
     {
-      "american": -315,
+      "american": 333,
       "away_team": "North Florida Ospreys",
-      "book": "fanduel",
+      "book": "courtside",
       "books": 13,
       "commence": "2026-12-12T19:00:00+00:00",
-      "edge": 0.0414,
+      "edge": 0.0788,
       "event_id": "f3660df99c374b615b966b0cbb9672b3",
-      "fair_american": -377,
+      "fair_american": 301,
       "game": "North Florida Ospreys at South Dakota Coyotes",
       "home_team": "South Dakota Coyotes",
       "line": null,
       "market": "moneyline",
-      "selection": "home"
+      "selection": "away"
     }
   ],
-  "as_of": "2026-12-12T09:34+00:00",
-  "captures": 588,
+  "as_of": "2026-12-12T10:11+00:00",
+  "captures": 589,
   "cells": [
     {
       "beat_close": 0.6172839506172839,
@@ -68,19 +68,34 @@
   "correction_factor": 1.8980067319667684,
   "current": [
     {
-      "american": -315,
+      "american": 333,
       "away_team": "North Florida Ospreys",
-      "book": "fanduel",
+      "book": "courtside",
       "books": 13,
       "commence": "2026-12-12T19:00:00+00:00",
-      "edge": 0.0414,
+      "edge": 0.0788,
       "event_id": "f3660df99c374b615b966b0cbb9672b3",
-      "fair_american": -377,
+      "fair_american": 301,
       "game": "North Florida Ospreys at South Dakota Coyotes",
       "home_team": "South Dakota Coyotes",
       "line": null,
       "market": "moneyline",
-      "selection": "home"
+      "selection": "away"
+    },
+    {
+      "american": 100,
+      "away_team": "Ohio State Buckeyes",
+      "book": "hardrockbet",
+      "books": 15,
+      "commence": "2026-12-12T19:30:00+00:00",
+      "edge": 0.0232,
+      "event_id": "e2ed5d31b9bcf343b6b51523e7d74e3c",
+      "fair_american": -105,
+      "game": "Ohio State Buckeyes at Notre Dame Fighting Irish",
+      "home_team": "Notre Dame Fighting Irish",
+      "line": null,
+      "market": "moneyline",
+      "selection": "away"
     },
     {
       "american": -215,
@@ -113,7 +128,7 @@
       "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-12T09:28:54+00:00",
+  "latest_capture": "2026-12-12T10:06:41+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
