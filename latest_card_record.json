@@ -1,17 +1,17 @@
 {
  "as_of": "2026-12-12",
- "picks": 575,
+ "picks": 576,
  "comments_read": 1,
  "outcomes": {
-  "lost": 347,
+  "lost": 348,
   "pending": 1,
   "unsettleable": 1,
   "won": 226
  },
  "clv": {
-  "picks": 330,
+  "picks": 331,
   "mean": -0.0012,
-  "beatClosePct": 50.3
+  "beatClosePct": 50.5
  },
  "rows": [
   {
@@ -12659,10 +12659,32 @@
    "model": 0.23122982173115264,
    "edge": 0.0724567122818478,
    "tier": "mid_major",
-   "outcome": "pending",
-   "result": null,
+   "outcome": "lost",
+   "result": "loss",
    "closeProbability": 0.2335,
    "clv": 0.0161
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "evening",
+   "eventId": "ec9793201fc719ca4297f49877367274",
+   "home": "Nevada Wolf Pack",
+   "away": "Sam Houston St Bearkats",
+   "market": "alternate_spread",
+   "segment": "game",
+   "category": "ATS",
+   "selection": "away",
+   "line": 4.5,
+   "price": 430.0,
+   "betDownTo": 418.0,
+   "book": "bovada",
+   "model": 0.1935438047565559,
+   "edge": 0.0959139120157062,
+   "tier": "mid_major",
+   "outcome": "pending",
+   "result": null,
+   "closeProbability": 0.2066,
+   "clv": 0.0179
   }
  ],
  "notes": [
