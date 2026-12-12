@@ -1,8 +1,24 @@
 {
   "alert_edge": 0.03,
-  "alerts": [],
-  "as_of": "2026-12-12T05:58+00:00",
-  "captures": 582,
+  "alerts": [
+    {
+      "american": -110,
+      "away_team": "Ohio State Buckeyes",
+      "book": "circasports",
+      "books": 5,
+      "commence": "2026-12-12T19:30:00+00:00",
+      "edge": 0.0304,
+      "event_id": "e2ed5d31b9bcf343b6b51523e7d74e3c",
+      "fair_american": -117,
+      "game": "Ohio State Buckeyes at Notre Dame Fighting Irish",
+      "home_team": "Notre Dame Fighting Irish",
+      "line": 151.5,
+      "market": "total_points",
+      "selection": "under"
+    }
+  ],
+  "as_of": "2026-12-12T06:38+00:00",
+  "captures": 583,
   "cells": [
     {
       "beat_close": 0.6172839506172839,
@@ -16,35 +32,35 @@
       "ungraded": 41
     },
     {
-      "beat_close": 0.6370370370370371,
-      "games": 116,
-      "graded": 135,
-      "high": 0.12014929192848314,
-      "low": -0.03071896023545189,
-      "mean": 0.04471516584651563,
-      "shops": 201,
+      "beat_close": 0.635036496350365,
+      "games": 118,
+      "graded": 137,
+      "high": 0.11845695875914483,
+      "low": -0.030215738799133113,
+      "mean": 0.04412060998000586,
+      "shops": 203,
       "tier": "mid_major",
       "ungraded": 66
     },
     {
-      "beat_close": 0.6623376623376623,
-      "games": 68,
-      "graded": 77,
-      "high": 0.03000565975586203,
-      "low": -0.015624861960214731,
-      "mean": 0.00719039889782365,
-      "shops": 103,
+      "beat_close": 0.6582278481012658,
+      "games": 69,
+      "graded": 79,
+      "high": 0.029118974444293816,
+      "low": -0.015384084578560074,
+      "mean": 0.006867444932866872,
+      "shops": 105,
       "tier": "low_major",
       "ungraded": 26
     },
     {
-      "beat_close": 0.6666666666666666,
-      "games": 7,
-      "graded": 9,
+      "beat_close": 0.8,
+      "games": 4,
+      "graded": 5,
       "high": null,
       "low": null,
-      "mean": 0.005005927845933172,
-      "shops": 11,
+      "mean": 0.009641947613628554,
+      "shops": 7,
       "tier": "unplaced",
       "ungraded": 2
     }
@@ -52,22 +68,37 @@
   "correction_factor": 1.8980067319667684,
   "current": [
     {
-      "american": -105,
-      "away_team": "Gonzaga Bulldogs",
-      "book": "betmgm",
-      "books": 15,
-      "commence": "2026-12-13T03:00:00+00:00",
-      "edge": 0.0226,
-      "event_id": "ce5ad83b9cb1e3b631468cb0fb00cae9",
-      "fair_american": -110,
-      "game": "Gonzaga Bulldogs at Creighton Bluejays",
-      "home_team": "Creighton Bluejays",
+      "american": -110,
+      "away_team": "Ohio State Buckeyes",
+      "book": "circasports",
+      "books": 5,
+      "commence": "2026-12-12T19:30:00+00:00",
+      "edge": 0.0304,
+      "event_id": "e2ed5d31b9bcf343b6b51523e7d74e3c",
+      "fair_american": -117,
+      "game": "Ohio State Buckeyes at Notre Dame Fighting Irish",
+      "home_team": "Notre Dame Fighting Irish",
+      "line": 151.5,
+      "market": "total_points",
+      "selection": "under"
+    },
+    {
+      "american": -215,
+      "away_team": "Louisiana Ragin' Cajuns",
+      "book": "fanduel",
+      "books": 17,
+      "commence": "2026-12-12T20:00:00+00:00",
+      "edge": 0.0252,
+      "event_id": "11f1c9ae875844bacd622e204c0e7456",
+      "fair_american": -233,
+      "game": "Louisiana Ragin' Cajuns at Oral Roberts Golden Eagles",
+      "home_team": "Oral Roberts Golden Eagles",
       "line": null,
       "market": "moneyline",
-      "selection": "away"
+      "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-12T05:52:25+00:00",
+  "latest_capture": "2026-12-12T06:31:58+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
