@@ -1,24 +1,8 @@
 {
   "alert_edge": 0.03,
-  "alerts": [
-    {
-      "american": -112,
-      "away_team": "Stephen F. Austin Lumberjacks",
-      "book": "rebet",
-      "books": 10,
-      "commence": "2026-12-12T21:00:00+00:00",
-      "edge": 0.0357,
-      "event_id": "b94d68ab24c9820c7d3255829c76ee90",
-      "fair_american": -121,
-      "game": "Stephen F. Austin Lumberjacks at Louisiana Tech Bulldogs",
-      "home_team": "Louisiana Tech Bulldogs",
-      "line": null,
-      "market": "moneyline",
-      "selection": "home"
-    }
-  ],
-  "as_of": "2026-12-12T07:09+00:00",
-  "captures": 584,
+  "alerts": [],
+  "as_of": "2026-12-12T07:43+00:00",
+  "captures": 585,
   "cells": [
     {
       "beat_close": 0.6172839506172839,
@@ -81,54 +65,9 @@
       "line": null,
       "market": "moneyline",
       "selection": "home"
-    },
-    {
-      "american": -112,
-      "away_team": "Stephen F. Austin Lumberjacks",
-      "book": "rebet",
-      "books": 10,
-      "commence": "2026-12-12T21:00:00+00:00",
-      "edge": 0.0357,
-      "event_id": "b94d68ab24c9820c7d3255829c76ee90",
-      "fair_american": -121,
-      "game": "Stephen F. Austin Lumberjacks at Louisiana Tech Bulldogs",
-      "home_team": "Louisiana Tech Bulldogs",
-      "line": null,
-      "market": "moneyline",
-      "selection": "home"
-    },
-    {
-      "american": 126,
-      "away_team": "Stephen F. Austin Lumberjacks",
-      "book": "courtside",
-      "books": 10,
-      "commence": "2026-12-12T21:00:00+00:00",
-      "edge": 0.0234,
-      "event_id": "b94d68ab24c9820c7d3255829c76ee90",
-      "fair_american": 121,
-      "game": "Stephen F. Austin Lumberjacks at Louisiana Tech Bulldogs",
-      "home_team": "Louisiana Tech Bulldogs",
-      "line": null,
-      "market": "moneyline",
-      "selection": "away"
-    },
-    {
-      "american": 200,
-      "away_team": "Nebraska Cornhuskers",
-      "book": "circasports",
-      "books": 16,
-      "commence": "2026-12-13T00:00:00+00:00",
-      "edge": 0.0217,
-      "event_id": "6de0b8ffe26b8cc4f2001beb95cdd87b",
-      "fair_american": 194,
-      "game": "Nebraska Cornhuskers at Missouri Tigers",
-      "home_team": "Missouri Tigers",
-      "line": null,
-      "market": "moneyline",
-      "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-12T07:02:48+00:00",
+  "latest_capture": "2026-12-12T07:40:04+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
