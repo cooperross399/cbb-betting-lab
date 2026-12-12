@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-12T04:19+00:00",
-  "captures": 581,
+  "as_of": "2026-12-12T05:58+00:00",
+  "captures": 582,
   "cells": [
     {
       "beat_close": 0.6172839506172839,
@@ -52,37 +52,22 @@
   "correction_factor": 1.8980067319667684,
   "current": [
     {
-      "american": 100,
-      "away_team": "Dartmouth Big Green",
-      "book": "espnbet",
-      "books": 5,
-      "commence": "2026-12-12T18:00:00+00:00",
-      "edge": 0.0232,
-      "event_id": "3923a6d8bee8520043c7c9cc47035b08",
-      "fair_american": -105,
-      "game": "Dartmouth Big Green at New Hampshire Wildcats",
-      "home_team": "New Hampshire Wildcats",
-      "line": -1.5,
-      "market": "spread",
+      "american": -105,
+      "away_team": "Gonzaga Bulldogs",
+      "book": "betmgm",
+      "books": 15,
+      "commence": "2026-12-13T03:00:00+00:00",
+      "edge": 0.0226,
+      "event_id": "ce5ad83b9cb1e3b631468cb0fb00cae9",
+      "fair_american": -110,
+      "game": "Gonzaga Bulldogs at Creighton Bluejays",
+      "home_team": "Creighton Bluejays",
+      "line": null,
+      "market": "moneyline",
       "selection": "away"
-    },
-    {
-      "american": 100,
-      "away_team": "Arkansas-Pine Bluff Golden Lions",
-      "book": "espnbet",
-      "books": 9,
-      "commence": "2026-12-12T20:00:00+00:00",
-      "edge": 0.0239,
-      "event_id": "0c1a14cb4dd5f052e7967dd25c998080",
-      "fair_american": -105,
-      "game": "Arkansas-Pine Bluff Golden Lions at Eastern Illinois Panthers",
-      "home_team": "Eastern Illinois Panthers",
-      "line": -12.5,
-      "market": "spread",
-      "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-12T04:14:07+00:00",
+  "latest_capture": "2026-12-12T05:52:25+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
