@@ -1,8 +1,24 @@
 {
   "alert_edge": 0.03,
-  "alerts": [],
-  "as_of": "2026-12-12T08:47+00:00",
-  "captures": 587,
+  "alerts": [
+    {
+      "american": -315,
+      "away_team": "North Florida Ospreys",
+      "book": "fanduel",
+      "books": 13,
+      "commence": "2026-12-12T19:00:00+00:00",
+      "edge": 0.0414,
+      "event_id": "f3660df99c374b615b966b0cbb9672b3",
+      "fair_american": -377,
+      "game": "North Florida Ospreys at South Dakota Coyotes",
+      "home_team": "South Dakota Coyotes",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    }
+  ],
+  "as_of": "2026-12-12T09:34+00:00",
+  "captures": 588,
   "cells": [
     {
       "beat_close": 0.6172839506172839,
@@ -52,14 +68,14 @@
   "correction_factor": 1.8980067319667684,
   "current": [
     {
-      "american": -320,
+      "american": -315,
       "away_team": "North Florida Ospreys",
-      "book": "bovada",
-      "books": 12,
+      "book": "fanduel",
+      "books": 13,
       "commence": "2026-12-12T19:00:00+00:00",
-      "edge": 0.0383,
+      "edge": 0.0414,
       "event_id": "f3660df99c374b615b966b0cbb9672b3",
-      "fair_american": -379,
+      "fair_american": -377,
       "game": "North Florida Ospreys at South Dakota Coyotes",
       "home_team": "South Dakota Coyotes",
       "line": null,
@@ -87,9 +103,9 @@
       "book": "bovada",
       "books": 11,
       "commence": "2026-12-12T21:00:00+00:00",
-      "edge": 0.0596,
+      "edge": 0.0555,
       "event_id": "e0b3cc0925689c74119278e257f13e3d",
-      "fair_american": -220,
+      "fair_american": -218,
       "game": "Norfolk St Spartans at Hampton Pirates",
       "home_team": "Hampton Pirates",
       "line": null,
@@ -97,7 +113,7 @@
       "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-12T08:43:40+00:00",
+  "latest_capture": "2026-12-12T09:28:54+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
