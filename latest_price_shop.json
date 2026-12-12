@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-12T02:35+00:00",
-  "captures": 578,
+  "as_of": "2026-12-12T02:46+00:00",
+  "captures": 579,
   "cells": [
     {
       "beat_close": 0.6172839506172839,
@@ -52,21 +52,6 @@
   "correction_factor": 1.8980067319667684,
   "current": [
     {
-      "american": -295,
-      "away_team": "UNC Wilmington Seahawks",
-      "book": "fanduel",
-      "books": 12,
-      "commence": "2026-12-12T22:00:00+00:00",
-      "edge": 0.0229,
-      "event_id": "89539d4f8230b49a0d09c259401435ca",
-      "fair_american": -324,
-      "game": "UNC Wilmington Seahawks at Georgia Southern Eagles",
-      "home_team": "Georgia Southern Eagles",
-      "line": null,
-      "market": "moneyline",
-      "selection": "away"
-    },
-    {
       "american": 150,
       "away_team": "Kansas Jayhawks",
       "book": "betrivers",
@@ -82,7 +67,7 @@
       "selection": "away"
     }
   ],
-  "latest_capture": "2026-12-12T02:30:53+00:00",
+  "latest_capture": "2026-12-12T02:41:43+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
