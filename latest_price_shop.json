@@ -1,8 +1,24 @@
 {
   "alert_edge": 0.03,
-  "alerts": [],
-  "as_of": "2026-12-13T02:02+00:00",
-  "captures": 596,
+  "alerts": [
+    {
+      "american": 240,
+      "away_team": "East Carolina Pirates",
+      "book": "hardrockbet",
+      "books": 15,
+      "commence": "2026-12-13T18:00:00+00:00",
+      "edge": 0.0379,
+      "event_id": "c1da7ec6e6b7ab9d1cbd3102c0aff280",
+      "fair_american": 228,
+      "game": "East Carolina Pirates at Appalachian St Mountaineers",
+      "home_team": "Appalachian St Mountaineers",
+      "line": null,
+      "market": "moneyline",
+      "selection": "away"
+    }
+  ],
+  "as_of": "2026-12-13T02:45+00:00",
+  "captures": 597,
   "cells": [
     {
       "beat_close": 0.6172839506172839,
@@ -52,37 +68,22 @@
   "correction_factor": 1.8980067319667684,
   "current": [
     {
-      "american": 100,
-      "away_team": "Sam Houston St Bearkats",
-      "book": "hardrockbet",
-      "books": 12,
-      "commence": "2026-12-13T03:00:00+00:00",
-      "edge": 0.0232,
-      "event_id": "ec9793201fc719ca4297f49877367274",
-      "fair_american": -105,
-      "game": "Sam Houston St Bearkats at Nevada Wolf Pack",
-      "home_team": "Nevada Wolf Pack",
-      "line": 14.5,
-      "market": "spread",
-      "selection": "away"
-    },
-    {
-      "american": -240,
+      "american": 240,
       "away_team": "East Carolina Pirates",
-      "book": "fanduel",
-      "books": 12,
+      "book": "hardrockbet",
+      "books": 15,
       "commence": "2026-12-13T18:00:00+00:00",
-      "edge": 0.0231,
+      "edge": 0.0379,
       "event_id": "c1da7ec6e6b7ab9d1cbd3102c0aff280",
-      "fair_american": -260,
+      "fair_american": 228,
       "game": "East Carolina Pirates at Appalachian St Mountaineers",
       "home_team": "Appalachian St Mountaineers",
       "line": null,
       "market": "moneyline",
-      "selection": "home"
+      "selection": "away"
     }
   ],
-  "latest_capture": "2026-12-13T01:58:49+00:00",
+  "latest_capture": "2026-12-13T02:41:41+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
