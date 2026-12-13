@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-13T06:56+00:00",
-  "captures": 604,
+  "as_of": "2026-12-13T07:37+00:00",
+  "captures": 605,
   "cells": [
     {
       "beat_close": 0.6172839506172839,
@@ -50,8 +50,24 @@
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [],
-  "latest_capture": "2026-12-13T06:51:12+00:00",
+  "current": [
+    {
+      "american": 115,
+      "away_team": "Lipscomb Bisons",
+      "book": "espnbet",
+      "books": 4,
+      "commence": "2026-12-13T21:00:00+00:00",
+      "edge": 0.0236,
+      "event_id": "d6afa96f745b0b81c02f6f0f3e84c546",
+      "fair_american": 110,
+      "game": "Lipscomb Bisons at Eastern Kentucky Colonels",
+      "home_team": "Eastern Kentucky Colonels",
+      "line": -1.5,
+      "market": "spread",
+      "selection": "home"
+    }
+  ],
+  "latest_capture": "2026-12-13T07:31:39+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
