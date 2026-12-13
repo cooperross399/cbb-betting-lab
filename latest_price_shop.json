@@ -1,24 +1,8 @@
 {
   "alert_edge": 0.03,
-  "alerts": [
-    {
-      "american": -110,
-      "away_team": "Le Moyne Dolphins",
-      "book": "espnbet",
-      "books": 3,
-      "commence": "2026-12-13T22:00:00+00:00",
-      "edge": 0.0348,
-      "event_id": "29b707676a87baf783a3a381df5b203e",
-      "fair_american": -118,
-      "game": "Le Moyne Dolphins at Fairfield Stags",
-      "home_team": "Fairfield Stags",
-      "line": 7.5,
-      "market": "spread",
-      "selection": "away"
-    }
-  ],
-  "as_of": "2026-12-13T05:17+00:00",
-  "captures": 600,
+  "alerts": [],
+  "as_of": "2026-12-13T05:43+00:00",
+  "captures": 601,
   "cells": [
     {
       "beat_close": 0.6172839506172839,
@@ -68,12 +52,12 @@
   "correction_factor": 1.8980067319667684,
   "current": [
     {
-      "american": -110,
+      "american": -105,
       "away_team": "Le Moyne Dolphins",
       "book": "espnbet",
       "books": 3,
       "commence": "2026-12-13T22:00:00+00:00",
-      "edge": 0.0348,
+      "edge": 0.0583,
       "event_id": "29b707676a87baf783a3a381df5b203e",
       "fair_american": -118,
       "game": "Le Moyne Dolphins at Fairfield Stags",
@@ -83,7 +67,7 @@
       "selection": "away"
     }
   ],
-  "latest_capture": "2026-12-13T05:12:24+00:00",
+  "latest_capture": "2026-12-13T05:36:03+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
