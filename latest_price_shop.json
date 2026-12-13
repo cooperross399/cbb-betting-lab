@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-13T13:46+00:00",
-  "captures": 607,
+  "as_of": "2026-12-13T17:47+00:00",
+  "captures": 608,
   "cells": [
     {
       "beat_close": 0.5909090909090909,
@@ -50,39 +50,8 @@
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [
-    {
-      "american": 110,
-      "away_team": "Coppin St Eagles",
-      "book": "hardrockbet",
-      "books": 4,
-      "commence": "2026-12-13T20:00:00+00:00",
-      "edge": 0.0256,
-      "event_id": "ca17eab887577e9a72fef49efa359014",
-      "fair_american": 105,
-      "game": "Coppin St Eagles at West Virginia Mountaineers",
-      "home_team": "West Virginia Mountaineers",
-      "line": -40.5,
-      "market": "spread",
-      "selection": "home"
-    },
-    {
-      "american": 170,
-      "away_team": "Drexel Dragons",
-      "book": "betrivers",
-      "books": 17,
-      "commence": "2026-12-13T21:00:00+00:00",
-      "edge": 0.0252,
-      "event_id": "e6721eb732d48645506a2d9132bb94c0",
-      "fair_american": 163,
-      "game": "Drexel Dragons at NJIT Highlanders",
-      "home_team": "NJIT Highlanders",
-      "line": null,
-      "market": "moneyline",
-      "selection": "home"
-    }
-  ],
-  "latest_capture": "2026-12-13T13:42:01+00:00",
+  "current": [],
+  "latest_capture": "2026-12-13T17:41:27+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
