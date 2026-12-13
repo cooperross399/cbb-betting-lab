@@ -1,24 +1,8 @@
 {
   "alert_edge": 0.03,
-  "alerts": [
-    {
-      "american": 240,
-      "away_team": "East Carolina Pirates",
-      "book": "hardrockbet",
-      "books": 15,
-      "commence": "2026-12-13T18:00:00+00:00",
-      "edge": 0.0379,
-      "event_id": "c1da7ec6e6b7ab9d1cbd3102c0aff280",
-      "fair_american": 228,
-      "game": "East Carolina Pirates at Appalachian St Mountaineers",
-      "home_team": "Appalachian St Mountaineers",
-      "line": null,
-      "market": "moneyline",
-      "selection": "away"
-    }
-  ],
-  "as_of": "2026-12-13T02:45+00:00",
-  "captures": 597,
+  "alerts": [],
+  "as_of": "2026-12-13T03:03+00:00",
+  "captures": 598,
   "cells": [
     {
       "beat_close": 0.6172839506172839,
@@ -54,15 +38,15 @@
       "ungraded": 26
     },
     {
-      "beat_close": 0.55,
-      "games": 17,
-      "graded": 20,
+      "beat_close": 0.5238095238095238,
+      "games": 18,
+      "graded": 21,
       "high": null,
       "low": null,
-      "mean": -0.004126038893175921,
-      "shops": 27,
+      "mean": -0.0068789098924814844,
+      "shops": 29,
       "tier": "unplaced",
-      "ungraded": 7
+      "ungraded": 8
     }
   ],
   "correction_factor": 1.8980067319667684,
@@ -83,7 +67,7 @@
       "selection": "away"
     }
   ],
-  "latest_capture": "2026-12-13T02:41:41+00:00",
+  "latest_capture": "2026-12-13T02:57:29+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
