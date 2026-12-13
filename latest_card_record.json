@@ -1,9 +1,10 @@
 {
  "as_of": "2026-12-13",
- "picks": 584,
+ "picks": 585,
  "comments_read": 1,
  "outcomes": {
   "lost": 352,
+  "pending": 1,
   "unsettleable": 1,
   "won": 231
  },
@@ -12860,6 +12861,28 @@
    "result": "win",
    "closeProbability": 0.5181,
    "clv": -0.0057
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "evening",
+   "eventId": "3e3a3dab5ec81475b824a5695d5c49af",
+   "home": "Iowa State Cyclones",
+   "away": "North Carolina Central Eagles",
+   "market": "spread_h1",
+   "segment": "h1",
+   "category": "ATS",
+   "selection": "away",
+   "line": 21.5,
+   "price": 120.0,
+   "betDownTo": 108.0,
+   "book": "bovada",
+   "model": 0.6422602936900912,
+   "edge": 0.12611418442208455,
+   "tier": "high_major",
+   "outcome": "pending",
+   "result": null,
+   "closeProbability": null,
+   "clv": null
   }
  ],
  "notes": [
