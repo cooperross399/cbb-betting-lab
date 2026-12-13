@@ -2,30 +2,30 @@
 
 Each slot's candidates (every wager that cleared the flat 2% bar and every gate except the stricter bars) replayed through the card's rules as they stand today, and again with each rule switched the other way, one at a time. Graded by the forward ledger's settlement at the candidate's own price, sized on the record's 1u ladder. **Per tier; the column under each rule is what switching it would have changed**, in units. A small sample, and not a demonstrated effect either way.
 
-**Window:** 2026-11-26 to 2026-12-12 (17 slate day(s), 911 candidate(s)).
+**Window:** 2026-11-26 to 2026-12-13 (18 slate day(s), 916 candidate(s)).
 
 | Variant | high-major | mid-major | low-major |
 |:---|---:|---:|---:|
-| Today's card | 4-3-0 +2.31u (+37.3%, n=7) | 18-11-0 +9.33u (+24.4%, n=29, 6 pending) | 21-12-0 +8.42u (+18.5%, n=33, 3 pending) |
-| Without: 5% bar on alt ladders and team totals (decision 116) | 8-4-0 +5.31u (+33.6%, n=12) | 19-13-0 +7.05u (+17.0%, n=32, 6 pending) | 58-34-0 -7.70u (-3.9%, n=92, 3 pending) |
-| With: 4% bar at -150 or shorter (decision 116, off since 120) | 4-3-0 +2.31u (+37.3%, n=7) | 13-9-0 +7.32u (+34.1%, n=22, 3 pending) | 19-11-0 +9.77u (+26.4%, n=30, 2 pending) |
-| Without: 6% bar on the evening card's new games (decisions 116, 130) | 6-3-0 +3.36u (+46.7%, n=9) | 18-15-0 +7.27u (+18.0%, n=33, 6 pending) | 29-15-0 +10.28u (+19.5%, n=44, 5 pending) |
-| Without: evening re-lists only at the morning's number (decision 116) | 4-3-0 +2.31u (+37.3%, n=7) | 18-11-0 +9.33u (+24.4%, n=29, 6 pending) | 21-12-0 +8.42u (+18.5%, n=33, 3 pending) |
-| Without: 7% bar on alt spreads at +200 or longer (decision 120) | 5-5-0 +2.61u (+32.6%, n=10) | 18-11-0 +9.33u (+24.4%, n=29, 6 pending) | 22-13-0 +8.82u (+18.7%, n=35, 3 pending) |
-| Without: big edges shrunk, moneylines first, for a game's slot (decision 120) | 4-3-0 +2.31u (+37.3%, n=7) | 18-11-0 +9.33u (+24.4%, n=29, 6 pending) | 21-12-0 +8.37u (+18.3%, n=33, 3 pending) |
-| Without: evening new games at half size (decision 120) | 4-3-0 +2.36u (+32.8%, n=7) | 18-11-0 +9.48u (+24.1%, n=29, 6 pending) | 21-12-0 +9.41u (+20.5%, n=33, 3 pending) |
-| Without: 5% bar on first-half totals (decision 126) | 4-4-0 +1.18u (+16.1%, n=8) | 21-13-0 +10.35u (+23.7%, n=34, 6 pending) | 20-14-0 +4.92u (+10.5%, n=34, 3 pending) |
-| Without: 5% bar on first-half spreads (decision 128) | 4-3-0 +2.31u (+37.3%, n=7) | 18-16-0 +4.28u (+9.9%, n=34, 6 pending) | 21-12-0 +8.42u (+18.5%, n=33, 3 pending) |
-| Without: 7% bar on mid-major alt spreads (decision 131) | 4-3-0 +2.31u (+37.3%, n=7) | 22-14-0 +6.05u (+11.0%, n=36, 6 pending) | 21-12-0 +8.42u (+18.5%, n=33, 3 pending) |
-| Without: 4% floor on high-major picks (decision 131) | 7-8-0 +0.32u (+2.2%, n=15, 3 pending) | 18-11-0 +9.33u (+24.4%, n=29, 6 pending) | 21-12-0 +8.42u (+18.5%, n=33, 3 pending) |
+| Today's card | 4-3-0 +2.31u (+37.3%, n=7) | 22-13-0 +11.33u (+23.7%, n=35) | 22-14-0 +6.88u (+13.9%, n=36) |
+| Without: 5% bar on alt ladders and team totals (decision 116) | 8-4-0 +5.31u (+33.6%, n=12) | 23-15-0 +9.05u (+17.7%, n=38) | 59-36-0 -9.24u (-4.6%, n=95, 1 pending) |
+| With: 4% bar at -150 or shorter (decision 116, off since 120) | 4-3-0 +2.31u (+37.3%, n=7) | 14-11-0 +6.32u (+25.7%, n=25) | 20-12-0 +10.43u (+26.8%, n=32) |
+| Without: 6% bar on the evening card's new games (decisions 116, 130) | 6-3-0 +3.36u (+46.7%, n=9) | 22-17-0 +9.27u (+18.6%, n=39) | 32-17-0 +9.74u (+16.8%, n=49) |
+| Without: evening re-lists only at the morning's number (decision 116) | 4-3-0 +2.31u (+37.3%, n=7) | 22-13-0 +11.33u (+23.7%, n=35) | 22-14-0 +6.88u (+13.9%, n=36) |
+| Without: 7% bar on alt spreads at +200 or longer (decision 120) | 5-5-0 +2.61u (+32.6%, n=10) | 22-13-0 +11.33u (+23.7%, n=35) | 23-15-0 +7.28u (+14.2%, n=38) |
+| Without: big edges shrunk, moneylines first, for a game's slot (decision 120) | 4-3-0 +2.31u (+37.3%, n=7) | 22-13-0 +11.33u (+23.7%, n=35) | 22-14-0 +6.83u (+13.8%, n=36) |
+| Without: evening new games at half size (decision 120) | 4-3-0 +2.36u (+32.8%, n=7) | 22-13-0 +11.48u (+23.5%, n=35) | 22-14-0 +7.87u (+15.8%, n=36) |
+| Without: 5% bar on first-half totals (decision 126) | 4-4-0 +1.18u (+16.1%, n=8) | 25-15-0 +12.35u (+23.2%, n=40) | 21-16-0 +3.38u (+6.6%, n=37) |
+| Without: 5% bar on first-half spreads (decision 128) | 4-3-0 +2.31u (+37.3%, n=7) | 22-18-0 +6.28u (+11.9%, n=40) | 22-14-0 +6.88u (+13.9%, n=36) |
+| Without: 7% bar on mid-major alt spreads (decision 131) | 4-3-0 +2.31u (+37.3%, n=7) | 26-16-0 +8.05u (+12.5%, n=42) | 22-14-0 +6.88u (+13.9%, n=36) |
+| Without: 4% floor on high-major picks (decision 131) | 9-9-0 +1.38u (+7.9%, n=18, 1 pending) | 22-13-0 +11.33u (+23.7%, n=35) | 22-14-0 +6.88u (+13.9%, n=36) |
 
 **Units each switch would have changed against today's card** (positive: the switch would have earned more).
 
 | Switch | high-major | mid-major | low-major |
 |:---|---:|---:|---:|
 | Without: 5% bar on alt ladders and team totals (decision 116) | +3.00u | -2.29u | -16.12u |
-| With: 4% bar at -150 or shorter (decision 116, off since 120) | +0.00u | -2.01u | +1.35u |
-| Without: 6% bar on the evening card's new games (decisions 116, 130) | +1.05u | -2.06u | +1.85u |
+| With: 4% bar at -150 or shorter (decision 116, off since 120) | +0.00u | -5.01u | +3.55u |
+| Without: 6% bar on the evening card's new games (decisions 116, 130) | +1.05u | -2.06u | +2.85u |
 | Without: evening re-lists only at the morning's number (decision 116) | +0.00u | +0.00u | +0.00u |
 | Without: 7% bar on alt spreads at +200 or longer (decision 120) | +0.30u | +0.00u | +0.40u |
 | Without: big edges shrunk, moneylines first, for a game's slot (decision 120) | +0.00u | +0.00u | -0.05u |
@@ -33,6 +33,6 @@ Each slot's candidates (every wager that cleared the flat 2% bar and every gate 
 | Without: 5% bar on first-half totals (decision 126) | -1.13u | +1.02u | -3.50u |
 | Without: 5% bar on first-half spreads (decision 128) | +0.00u | -5.05u | +0.00u |
 | Without: 7% bar on mid-major alt spreads (decision 131) | +0.00u | -3.28u | +0.00u |
-| Without: 4% floor on high-major picks (decision 131) | -1.99u | +0.00u | +0.00u |
+| Without: 4% floor on high-major picks (decision 131) | -0.93u | +0.00u | +0.00u |
 
 *A replay takes each candidate's best price at the flat bar and leaves the trust table, the line-move restraint and the model layers as they were on the night. Generated by `scripts/run_card_whatif.py`; it reads no price and spends no credit.*
