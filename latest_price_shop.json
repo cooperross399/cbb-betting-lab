@@ -1,8 +1,24 @@
 {
   "alert_edge": 0.03,
-  "alerts": [],
-  "as_of": "2026-12-13T03:03+00:00",
-  "captures": 598,
+  "alerts": [
+    {
+      "american": 107,
+      "away_team": "Lipscomb Bisons",
+      "book": "betparx",
+      "books": 10,
+      "commence": "2026-12-13T21:00:00+00:00",
+      "edge": 0.1146,
+      "event_id": "d6afa96f745b0b81c02f6f0f3e84c546",
+      "fair_american": -117,
+      "game": "Lipscomb Bisons at Eastern Kentucky Colonels",
+      "home_team": "Eastern Kentucky Colonels",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    }
+  ],
+  "as_of": "2026-12-13T04:29+00:00",
+  "captures": 599,
   "cells": [
     {
       "beat_close": 0.6172839506172839,
@@ -52,22 +68,37 @@
   "correction_factor": 1.8980067319667684,
   "current": [
     {
-      "american": 240,
-      "away_team": "East Carolina Pirates",
-      "book": "hardrockbet",
-      "books": 15,
-      "commence": "2026-12-13T18:00:00+00:00",
-      "edge": 0.0379,
-      "event_id": "c1da7ec6e6b7ab9d1cbd3102c0aff280",
+      "american": 107,
+      "away_team": "Lipscomb Bisons",
+      "book": "betparx",
+      "books": 10,
+      "commence": "2026-12-13T21:00:00+00:00",
+      "edge": 0.1146,
+      "event_id": "d6afa96f745b0b81c02f6f0f3e84c546",
+      "fair_american": -117,
+      "game": "Lipscomb Bisons at Eastern Kentucky Colonels",
+      "home_team": "Eastern Kentucky Colonels",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    },
+    {
+      "american": 235,
+      "away_team": "Le Moyne Dolphins",
+      "book": "betrivers",
+      "books": 9,
+      "commence": "2026-12-13T22:00:00+00:00",
+      "edge": 0.0215,
+      "event_id": "29b707676a87baf783a3a381df5b203e",
       "fair_american": 228,
-      "game": "East Carolina Pirates at Appalachian St Mountaineers",
-      "home_team": "Appalachian St Mountaineers",
+      "game": "Le Moyne Dolphins at Fairfield Stags",
+      "home_team": "Fairfield Stags",
       "line": null,
       "market": "moneyline",
       "selection": "away"
     }
   ],
-  "latest_capture": "2026-12-13T02:57:29+00:00",
+  "latest_capture": "2026-12-13T04:23:47+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
