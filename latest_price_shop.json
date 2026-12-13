@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-12T22:45+00:00",
-  "captures": 593,
+  "as_of": "2026-12-13T00:05+00:00",
+  "captures": 594,
   "cells": [
     {
       "beat_close": 0.6172839506172839,
@@ -38,36 +38,20 @@
       "ungraded": 26
     },
     {
-      "beat_close": 0.6111111111111112,
-      "games": 15,
-      "graded": 18,
+      "beat_close": 0.5789473684210527,
+      "games": 16,
+      "graded": 19,
       "high": null,
       "low": null,
-      "mean": 0.013589863919690323,
-      "shops": 23,
+      "mean": 0.012538837651658384,
+      "shops": 26,
       "tier": "unplaced",
-      "ungraded": 5
+      "ungraded": 7
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [
-    {
-      "american": -110,
-      "away_team": "Miami Hurricanes",
-      "book": "circasports",
-      "books": 7,
-      "commence": "2026-12-12T22:52:00+00:00",
-      "edge": 0.0259,
-      "event_id": "5003dfaaa4dec05db323d71ce53f2e69",
-      "fair_american": -116,
-      "game": "Miami Hurricanes at Texas Longhorns",
-      "home_team": "Texas Longhorns",
-      "line": 1.5,
-      "market": "spread",
-      "selection": "home"
-    }
-  ],
-  "latest_capture": "2026-12-12T22:41:34+00:00",
+  "current": [],
+  "latest_capture": "2026-12-13T00:01:01+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
