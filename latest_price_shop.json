@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-14T01:01+00:00",
-  "captures": 612,
+  "as_of": "2026-12-14T01:56+00:00",
+  "captures": 613,
   "cells": [
     {
       "beat_close": 0.5909090909090909,
@@ -50,8 +50,24 @@
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [],
-  "latest_capture": "2026-12-14T00:56:35+00:00",
+  "current": [
+    {
+      "american": 110,
+      "away_team": "Arizona St Sun Devils",
+      "book": "williamhill_us",
+      "books": 17,
+      "commence": "2026-12-15T03:00:00+00:00",
+      "edge": 0.0256,
+      "event_id": "8fc026fa8e872d36f2492b3fd25d326c",
+      "fair_american": 105,
+      "game": "Arizona St Sun Devils at Oregon St Beavers",
+      "home_team": "Oregon St Beavers",
+      "line": null,
+      "market": "moneyline",
+      "selection": "away"
+    }
+  ],
+  "latest_capture": "2026-12-14T01:50:37+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
