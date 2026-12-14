@@ -2,7 +2,7 @@
 
 Each slot's candidates (every wager that cleared the flat 2% bar and every gate except the stricter bars) replayed through the card's rules as they stand today, and again with each rule switched the other way, one at a time. Graded by the forward ledger's settlement at the candidate's own price, sized on the record's 1u ladder. **Per tier; the column under each rule is what switching it would have changed**, in units. A small sample, and not a demonstrated effect either way.
 
-**Window:** 2026-11-26 to 2026-12-14 (19 slate day(s), 921 candidate(s)).
+**Window:** 2026-11-26 to 2026-12-14 (19 slate day(s), 927 candidate(s)).
 
 | Variant | high-major | mid-major | low-major |
 |:---|---:|---:|---:|
@@ -14,10 +14,10 @@ Each slot's candidates (every wager that cleared the flat 2% bar and every gate 
 | Without: 7% bar on alt spreads at +200 or longer (decision 120) | 5-6-0 +1.61u (+17.9%, n=11) | 22-13-0 +11.33u (+23.7%, n=35) | 23-15-0 +7.28u (+14.2%, n=38) |
 | Without: big edges shrunk, moneylines first, for a game's slot (decision 120) | 4-4-0 +1.31u (+18.2%, n=8) | 22-13-0 +11.33u (+23.7%, n=35) | 22-14-0 +6.83u (+13.8%, n=36) |
 | Without: evening new games at half size (decision 120) | 4-4-0 +1.36u (+16.6%, n=8) | 22-13-0 +11.48u (+23.5%, n=35) | 22-14-0 +7.87u (+15.8%, n=36) |
-| Without: 5% bar on first-half totals (decision 126) | 4-5-0 +0.18u (+2.2%, n=9) | 25-15-0 +12.35u (+23.2%, n=40) | 21-16-0 +3.38u (+6.6%, n=37) |
-| Without: 5% bar on first-half spreads (decision 128) | 4-4-0 +1.31u (+18.2%, n=8) | 22-18-0 +6.28u (+11.9%, n=40) | 22-14-0 +6.88u (+13.9%, n=36) |
+| Without: 5% bar on first-half totals (decision 126) | 4-5-0 +0.18u (+2.2%, n=9, 1 pending) | 25-15-0 +12.35u (+23.2%, n=40) | 21-16-0 +3.38u (+6.6%, n=37) |
+| Without: 5% bar on first-half spreads (decision 128) | 4-4-0 +1.31u (+18.2%, n=8, 1 pending) | 22-18-0 +6.28u (+11.9%, n=40) | 22-14-0 +6.88u (+13.9%, n=36) |
 | Without: 7% bar on mid-major alt spreads (decision 131) | 4-4-0 +1.31u (+18.2%, n=8) | 26-16-0 +8.05u (+12.5%, n=42) | 22-14-0 +6.88u (+13.9%, n=36) |
-| Without: 4% floor on high-major picks (decision 131) | 9-11-0 -0.17u (-0.9%, n=20) | 22-13-0 +11.33u (+23.7%, n=35) | 22-14-0 +6.88u (+13.9%, n=36) |
+| Without: 4% floor on high-major picks (decision 131) | 9-11-0 -0.17u (-0.9%, n=20, 1 pending) | 22-13-0 +11.33u (+23.7%, n=35) | 22-14-0 +6.88u (+13.9%, n=36) |
 
 **Units each switch would have changed against today's card** (positive: the switch would have earned more).
 
