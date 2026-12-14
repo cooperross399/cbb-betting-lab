@@ -1,24 +1,8 @@
 {
   "alert_edge": 0.03,
-  "alerts": [
-    {
-      "american": -110,
-      "away_team": "Charleston Cougars",
-      "book": "betmgm",
-      "books": 5,
-      "commence": "2026-12-15T00:30:00+00:00",
-      "edge": 0.0348,
-      "event_id": "961eb66f4e44f40fb414036958624ee0",
-      "fair_american": -118,
-      "game": "Charleston Cougars at Belmont Bruins",
-      "home_team": "Belmont Bruins",
-      "line": 1.5,
-      "market": "spread",
-      "selection": "home"
-    }
-  ],
-  "as_of": "2026-12-14T05:42+00:00",
-  "captures": 619,
+  "alerts": [],
+  "as_of": "2026-12-14T06:29+00:00",
+  "captures": 620,
   "cells": [
     {
       "beat_close": 0.5909090909090909,
@@ -68,12 +52,12 @@
   "correction_factor": 1.8980067319667684,
   "current": [
     {
-      "american": -110,
+      "american": -105,
       "away_team": "Charleston Cougars",
       "book": "betmgm",
       "books": 5,
       "commence": "2026-12-15T00:30:00+00:00",
-      "edge": 0.0348,
+      "edge": 0.0583,
       "event_id": "961eb66f4e44f40fb414036958624ee0",
       "fair_american": -118,
       "game": "Charleston Cougars at Belmont Bruins",
@@ -81,9 +65,24 @@
       "line": 1.5,
       "market": "spread",
       "selection": "home"
+    },
+    {
+      "american": 105,
+      "away_team": "Charleston Cougars",
+      "book": "betmgm",
+      "books": 13,
+      "commence": "2026-12-15T00:30:00+00:00",
+      "edge": 0.025,
+      "event_id": "961eb66f4e44f40fb414036958624ee0",
+      "fair_american": -100,
+      "game": "Charleston Cougars at Belmont Bruins",
+      "home_team": "Belmont Bruins",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-14T05:38:39+00:00",
+  "latest_capture": "2026-12-14T06:23:29+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
