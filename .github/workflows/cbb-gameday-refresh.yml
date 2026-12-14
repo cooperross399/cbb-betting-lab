@@ -253,6 +253,29 @@ jobs:
             exit 0
           fi
 
+          # A SCHEDULED RUN PAST ITS SLOT'S WINDOW STANDS DOWN (decision 132).
+          # The slot is the cron's time plus WAIT_LEAD_H, as the wait computes
+          # it; a run reaching here more than STALE_AFTER_H after it publishes
+          # nothing. In December the crons fired 14-17 hours late: a morning
+          # backup found the evening card on the feed, called the morning
+          # unpublished and republished it at 4:52 PM ET, and evening crons
+          # fired after midnight Eastern published as the NEXT day's evening.
+          # Both numbers are `schedule_contract`'s, held equal by a test.
+          # GUARD_NOW_UTC exists for that test; a runner never sets it.
+          WAIT_LEAD_H=8
+          STALE_AFTER_H=6
+          MINUTE=$(printf '%s\n' "${SCHEDULE:-}" | awk '{print $1}')
+          NOW=$(date -u -d "${GUARD_NOW_UTC:-now}" +%s)
+          FIRED=$(date -u -d "$(date -u -d "@$NOW" +%F) $HOUR:$MINUTE" +%s)
+          if [ "$FIRED" -gt "$NOW" ]; then FIRED=$((FIRED - 86400)); fi
+          SLOT_AT=$((FIRED + WAIT_LEAD_H * 3600))
+          LATE=$((NOW - SLOT_AT))
+          if [ "$LATE" -gt $((STALE_AFTER_H * 3600)) ]; then
+            echo "run=no" >> "$GITHUB_OUTPUT"
+            echo "This $SLOT run reached the guard $((LATE / 60)) minutes after its slot ($(date -u -d "@$SLOT_AT" '+%F %H:%M') UTC), past the ${STALE_AFTER_H}h window. Standing down: a card this late would replace the one already delivered."
+            exit 0
+          fi
+
           # The league date. Never `date -u`: the card stamps its slate in
           # league time, the publish step stamps the same, and a guard reading
           # a third calendar stands the run down on the wrong day the moment a
@@ -1039,22 +1062,24 @@ jobs:
           fi
           # A slot card-feed holds more than once (5 and 6 December 2026: a
           # dispatched morning run, then the late scheduled one) is graded as
-          # its LAST publication, the card that reached the chat. The newest
-          # hundred publications are listed (newest first) and, for each day
-          # and slot seen twice, the newest is written out under its
-          # publication time (`card_record.supersede`). Soft like the rest.
+          # the card that reached the chat: its last publication inside the
+          # slot's window, and the last of all only when none is inside it
+          # (decision 132; 11 December's morning was republished at 4:52 PM
+          # ET). The newest hundred publications are listed and, for each day
+          # and slot seen twice, EVERY publication is written out under its
+          # publication time; `card_record.delivered` chooses. Soft.
           REPUB="$RUNNER_TEMP/card_republished"
           mkdir -p "$REPUB"
           gh api "repos/${{ github.repository }}/commits?sha=card-feed&path=latest_card_comment.md&per_page=100" \
             --jq '.[] | [.sha, .commit.committer.date, .commit.message] | @tsv' 2>/dev/null \
-            | awk -F'\t' '$3 ~ /^card [0-9-]+ (morning|evening)/ { split($3, w, " "); key = w[2] " " w[3]; n[key]++; if (n[key] == 1) first[key] = $1 "\t" $2 }
-                END { for (k in n) if (n[k] > 1) print first[k] }' \
+            | awk -F'\t' '$3 ~ /^card [0-9-]+ (morning|evening)/ { split($3, w, " "); key = w[2] " " w[3]; n[key]++; seen[key] = seen[key] $1 "\t" $2 "\n" }
+                END { for (k in n) if (n[k] > 1) printf "%s", seen[k] }' \
             | while IFS="$(printf '\t')" read -r sha when; do
                 gh api -H "Accept: application/vnd.github.raw" \
                   "repos/${{ github.repository }}/contents/latest_card_comment.md?ref=$sha" > "$REPUB/$when.md" \
                   || rm -f "$REPUB/$when.md"
               done || true
-          echo "Slots published more than once: $(ls "$REPUB" | wc -l)."
+          echo "Publications of slots published more than once: $(ls "$REPUB" | wc -l)."
           python scripts/run_card_record.py --comments-dir "$COMMENTS" --republished-dir "$REPUB"
 
       - name: Replay the card's rules on its candidates

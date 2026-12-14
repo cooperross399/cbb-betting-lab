@@ -1446,6 +1446,21 @@ in the what-if replay. Higher bars, never a closure. Registered as
 `tier_bars_2026_12_09`, one per tier; no receipt is touched and no frozen
 opinion is re-cut.
 
+### 2026-12-14: a late cron no longer republishes a delivered card, and KenPom leaves the game pages (decision 132)
+
+The weekly review. The card crons now fire 14-17 hours late, past the whole
+wait, and a morning backup landing after the evening card republished the
+morning at 4:52 PM ET on 11 December; the record graded that card instead of
+the 8 AM one. A scheduled run more than `schedule_contract.STALE_AFTER_H` (6)
+hours past its slot now stands down, and the record grades a repeated slot's
+last publication inside that window (`card_record.delivered`). The cards
+reaching the chat come from the dispatched runs at about 12:40 and 20:40 UTC.
+The game pages showed KenPom's projection as a step of its own, which with the
+public blend weight let anyone back out KenPom's projected score; a layer in
+`card_factors.PAID_LAYERS` is now folded into the step before it, on tonight's
+board and in the site history. Nothing priced, picked, registered or signed
+moves.
+
 ## Contract strings — never change these
 
 Cooper's scheduled routines hard-code these. Renaming any of them silently

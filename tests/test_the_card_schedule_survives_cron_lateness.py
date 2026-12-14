@@ -704,7 +704,7 @@ def test_every_declared_cron_has_the_shape_the_wait_reads():
 # --------------------------------------------------------------------------
 
 
-def _run_the_slot_guard(tmp_path: Path, *, event: str, schedule: str, dispatch_slot: str = ""):
+def _run_the_slot_guard(tmp_path: Path, *, event: str, schedule: str, dispatch_slot: str = "", now_utc: str = ""):
     """The `already-published` job's `check` step, as written, under real bash
     and awk, with a `git` that cannot fetch — the step's own "no card-feed
     branch yet" path, so it decides the slot exactly as a runner would and
@@ -747,6 +747,13 @@ def _run_the_slot_guard(tmp_path: Path, *, event: str, schedule: str, dispatch_s
             "GH_TOKEN": "not-a-token",
             "SCHEDULE": schedule,
             "DISPATCH_SLOT": dispatch_slot,
+            # A clock the run cannot read off the wall: by default the moment
+            # the run's own slot is due, so the stale-run check (decision 132)
+            # passes and the rest of the step is what is tested.
+            "GUARD_NOW_UTC": now_utc or (
+                wfr.round_for(schedule, datetime(2026, 12, 2, 23, 0, tzinfo=timezone.utc)).isoformat()
+                if schedule.strip() and schedule.split()[1].isdigit() else ""
+            ),
         },
         capture_output=True,
         text=True,
@@ -804,6 +811,40 @@ def test_a_cron_hour_the_guard_does_not_know_is_refused_rather_than_called_morni
         assert completed.returncode != 0, hour
         assert "card_slot" not in outputs and "run" not in outputs
         assert "belongs to no card slot" in completed.stdout
+
+
+def test_a_scheduled_run_past_its_slots_window_stands_down(tmp_path: Path):
+    """Decision 132. In December the crons fired fourteen to seventeen hours
+    late: a morning backup at 21:36 UTC on 11 December republished the morning
+    after the evening card, and evening crons fired after midnight Eastern
+    published as the next day's evening. A run more than `STALE_AFTER_H` past
+    its slot publishes nothing; one inside the window still runs."""
+    from cbb_betting_lab.schedule_contract import STALE_AFTER_H, WAIT_LEAD_H
+
+    cases = [
+        # (cron, now, expected run)
+        (f"{CRON_MINUTE} 5 * {SEASON_CRON_MONTHS} *", "2026-12-11T21:36:40Z", "no"),
+        (f"{CRON_MINUTE} 12 * {SEASON_CRON_MONTHS} *", "2026-12-12T04:58:30Z", "no"),
+        (f"{CRON_MINUTE} 13 * {SEASON_CRON_MONTHS} *", "2026-12-12T06:16:19Z", "no"),
+        (f"{CRON_MINUTE} 4 * {SEASON_CRON_MONTHS} *", "2026-12-11T17:30:00Z", "yes"),
+        (f"{CRON_MINUTE} 13 * {SEASON_CRON_MONTHS} *", "2026-12-12T01:30:00Z", "yes"),
+    ]
+    for index, (expression, now, expected) in enumerate(cases):
+        case = tmp_path / f"c{index}"
+        case.mkdir()
+        completed, outputs = _run_the_slot_guard(case, event="schedule", schedule=expression, now_utc=now)
+        assert completed.returncode == 0, completed.stderr
+        assert outputs.get("run") == expected, (expression, now, completed.stdout)
+        if expected == "no":
+            assert "Standing down" in completed.stdout
+    # The step's two numbers are the contract's.
+    script = _jobs()["already-published"]["steps"][0]["run"]
+    assert f"WAIT_LEAD_H={WAIT_LEAD_H}\n" in script
+    assert f"STALE_AFTER_H={STALE_AFTER_H}\n" in script
+    # The window closes before the next slot opens and before midnight Eastern.
+    for slot in SLOTS:
+        closes = max(slot.slot_hours_utc) + STALE_AFTER_H
+        assert closes < 20 or closes - 24 <= 3, slot.name
 
 
 def test_a_dispatch_publishes_as_the_slot_it_asked_for(tmp_path: Path):

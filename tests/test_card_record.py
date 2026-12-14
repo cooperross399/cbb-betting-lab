@@ -246,3 +246,87 @@ def test_a_later_card_cannot_supersede_a_pick_it_could_not_have_listed():
 def test_a_card_with_no_selections_still_names_its_slot():
     assert cr.comment_slot("# CBB card — 2026-12-06 (evening)\n\n## Selections\n\n**None.**\n") == ("2026-12-06", "evening")
     assert cr.comment_slot("no card at all") is None
+
+
+def _card(day: str, slot: str, row: str = "") -> str:
+    body = (
+        "| Tip (ET) | Game | Market | Selection | Price | Bet down to | Size | When | Book | Model | Edge | Push mass | Prior weight | Tier |\n"
+        "|:---|:---|:---|:---|---:|---:|---:|:---|:---|---:|---:|---:|---:|:---|\n" + row
+    ) if row else "**None.**\n"
+    return f"# CBB card — {day} ({slot})\n\n## Selections\n\n{body}"
+
+
+TENNESSEE_ST = "| 7:00 PM | Tennessee St Tigers at Western Illinois Leathernecks | alternate_spread (game) | home +8.5 | +165 | +165 | 1.00u | Near tip | fanduel | 47.2% | +5.28% | 0.00% | 44% | low_major |\n"
+NORTHERN_IOWA = "| 10:00 PM | Northern Iowa Panthers at UC Irvine Anteaters | alternate_spread (game) | away +3.5 | +360 | +356 | 0.30u | Near tip | fanduel | 23.1% | +7.95% | 0.00% | 45% | mid_major |\n"
+
+
+def test_a_slot_republished_after_its_window_is_not_the_delivered_card():
+    """11 December 2026 (decision 132): the 8 AM card reached the chat, and a
+    morning backup cron sixteen hours late republished the slot at 4:52 PM ET.
+    The on-time card stands; the stale one is graded for nothing."""
+    publications = [
+        ("2026-12-11T12:54:44Z", _card("2026-12-11", "morning", TENNESSEE_ST)),
+        ("2026-12-11T21:52:50Z", _card("2026-12-11", "morning", NORTHERN_IOWA)),
+        ("2026-12-11T05:25:37Z", _card("2026-12-11", "evening")),
+        ("2026-12-11T21:00:02Z", _card("2026-12-11", "evening", NORTHERN_IOWA)),
+        ("2026-12-12T05:15:37Z", _card("2026-12-11", "evening")),
+    ]
+    chosen = {(day, slot): stamp for day, slot, stamp, _ in cr.delivered(publications)}
+    assert chosen == {
+        ("2026-12-11", "morning"): "2026-12-11T12:54:44Z",
+        ("2026-12-11", "evening"): "2026-12-11T21:00:02Z",
+    }
+    # 5 and 6 December still read as decision 129 read them: both inside the
+    # window, so the later of the two stands.
+    twice = [
+        ("2026-12-06T12:55:06Z", _card("2026-12-06", "morning")),
+        ("2026-12-06T13:14:36Z", REPUBLISHED),
+    ]
+    assert [stamp for _, _, stamp, _ in cr.delivered(twice)] == ["2026-12-06T13:14:36Z"]
+    # A slot with no publication inside its window keeps its last one.
+    late_only = [
+        ("2026-12-01T22:25:06Z", _card("2026-12-01", "morning", TENNESSEE_ST)),
+        ("2026-12-02T03:35:56Z", _card("2026-12-01", "morning")),
+    ]
+    assert [stamp for _, _, stamp, _ in cr.delivered(late_only)] == ["2026-12-02T03:35:56Z"]
+
+
+def test_the_window_closes_before_the_next_slot_and_before_midnight_eastern():
+    from cbb_betting_lab import schedule_contract as sc
+
+    morning = cr.slot_window_closes("2026-12-11", "morning")
+    evening = cr.slot_window_closes("2026-12-11", "evening")
+    assert morning == pd.Timestamp("2026-12-11T19:00:00Z")
+    assert evening == pd.Timestamp("2026-12-12T03:00:00Z")
+    assert morning.hour < min(sc.EVENING.slot_hours_utc)
+    # 03:00 UTC is 22:00 EST and 23:00 EDT: still the slate's own Eastern day.
+    assert evening.tz_convert("America/New_York").date().isoformat() == "2026-12-11"
+    assert cr.slot_window_closes("2026-12-11", "midnight") is None
+
+
+def test_the_delivered_card_puts_back_the_picks_a_stale_card_superseded():
+    """What `scripts/run_card_record.py` does with the chosen publications:
+    the feed's record had dropped 11 December's 8 AM pick for the stale
+    card's, and had folded the evening card's pick into that stale morning
+    row. Re-read, the morning pick is back and the evening pick is the
+    evening's."""
+    carried = [
+        _carried(slate_date="2026-12-11", card_slot="morning", commence_time="2026-12-12T03:00:00Z",
+                 home_team="UC Irvine Anteaters", away_team="Northern Iowa Panthers", selection="away",
+                 line=3.5, american_odds=360.0),
+    ]
+    publications = [
+        ("2026-12-11T12:54:44Z", _card("2026-12-11", "morning", TENNESSEE_ST)),
+        ("2026-12-11T21:52:50Z", _card("2026-12-11", "morning", NORTHERN_IOWA)),
+        ("2026-12-11T21:00:02Z", _card("2026-12-11", "evening", NORTHERN_IOWA)),
+        ("2026-12-12T05:15:37Z", _card("2026-12-11", "evening")),
+    ]
+    restored = []
+    for day, slot, stamp, text in cr.delivered(publications):
+        picks = cr.parse_comment(text)
+        carried = cr.supersede(carried, picks, slate_date=day, card_slot=slot, published_at=stamp)
+        restored.extend(picks)
+    merged = cr.merge(carried, restored)
+    assert sorted(zip(merged["card_slot"], merged["away_team"])) == [
+        ("evening", "Northern Iowa Panthers"), ("morning", "Tennessee St Tigers"),
+    ]

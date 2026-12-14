@@ -967,6 +967,81 @@ def _tier_name(value) -> str | None:
     return text or None
 
 
+#: Layers whose own step the public page may not show (decision 132): those
+#: `card_factors.PAID_LAYERS` names, built on a paid subscription's data. Such
+#: a layer moves the price a share of the way to the paid projection that this
+#: public repository states, so a step of its own between two published steps
+#: lets anyone solve for that projection, and its label named the source. Its
+#: move is folded into the step before it, relabelled `PRIVATE_FOLD_LABEL`, so
+#: the page still sums to the card's price and no shown difference is the
+#: paid projection's alone.
+PRIVATE_FOLD_LABEL = "outside projections"
+
+
+def private_layers() -> tuple[frozenset, frozenset]:
+    """(keys, labels) of the layers the page may not show on their own."""
+    try:
+        from cbb_betting_lab.models import card_factors as _cf  # type: ignore
+    except ImportError:
+        return frozenset(), frozenset()
+    keys = frozenset(_cf.PAID_LAYERS)
+    return keys, frozenset(_cf.LABELS[k] for k in keys if k in _cf.LABELS)
+
+
+def fold_private(steps: list[dict] | None) -> list[dict] | None:
+    """`steps` with every private layer's step folded into the step before
+    it: that step takes the private step's numbers, a delta covering both
+    moves, and a label naming no source. A private step with nothing before
+    it is dropped. Used on tonight's board and on every frozen board the
+    history carries, which were published before this fold existed."""
+    if not steps:
+        return steps
+    keys, labels = private_layers()
+    out: list[dict] = []
+    for step in steps:
+        private = str(step.get("key", "")) in keys or str(step.get("label", "")) in labels
+        if not private:
+            out.append(step)
+            continue
+        if not out:
+            continue
+        before = out[-1]
+        base_win = float(before["homeWin"]) - float(before["delta"])
+        label = str(before["label"])
+        if PRIVATE_FOLD_LABEL not in label:
+            label = f"{label}, with {PRIVATE_FOLD_LABEL}"
+        out[-1] = dict(step, key=before["key"], label=label, note=before.get("note", ""),
+                       delta=round(float(step["homeWin"]) - base_win, 4))
+    return out
+
+
+def scrub_history(out_dir: Path | str) -> int:
+    """Fold the private steps out of every frozen board under
+    `<out_dir>/history/`, in place. Returns how many boards changed."""
+    import json as _json
+
+    changed = 0
+    for path in sorted(Path(out_dir, "history").glob("*.json")):
+        try:
+            board = _json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, UnicodeError, ValueError):
+            continue
+        games = board.get("games") if isinstance(board, dict) else None
+        if not isinstance(games, list):
+            continue
+        touched = False
+        for g in games:
+            if isinstance(g, dict) and isinstance(g.get("factors"), list):
+                folded = fold_private(g["factors"])
+                if folded != g["factors"]:
+                    g["factors"] = folded
+                    touched = True
+        if touched:
+            path.write_text(_json.dumps(board, indent=1, ensure_ascii=False), encoding="utf-8")
+            changed += 1
+    return changed
+
+
 def factor_steps(game) -> list[dict] | None:
     """The home win chance after each layer the card applied, in the card's
     own order: `Matchup.layers`, each repriced through the lab's own
@@ -1006,7 +1081,7 @@ def factor_steps(game) -> list[dict] | None:
             "note": layer.get("note") or "",
         })
         previous = home_win
-    return out
+    return fold_private(out)
 
 
 def side_ratings(fit: dict, game, which: str) -> dict | None:
@@ -1955,6 +2030,9 @@ def main(argv=None) -> int:
     frozen = hist / f"{day.isoformat()}_{board['cardSlot']}.json"
     if not frozen.exists():
         frozen.write_text(text, encoding="utf-8")
+    scrubbed = scrub_history(out)
+    if scrubbed:
+        print(f"history: folded the paid projection's own step out of {scrubbed} frozen board(s) (decision 132).")
     print(f"board {day} ({board['cardSlot']}): {len(board['games'])} games, {sum(1 for g in board['games'] if (g.get('spread') or {}).get('current') is not None or (g.get('moneyline') or {}).get('current'))} with a market line, {sum(1 for g in board['games'] if g.get('lineNote') == PROJECTION_NOTE)} with a labelled ESPN projection only. No odds were bought, no credit was spent, and no bet was placed.")
     unprojected = [g for g in board["games"] if not has_projection(g)]
     print(f"projections: {len(board['games']) - len(unprojected)} of {len(board['games'])} games "

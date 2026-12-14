@@ -202,6 +202,12 @@ CANDIDATE_LAYERS: tuple[tuple[str, str], ...] = (
     ("kenpom", "KenPom's projection"),
     ("margin_stretch", "Margin stretch"),
 )
+#: Layers built on a paid subscription's data (decision 132). The public board
+#: never shows one as a step of its own: KenPom's projection moves the price a
+#: stated share of the way to KenPom's score, so its own step between two
+#: published ones would publish that score. `web/build_board_json.py` folds it
+#: into the step before.
+PAID_LAYERS: frozenset = frozenset({"kenpom"})
 #: `lineup_strict`: a rotation player counts as out only after missing this
 #: many of the club's games in a row. When on, it replaces the single-game
 #: rule's factor rather than stacking on it.

@@ -43,8 +43,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument(
         "--republished-dir",
         default="",
-        help="The LAST publication of each slot that card-feed holds more than once, one file per slot named "
-        "by its publication time (ISO, UTC). Each replaces the slot's earlier publication (card_record.supersede).",
+        help="Every publication of each slot that card-feed holds more than once, one file per publication named "
+        "by its publication time (ISO, UTC). card_record.delivered chooses the one that stands for each slot.",
     )
     args = parser.parse_args(argv)
 
@@ -68,22 +68,27 @@ def main(argv: list[str] | None = None) -> int:
         state = None
     current = card_record.from_state(state)
 
-    # A slot published more than once is the LAST publication's picks: that is
-    # the card that reached the chat. Re-read every run, so it is idempotent.
+    # A slot published more than once is the publication that reached the
+    # chat: its last one inside the slot's window (card_record.delivered,
+    # decision 132). Its picks replace the slot's other publications' and are
+    # put back if an earlier run superseded them. Re-read every run, so it is
+    # idempotent.
     superseded = len(carried)
+    restored: list[dict] = []
     if args.republished_dir and Path(args.republished_dir).is_dir():
+        publications = []
         for path in sorted(Path(args.republished_dir).glob("*.md")):
             try:
-                text = path.read_text(encoding="utf-8")
+                publications.append((path.stem, path.read_text(encoding="utf-8")))
             except (OSError, UnicodeError):
                 continue
-            slot = card_record.comment_slot(text)
-            if slot is None:
-                continue
+        for slate_date, card_slot, published_at, text in card_record.delivered(publications):
+            picks_of_slot = card_record.parse_comment(text)
             carried = card_record.supersede(
-                carried, card_record.parse_comment(text),
-                slate_date=slot[0], card_slot=slot[1], published_at=path.stem,
+                carried, picks_of_slot,
+                slate_date=slate_date, card_slot=card_slot, published_at=published_at,
             )
+            restored.extend(picks_of_slot)
     if isinstance(state, dict) and state.get("decision") != "rehearsal" and state.get("slate_date"):
         carried = card_record.supersede(
             carried, current,
@@ -92,7 +97,7 @@ def main(argv: list[str] | None = None) -> int:
         )
     superseded -= len(carried)
 
-    picks = card_record.merge(carried, current, from_comments)
+    picks = card_record.merge(carried, current, restored, from_comments)
     ledger = forward_evidence.read_ledger(processed / forward_evidence.LEDGER_FILENAME)
     store = reachability.load_store(CBB, processed)
     picks = card_record.fill_events(picks, ledger, store)
