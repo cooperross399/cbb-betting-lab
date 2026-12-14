@@ -50,7 +50,7 @@ from typing import Iterable, Mapping
 import pandas as pd
 
 from cbb_betting_lab import forward_evidence as fe
-from cbb_betting_lab import season
+from cbb_betting_lab import schedule_contract, season
 from cbb_betting_lab.competitions import CBB, Competition
 from cbb_betting_lab.models import line_move
 from cbb_betting_lab.reports import closing_alarm
@@ -362,6 +362,52 @@ def supersede(
     relisted = pd.Series([tuple(k) in keys for k in ident.itertuples(index=False)], index=data.index)
     drop = same & seen & ~relisted
     return data[~drop].reset_index(drop=True)
+
+
+def slot_window_closes(slate_date: object, card_slot: object) -> pd.Timestamp | None:
+    """When a publication stops being the slot's card: the slot's last
+    (backup) hour on its own UTC date plus `schedule_contract.STALE_AFTER_H`.
+    Both slots sit on the slate's own UTC date, so no day arithmetic moves."""
+    try:
+        slot = schedule_contract.slot_for(str(card_slot).lower())
+        day = pd.Timestamp(str(slate_date))
+    except (KeyError, ValueError, TypeError):
+        return None
+    if pd.isna(day):
+        return None
+    day = day.tz_localize("UTC") if day.tzinfo is None else day.tz_convert("UTC")
+    return day.normalize() + pd.Timedelta(hours=max(slot.slot_hours_utc) + schedule_contract.STALE_AFTER_H)
+
+
+def delivered(publications: Iterable[tuple[object, str]]) -> list[tuple[str, str, str, str]]:
+    """For every day and slot among `publications` (publication time, card
+    text), the one publication that stands for the slot: the LAST one made
+    inside the slot's window, or the last of all when none is inside it.
+    Returned as (slate_date, card_slot, published_at, text), oldest first.
+
+    Decision 129 graded a repeated slot's last publication, because on 5 and 6
+    December the second morning card, twenty minutes after the first, was the
+    one the chat got. On 11 December a morning backup cron fired sixteen hours
+    late and republished the slot at 4:52 PM ET, after the evening card: the
+    8 AM card was the delivered one and the record graded the stale one
+    instead (decision 132). The workflow now stands such a run down; this
+    keeps the record right about the ones already on the feed."""
+    groups: dict[tuple[str, str], list[tuple[pd.Timestamp, str, str]]] = {}
+    for published_at, text in publications:
+        slot = comment_slot(text)
+        when = _utc(published_at)
+        if slot is None or when is None:
+            continue
+        groups.setdefault(slot, []).append((when, str(published_at), text))
+    chosen = []
+    for (day, slot), items in groups.items():
+        items.sort(key=lambda item: item[0])
+        closes = slot_window_closes(day, slot)
+        inside = [item for item in items if closes is not None and item[0] <= closes]
+        when, stamp, text = (inside or items)[-1]
+        chosen.append((when, day, slot, stamp, text))
+    chosen.sort(key=lambda item: item[0])
+    return [(day, slot, stamp, text) for _, day, slot, stamp, text in chosen]
 
 
 def read_selections(path: Path | str) -> pd.DataFrame:

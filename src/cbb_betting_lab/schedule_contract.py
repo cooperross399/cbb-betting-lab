@@ -178,6 +178,27 @@ def freeze_bar_et_hour(landing_hour_et: float) -> float:
 #: :meth:`CardSlot.landing_utc_hour` says where it lands.
 WAIT_LEAD_H = 8
 
+#: How long after its slot a SCHEDULED card run may still publish, in hours.
+#: Past it the run stands down in the workflow's `already-published` guard,
+#: and a publication made past it is not the slot's card in the record
+#: (`reports/card_record.delivered`). Decision 132, 2026-12-14.
+#:
+#: Found by the weekly review: in December this account's card crons fired
+#: fourteen to seventeen hours late, past the whole :data:`WAIT_LEAD_H`, and
+#: the guard only compared the feed's newest card with this run's slot. So a
+#: morning backup that fired at 21:36 UTC on 11 December found the EVENING
+#: card on the feed, called the morning "not published" and republished it at
+#: 4:52 PM ET with a different pick, and the record, which grades a repeated
+#: slot's last publication (decision 129), graded that card instead of the
+#: 8 AM one the chat got. Evening crons fired after midnight Eastern named the
+#: NEXT day and published a "2026-12-12 evening" card at 1:32 AM.
+#:
+#: Six: the morning slot's backup (13:00 UTC) closes at 19:00 UTC, before the
+#: evening slot opens at 20:00, and the evening backup (21:00 UTC) closes at
+#: 03:00 UTC, 22:00 EST / 23:00 EDT, before the Eastern date turns over. A
+#: run started by hand is never stood down: asking for a run means run it.
+STALE_AFTER_H = 6
+
 
 def cron_hour_for(slot_hour_utc: int) -> int:
     """The UTC hour of the cron that serves a slot at `slot_hour_utc`.

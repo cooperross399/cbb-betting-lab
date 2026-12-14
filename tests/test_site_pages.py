@@ -121,7 +121,9 @@ def test_a_priced_game_carries_its_steps_ending_at_the_published_chance(built):
         keys = [f["key"] for f in g["factors"]]
         # Decision 130: the declared-on candidates follow the six, in order.
         assert keys == ["strength", "home_court", "form", "rest", "lineup", "second_opinion"] + [
-            k for k, _ in CF.CANDIDATE_LAYERS if k in CF.DECLARED_ON
+            # Decision 132: a paid layer's move is folded into the step before
+            # it and is never a step of its own on the public board.
+            k for k, _ in CF.CANDIDATE_LAYERS if k in CF.DECLARED_ON and k not in CF.PAID_LAYERS
         ]
         assert g["factors"][-1]["homeWin"] == pytest.approx(g["home"]["winProb"], abs=5e-4)
         assert g["factors"][0]["delta"] == pytest.approx(g["factors"][0]["homeWin"] - 0.5, abs=1e-6)
