@@ -1,17 +1,16 @@
 {
- "as_of": "2026-12-13",
- "picks": 585,
+ "as_of": "2026-12-14",
+ "picks": 586,
  "comments_read": 1,
  "outcomes": {
-  "lost": 352,
-  "pending": 1,
+  "lost": 354,
   "unsettleable": 1,
   "won": 231
  },
  "clv": {
-  "picks": 340,
+  "picks": 341,
   "mean": -0.0013,
-  "beatClosePct": 50.3
+  "beatClosePct": 50.4
  },
  "rows": [
   {
@@ -12645,6 +12644,28 @@
   {
    "date": "2026-12-11",
    "slot": "morning",
+   "eventId": "b7cefeac1ab4006e71d0204c1b0a43f7",
+   "home": "Western Illinois Leathernecks",
+   "away": "Tennessee St Tigers",
+   "market": "alternate_spread",
+   "segment": "game",
+   "category": "ATS",
+   "selection": "home",
+   "line": 8.5,
+   "price": 165.0,
+   "betDownTo": 165.0,
+   "book": "fanduel",
+   "model": 0.47200000000000003,
+   "edge": 0.0528,
+   "tier": "low_major",
+   "outcome": "lost",
+   "result": "loss",
+   "closeProbability": 0.3925,
+   "clv": 0.0152
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "evening",
    "eventId": "b464ae57f9535d0f7ebd67c98340d571",
    "home": "UC Irvine Anteaters",
    "away": "Northern Iowa Panthers",
@@ -12654,10 +12675,10 @@
    "selection": "away",
    "line": 3.5,
    "price": 360.0,
-   "betDownTo": 359.0,
+   "betDownTo": 356.0,
    "book": "fanduel",
-   "model": 0.23122982173115264,
-   "edge": 0.0724567122818478,
+   "model": 0.231,
+   "edge": 0.0795,
    "tier": "mid_major",
    "outcome": "lost",
    "result": "loss",
@@ -12879,8 +12900,8 @@
    "model": 0.6422602936900912,
    "edge": 0.12611418442208455,
    "tier": "high_major",
-   "outcome": "pending",
-   "result": null,
+   "outcome": "lost",
+   "result": "loss",
    "closeProbability": null,
    "clv": null
   }
