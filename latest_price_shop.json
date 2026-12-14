@@ -1,24 +1,8 @@
 {
   "alert_edge": 0.03,
-  "alerts": [
-    {
-      "american": -192,
-      "away_team": "Clemson Tigers",
-      "book": "fanduel",
-      "books": 3,
-      "commence": "2026-12-16T02:00:00+00:00",
-      "edge": 0.0532,
-      "event_id": "93772b9ef8e11718afa06c8ebe601e92",
-      "fair_american": -225,
-      "game": "Clemson Tigers at South Carolina Gamecocks",
-      "home_team": "South Carolina Gamecocks",
-      "line": null,
-      "market": "moneyline",
-      "selection": "home"
-    }
-  ],
-  "as_of": "2026-12-14T17:47+00:00",
-  "captures": 625,
+  "alerts": [],
+  "as_of": "2026-12-14T22:47+00:00",
+  "captures": 626,
   "cells": [
     {
       "beat_close": 0.5909090909090909,
@@ -68,22 +52,22 @@
   "correction_factor": 1.8980067319667684,
   "current": [
     {
-      "american": -192,
-      "away_team": "Clemson Tigers",
-      "book": "fanduel",
-      "books": 3,
-      "commence": "2026-12-16T02:00:00+00:00",
-      "edge": 0.0532,
-      "event_id": "93772b9ef8e11718afa06c8ebe601e92",
-      "fair_american": -225,
-      "game": "Clemson Tigers at South Carolina Gamecocks",
-      "home_team": "South Carolina Gamecocks",
+      "american": 100,
+      "away_team": "North Carolina Tar Heels",
+      "book": "espnbet",
+      "books": 14,
+      "commence": "2026-12-16T00:00:00+00:00",
+      "edge": 0.0232,
+      "event_id": "400c5ba4dddddb7bd894235c8724a49b",
+      "fair_american": -105,
+      "game": "North Carolina Tar Heels at NC State Wolfpack",
+      "home_team": "NC State Wolfpack",
       "line": null,
       "market": "moneyline",
-      "selection": "home"
+      "selection": "away"
     }
   ],
-  "latest_capture": "2026-12-14T17:41:43+00:00",
+  "latest_capture": "2026-12-14T22:41:44+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
