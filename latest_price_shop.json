@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-14T08:41+00:00",
-  "captures": 623,
+  "as_of": "2026-12-14T13:49+00:00",
+  "captures": 624,
   "cells": [
     {
       "beat_close": 0.5909090909090909,
@@ -11,63 +11,47 @@
       "high": 0.19481887030069722,
       "low": -0.06710911539798735,
       "mean": 0.06385487745135494,
-      "shops": 132,
+      "shops": 133,
       "tier": "high_major",
-      "ungraded": 44
+      "ungraded": 45
     },
     {
-      "beat_close": 0.6319444444444444,
-      "games": 124,
-      "graded": 144,
-      "high": 0.1132118807229529,
-      "low": -0.028281121580365158,
-      "mean": 0.04246537957129388,
-      "shops": 212,
+      "beat_close": 0.6326530612244898,
+      "games": 126,
+      "graded": 147,
+      "high": 0.11164357589460086,
+      "low": -0.026951457496819348,
+      "mean": 0.042346059198890756,
+      "shops": 215,
       "tier": "mid_major",
       "ungraded": 68
     },
     {
-      "beat_close": 0.654320987654321,
-      "games": 70,
-      "graded": 81,
-      "high": 0.02938942191344221,
-      "low": -0.014342103459119203,
-      "mean": 0.007523659227161503,
-      "shops": 108,
+      "beat_close": 0.6547619047619048,
+      "games": 72,
+      "graded": 84,
+      "high": 0.028128993395744584,
+      "low": -0.014292847645208783,
+      "mean": 0.0069180728752679015,
+      "shops": 112,
       "tier": "low_major",
-      "ungraded": 27
+      "ungraded": 28
     },
     {
-      "beat_close": 0.7272727272727273,
-      "games": 8,
-      "graded": 11,
+      "beat_close": 0.8,
+      "games": 4,
+      "graded": 5,
       "high": null,
       "low": null,
-      "mean": 0.011797046014653418,
-      "shops": 15,
+      "mean": 0.009641947613628554,
+      "shops": 7,
       "tier": "unplaced",
-      "ungraded": 4
+      "ungraded": 2
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [
-    {
-      "american": -105,
-      "away_team": "Charleston Cougars",
-      "book": "betmgm",
-      "books": 6,
-      "commence": "2026-12-15T00:30:00+00:00",
-      "edge": 0.0317,
-      "event_id": "961eb66f4e44f40fb414036958624ee0",
-      "fair_american": -112,
-      "game": "Charleston Cougars at Belmont Bruins",
-      "home_team": "Belmont Bruins",
-      "line": 1.5,
-      "market": "spread",
-      "selection": "home"
-    }
-  ],
-  "latest_capture": "2026-12-14T08:35:30+00:00",
+  "current": [],
+  "latest_capture": "2026-12-14T13:42:08+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
