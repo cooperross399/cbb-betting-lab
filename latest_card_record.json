@@ -12947,8 +12947,8 @@
    "tier": "mid_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.4009,
-   "clv": 0.0009
+   "closeProbability": 0.3956,
+   "clv": -0.0044
   }
  ],
  "notes": [

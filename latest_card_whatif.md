@@ -2,14 +2,14 @@
 
 Each slot's candidates (every wager that cleared the flat 2% bar and every gate except the stricter bars) replayed through the card's rules as they stand today, and again with each rule switched the other way, one at a time. Graded by the forward ledger's settlement at the candidate's own price, sized on the record's 1u ladder. **Per tier; the column under each rule is what switching it would have changed**, in units. A small sample, and not a demonstrated effect either way.
 
-**Window:** 2026-11-26 to 2026-12-15 (20 slate day(s), 935 candidate(s)).
+**Window:** 2026-11-26 to 2026-12-15 (20 slate day(s), 937 candidate(s)).
 
 | Variant | high-major | mid-major | low-major |
 |:---|---:|---:|---:|
 | Today's card | 4-4-0 +1.31u (+18.2%, n=8, 1 pending) | 22-13-0 +11.33u (+23.7%, n=35, 1 pending) | 22-14-0 +6.88u (+13.9%, n=36) |
 | Without: 5% bar on alt ladders and team totals (decision 116) | 8-5-0 +4.81u (+29.5%, n=13, 1 pending) | 23-15-0 +9.05u (+17.7%, n=38, 1 pending) | 61-36-0 -7.24u (-3.5%, n=97, 1 pending) |
 | With: 4% bar at -150 or shorter (decision 116, off since 120) | 4-4-0 +1.31u (+18.2%, n=8, 1 pending) | 14-11-0 +6.32u (+25.7%, n=25, 1 pending) | 20-12-0 +10.43u (+26.8%, n=32) |
-| Without: 6% bar on the evening card's new games (decisions 116, 130) | 6-4-0 +2.36u (+28.8%, n=10, 1 pending) | 22-17-0 +9.27u (+18.6%, n=39, 1 pending) | 32-17-0 +9.74u (+16.8%, n=49) |
+| Without: 6% bar on the evening card's new games (decisions 116, 130) | 6-4-0 +2.36u (+28.8%, n=10, 1 pending) | 22-17-0 +9.27u (+18.6%, n=39, 2 pending) | 32-17-0 +9.74u (+16.8%, n=49) |
 | Without: evening re-lists only at the morning's number (decision 116) | 4-4-0 +1.31u (+18.2%, n=8, 1 pending) | 22-13-0 +11.33u (+23.7%, n=35, 1 pending) | 22-14-0 +6.88u (+13.9%, n=36) |
 | Without: 7% bar on alt spreads at +200 or longer (decision 120) | 5-6-0 +1.61u (+17.9%, n=11, 1 pending) | 22-13-0 +11.33u (+23.7%, n=35, 1 pending) | 23-15-0 +7.28u (+14.2%, n=38) |
 | Without: big edges shrunk, moneylines first, for a game's slot (decision 120) | 4-4-0 +1.31u (+18.2%, n=8, 1 pending) | 22-13-0 +11.33u (+23.7%, n=35, 1 pending) | 22-14-0 +6.83u (+13.8%, n=36) |

@@ -934,3 +934,5 @@ slate_date,card_slot,event_id,commence_time,home_team,away_team,market,segment,p
 2026-12-15,morning,798cf1352b1354c04de9b1744fefec97,2026-12-16T00:00:00Z,Dayton Flyers,UT Rio Grande Valley Vaqueros,alternate_spread,game,,away,5.5,mid_major,280.0,bovada,0.2688930477009357,0.021793581263555684
 2026-12-15,morning,a31d737016b0911c2caf5a7b321c0ee1,2026-12-16T00:00:00Z,UConn Huskies,Delaware St Hornets,spread_h1,h1,,home,-24.5,high_major,145.0,bovada,0.48409391310400257,0.1860300871048064
 2026-12-15,morning,bd29a15b4a22c640d8fcc56a9b239c34,2026-12-16T00:30:00Z,Central Arkansas Bears,East Texas A&M Lions,alternate_total_points,game,,under,135.5,low_major,230.0,bovada,0.310993721949781,0.02627928243427724
+2026-12-15,evening,3064b18835423aa1923aef6b47fb8736,2026-12-16T00:00:00Z,Charlotte 49ers,Iona Gaels,team_total_h1,h1,,home_under,35.5,mid_major,-110.0,espnbet,0.5354435602759916,0.02221043325416594
+2026-12-15,evening,bd29a15b4a22c640d8fcc56a9b239c34,2026-12-16T00:30:00Z,Central Arkansas Bears,East Texas A&M Lions,alternate_spread,game,,away,3.5,low_major,375.0,fanduel,0.21504287481007398,0.021453655347851486
