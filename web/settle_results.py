@@ -490,6 +490,28 @@ def _best_number(board: dict, day: date, sp: dict, home: bool, team: str, other:
     return found
 
 
+#: Spread plays (decision 133, Cooper 2026-12-15: "how can we get to 52.4%").
+#: The model's spread call graded at the best number, counted only on games
+#: whose higher tier is mid-major or low-major. Over 2026-11-02..12-14 the
+#: card's spread side at the best number at card time covered 49.9% of 671
+#: high-major games, 53.2% of 787 mid-major and 58.7% of 368 low-major. The
+#: tiers were chosen on those games, so the tally counts only boards from
+#: PLAYS_FROM on: the season before it is the evidence, not the record.
+SPREAD_PLAY_TIERS = ("mid_major", "low_major")
+PLAYS_FROM = date(2026, 12, 16)
+_TIER_ORDER = ("high_major", "mid_major", "low_major", "unplaced")
+
+
+def spread_play(game: dict, day: date | None) -> bool:
+    """Whether a game's spread call counts as a spread play on `day`."""
+    if not isinstance(day, date) or day < PLAYS_FROM:
+        return False
+    tiers = game.get("tiers") if isinstance(game.get("tiers"), dict) else {}
+    found = [str(t) for t in (tiers.get("home"), tiers.get("away")) if t]
+    tier = next((t for t in _TIER_ORDER if t in found), None)
+    return tier in SPREAD_PLAY_TIERS
+
+
 def settle_day(sport: str, day: date, board: dict) -> tuple[dict, bool]:
     """One day's results.json body, and whether a game on it still has no final.
 
@@ -506,6 +528,7 @@ def settle_day(sport: str, day: date, board: dict) -> tuple[dict, bool]:
     picks, leans = {"w": 0, "l": 0, "p": 0}, {"w": 0, "l": 0, "p": 0}
     su, ats, tots = {"w": 0, "l": 0}, {"w": 0, "l": 0, "p": 0}, {"w": 0, "l": 0, "p": 0}
     ats_market, ats_strong = {"w": 0, "l": 0, "p": 0}, {"w": 0, "l": 0, "p": 0}
+    ats_plays = {"w": 0, "l": 0, "p": 0}
     shown = [g for g in board.get("games", []) if isinstance(g, dict)]
     for g in shown:
         f = fin.get(str(g.get("id")))
@@ -585,8 +608,13 @@ def settle_day(sport: str, day: date, board: dict) -> tuple[dict, bool]:
                 if sp.get("strong") is True:
                     ats_strong[{"win": "w", "loss": "l", "push": "p"}[res]] += 1
                     _call_units(price, res, ats_strong)
+                play = spread_play(g, day)
+                if play:
+                    ats_plays[{"win": "w", "loss": "l", "push": "p"}[res]] += 1
+                    _call_units(price, res, ats_plays)
                 row["markets"].setdefault("spread", {})["call"] = {"side": "home" if model_home else "away", "line": line,
-                                                                   "price": price, "strong": sp.get("strong") is True, "result": res}
+                                                                   "price": price, "strong": sp.get("strong") is True, "play": play,
+                                                                   "result": res}
             if isinstance(tt.get("proj"), (int, float)) and isinstance(tt.get("current"), (int, float)):
                 t = hf + af
                 res = "push" if t == tt["current"] else "win" if (tt["proj"] > tt["current"]) == (t > tt["current"]) else "loss"
@@ -596,14 +624,15 @@ def settle_day(sport: str, day: date, board: dict) -> tuple[dict, bool]:
                                            g["home"]["abbr"], g["away"]["abbr"], "over" if over else "under", float(tt["current"]))
                 _call_units(price, res, tots)
         games.append(row)
-    for tally in (picks, leans, su, ats, tots, ats_market, ats_strong):
+    for tally in (picks, leans, su, ats, tots, ats_market, ats_strong, ats_plays):
         if "units" in tally:
             tally["units"], tally["staked"] = round(tally["units"], 2), round(tally["staked"], 2)
     summary = {"picks": picks, "leans": leans}
     if sport == "epl":
         summary.update(result=su, totals={"w": tots["w"], "l": tots["l"]})
     else:
-        summary.update(straightUp=su, ats=ats, totals=tots, atsMarket=ats_market, atsStrong=ats_strong)
+        summary.update(straightUp=su, ats=ats, totals=tots, atsMarket=ats_market, atsStrong=ats_strong,
+                       atsPlays=ats_plays)
     settled_ids = {str(r["id"]) for r in games}
     unsettled = [{"id": g.get("id"), "home": (g.get("home") or {}).get("abbr"), "away": (g.get("away") or {}).get("abbr")}
                  for g in shown if str(g.get("id")) not in settled_ids]
@@ -624,7 +653,7 @@ SETTLED_DIR = "settled"
 
 #: The season tallies: the NHL lab's four (web/SCHEMA.md there), and the
 #: model's side against the spread (Cooper, 2026-11-13).
-SEASON_KEYS = ("straightUp", "picks", "leans", "totals", "ats", "atsMarket", "atsStrong")
+SEASON_KEYS = ("straightUp", "picks", "leans", "totals", "ats", "atsMarket", "atsStrong", "atsPlays")
 
 #: How long a day with a game still lacking a final is settled again each run
 #: rather than kept: the NHL lab's patience, so a postponed game cannot hold a
@@ -659,6 +688,8 @@ def night_record(results: dict) -> dict:
 #: offered its side, a call within a point of the line takes the underdog,
 #: and the consensus-number and strong-spread tallies sit beside it
 #: (decision 119).
+#: `atsPlays` (decision 133) did not move this: it counts boards from
+#: PLAYS_FROM only, so every night already kept reads it as empty.
 GRADING = 8
 
 
