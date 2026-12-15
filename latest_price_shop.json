@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-15T05:03+00:00",
-  "captures": 629,
+  "as_of": "2026-12-15T06:46+00:00",
+  "captures": 630,
   "cells": [
     {
       "beat_close": 0.5909090909090909,
@@ -53,36 +53,21 @@
   "current": [
     {
       "american": 100,
-      "away_team": "Pacific Tigers",
-      "book": "hardrockbet",
-      "books": 18,
-      "commence": "2026-12-16T01:30:00+00:00",
+      "away_team": "Milwaukee Panthers",
+      "book": "espnbet",
+      "books": 3,
+      "commence": "2026-12-16T01:00:00+00:00",
       "edge": 0.0232,
-      "event_id": "0607bc30a9792ca621cce83ab9abd45f",
+      "event_id": "afc3b2dc271bbb1bceb24f3c6fab3b2f",
       "fair_american": -105,
-      "game": "Pacific Tigers at New Mexico St Aggies",
-      "home_team": "New Mexico St Aggies",
-      "line": null,
-      "market": "moneyline",
-      "selection": "home"
-    },
-    {
-      "american": -110,
-      "away_team": "Pacific Tigers",
-      "book": "circasports",
-      "books": 6,
-      "commence": "2026-12-16T01:30:00+00:00",
-      "edge": 0.0226,
-      "event_id": "0607bc30a9792ca621cce83ab9abd45f",
-      "fair_american": -115,
-      "game": "Pacific Tigers at New Mexico St Aggies",
-      "home_team": "New Mexico St Aggies",
-      "line": 134.5,
-      "market": "total_points",
-      "selection": "over"
+      "game": "Milwaukee Panthers at Arkansas-Little Rock Trojans",
+      "home_team": "Arkansas-Little Rock Trojans",
+      "line": 4.5,
+      "market": "spread",
+      "selection": "away"
     }
   ],
-  "latest_capture": "2026-12-15T05:00:12+00:00",
+  "latest_capture": "2026-12-15T06:41:31+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
