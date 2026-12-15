@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-15T12:04+00:00",
-  "captures": 636,
+  "as_of": "2026-12-15T12:44+00:00",
+  "captures": 637,
   "cells": [
     {
       "beat_close": 0.5909090909090909,
@@ -50,39 +50,8 @@
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [
-    {
-      "american": 100,
-      "away_team": "Milwaukee Panthers",
-      "book": "espnbet",
-      "books": 3,
-      "commence": "2026-12-16T01:00:00+00:00",
-      "edge": 0.0232,
-      "event_id": "afc3b2dc271bbb1bceb24f3c6fab3b2f",
-      "fair_american": -105,
-      "game": "Milwaukee Panthers at Arkansas-Little Rock Trojans",
-      "home_team": "Arkansas-Little Rock Trojans",
-      "line": 4.5,
-      "market": "spread",
-      "selection": "away"
-    },
-    {
-      "american": 104,
-      "away_team": "Sam Houston St Bearkats",
-      "book": "lowvig",
-      "books": 16,
-      "commence": "2026-12-16T01:45:00+00:00",
-      "edge": 0.02,
-      "event_id": "d77a9b6856a0d33536b4cfb5969965fb",
-      "fair_american": -100,
-      "game": "Sam Houston St Bearkats at Omaha Mavericks",
-      "home_team": "Omaha Mavericks",
-      "line": 5.5,
-      "market": "spread",
-      "selection": "home"
-    }
-  ],
-  "latest_capture": "2026-12-15T11:59:17+00:00",
+  "current": [],
+  "latest_capture": "2026-12-15T12:38:16+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
