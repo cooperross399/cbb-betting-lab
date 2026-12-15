@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-15T02:45+00:00",
-  "captures": 628,
+  "as_of": "2026-12-15T05:03+00:00",
+  "captures": 629,
   "cells": [
     {
       "beat_close": 0.5909090909090909,
@@ -38,36 +38,51 @@
       "ungraded": 28
     },
     {
-      "beat_close": 0.8571428571428571,
-      "games": 5,
-      "graded": 7,
+      "beat_close": 0.875,
+      "games": 6,
+      "graded": 8,
       "high": null,
       "low": null,
-      "mean": 0.00978170342141836,
-      "shops": 9,
+      "mean": 0.017855159799521736,
+      "shops": 11,
       "tier": "unplaced",
-      "ungraded": 2
+      "ungraded": 3
     }
   ],
   "correction_factor": 1.8980067319667684,
   "current": [
     {
-      "american": -105,
-      "away_team": "Arizona St Sun Devils",
-      "book": "betmgm",
-      "books": 5,
-      "commence": "2026-12-15T03:00:00+00:00",
-      "edge": 0.0208,
-      "event_id": "8fc026fa8e872d36f2492b3fd25d326c",
-      "fair_american": -110,
-      "game": "Arizona St Sun Devils at Oregon St Beavers",
-      "home_team": "Oregon St Beavers",
-      "line": 1.5,
-      "market": "spread",
+      "american": 100,
+      "away_team": "Pacific Tigers",
+      "book": "hardrockbet",
+      "books": 18,
+      "commence": "2026-12-16T01:30:00+00:00",
+      "edge": 0.0232,
+      "event_id": "0607bc30a9792ca621cce83ab9abd45f",
+      "fair_american": -105,
+      "game": "Pacific Tigers at New Mexico St Aggies",
+      "home_team": "New Mexico St Aggies",
+      "line": null,
+      "market": "moneyline",
       "selection": "home"
+    },
+    {
+      "american": -110,
+      "away_team": "Pacific Tigers",
+      "book": "circasports",
+      "books": 6,
+      "commence": "2026-12-16T01:30:00+00:00",
+      "edge": 0.0226,
+      "event_id": "0607bc30a9792ca621cce83ab9abd45f",
+      "fair_american": -115,
+      "game": "Pacific Tigers at New Mexico St Aggies",
+      "home_team": "New Mexico St Aggies",
+      "line": 134.5,
+      "market": "total_points",
+      "selection": "over"
     }
   ],
-  "latest_capture": "2026-12-15T02:41:32+00:00",
+  "latest_capture": "2026-12-15T05:00:12+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
