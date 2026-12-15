@@ -42,7 +42,13 @@ jobs:
           set -euo pipefail
           mkdir -p data/processed data/raw
           git fetch --depth=1 "https://github.com/${{ github.repository }}.git" +refs/heads/card-feed:refs/card-feed-tip
-          git show refs/card-feed-tip:forward_evidence.csv > data/processed/cbb_forward_evidence.csv
+          # The ledger has been carried gzipped since 2026-12-02; read the
+          # plain file only from a tip that predates that.
+          if git cat-file -e refs/card-feed-tip:forward_evidence.csv.gz 2>/dev/null; then
+            git show refs/card-feed-tip:forward_evidence.csv.gz | gunzip > data/processed/cbb_forward_evidence.csv
+          else
+            git show refs/card-feed-tip:forward_evidence.csv > data/processed/cbb_forward_evidence.csv
+          fi
           echo "Ledger: $(( $(wc -l < data/processed/cbb_forward_evidence.csv) - 1 )) rows."
           # The newest completed run that still holds an unexpired inputs
           # artifact; a run can finish without one (a capture-only or early
