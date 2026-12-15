@@ -1,9 +1,10 @@
 {
- "as_of": "2026-12-14",
- "picks": 586,
+ "as_of": "2026-12-15",
+ "picks": 588,
  "comments_read": 1,
  "outcomes": {
   "lost": 354,
+  "pending": 2,
   "unsettleable": 1,
   "won": 231
  },
@@ -12904,6 +12905,50 @@
    "result": "loss",
    "closeProbability": null,
    "clv": null
+  },
+  {
+   "date": "2026-12-15",
+   "slot": "morning",
+   "eventId": "a31d737016b0911c2caf5a7b321c0ee1",
+   "home": "UConn Huskies",
+   "away": "Delaware St Hornets",
+   "market": "spread_h1",
+   "segment": "h1",
+   "category": "ATS",
+   "selection": "home",
+   "line": -24.5,
+   "price": 145.0,
+   "betDownTo": 117.0,
+   "book": "bovada",
+   "model": 0.19634387099651474,
+   "edge": 0.1860300871048064,
+   "tier": "high_major",
+   "outcome": "pending",
+   "result": null,
+   "closeProbability": null,
+   "clv": null
+  },
+  {
+   "date": "2026-12-15",
+   "slot": "morning",
+   "eventId": "4093bbec3321c59e85d15d1ed16da3f6",
+   "home": "Evansville Purple Aces",
+   "away": "Drake Bulldogs",
+   "market": "moneyline",
+   "segment": "game",
+   "category": "Straight up",
+   "selection": "home",
+   "line": null,
+   "price": 150.0,
+   "betDownTo": 148.0,
+   "book": "hardrockbet",
+   "model": 0.5499001446753434,
+   "edge": 0.029435052399457096,
+   "tier": "mid_major",
+   "outcome": "pending",
+   "result": null,
+   "closeProbability": 0.4009,
+   "clv": 0.0009
   }
  ],
  "notes": [

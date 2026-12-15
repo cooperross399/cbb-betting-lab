@@ -585,3 +585,5 @@ slate_date,card_slot,event_id,commence_time,home_team,away_team,market,segment,p
 2026-12-12,morning,baeb97a452f96a15e335524f4d18e512,2026-12-12T19:00:00Z,Eastern Michigan Eagles,Central Michigan Chippewas,moneyline,game,,home,,-240.0,-240.0,fanduel,0.7707252019277734,0.020222245173247888,mid_major,state
 2026-12-12,morning,62044ddaf042fbb92d821ff42619e810,2026-12-12T19:00:00Z,Western Michigan Broncos,Toledo Rockets,spread,game,,home,-2.5,-110.0,-110.0,circasports,0.5839150598335685,0.020584666255224482,mid_major,state
 2026-12-13,evening,3e3a3dab5ec81475b824a5695d5c49af,2026-12-13T23:00:00Z,Iowa State Cyclones,North Carolina Central Eagles,spread_h1,h1,,away,21.5,120.0,108.0,bovada,0.6422602936900912,0.12611418442208455,high_major,state
+2026-12-15,morning,a31d737016b0911c2caf5a7b321c0ee1,2026-12-16T00:00:00Z,UConn Huskies,Delaware St Hornets,spread_h1,h1,,home,-24.5,145.0,117.0,bovada,0.19634387099651474,0.1860300871048064,high_major,state
+2026-12-15,morning,4093bbec3321c59e85d15d1ed16da3f6,2026-12-16T01:00:00Z,Evansville Purple Aces,Drake Bulldogs,moneyline,game,,home,,150.0,148.0,hardrockbet,0.5499001446753434,0.029435052399457096,mid_major,state
