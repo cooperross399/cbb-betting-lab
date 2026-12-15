@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-15T06:46+00:00",
-  "captures": 630,
+  "as_of": "2026-12-15T07:41+00:00",
+  "captures": 631,
   "cells": [
     {
       "beat_close": 0.5909090909090909,
@@ -52,6 +52,21 @@
   "correction_factor": 1.8980067319667684,
   "current": [
     {
+      "american": 110,
+      "away_team": "Stony Brook Seawolves",
+      "book": "hardrockbet",
+      "books": 13,
+      "commence": "2026-12-15T23:00:00+00:00",
+      "edge": 0.0253,
+      "event_id": "8a40d0329e1294fd429bb8fb430c9979",
+      "fair_american": 105,
+      "game": "Stony Brook Seawolves at Ohio State Buckeyes",
+      "home_team": "Ohio State Buckeyes",
+      "line": -20.5,
+      "market": "spread",
+      "selection": "home"
+    },
+    {
       "american": 100,
       "away_team": "Milwaukee Panthers",
       "book": "espnbet",
@@ -67,7 +82,7 @@
       "selection": "away"
     }
   ],
-  "latest_capture": "2026-12-15T06:41:31+00:00",
+  "latest_capture": "2026-12-15T07:35:33+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
