@@ -1461,6 +1461,18 @@ public blend weight let anyone back out KenPom's projected score; a layer in
 board and in the site history. Nothing priced, picked, registered or signed
 moves.
 
+### 2026-12-15: the site counts spread plays (decision 133)
+
+Cooper: *"how can we get to 52.4%"*, then *"sure"*. No projection beats the
+consensus spread, but the card's spread side graded at the best number any book
+offered when the card ran covered 58.7% of 368 low-major games and 53.2% of 787
+mid-major, against 49.9% of 671 high-major (forward ledger, 2 November to 14
+December; no demonstrated edge in any tier). The site's Record page now carries
+*Spread plays*: the spread call on mid- and low-major games only, at the best
+number (`settle_results.SPREAD_PLAY_TIERS`, `atsPlays`), counted from 16
+December, because the tiers were chosen on those games. Site only: nothing the
+card prices or picks moves, nothing is registered and no receipt is touched.
+
 ## Contract strings — never change these
 
 Cooper's scheduled routines hard-code these. Renaming any of them silently

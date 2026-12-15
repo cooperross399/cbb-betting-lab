@@ -79,7 +79,29 @@ def test_the_call_is_graded_at_the_best_number_and_both_tallies_are_kept(monkeyp
     assert (s["atsMarket"]["w"], s["atsMarket"]["l"]) == (0, 2)
     assert (s["atsStrong"]["w"], s["atsStrong"]["l"]) == (1, 0)
     first = body["games"][0]["markets"]["spread"]["call"]
-    assert first == {"side": "home", "line": -2.5, "price": -120, "strong": True, "result": "win"}
+    assert first == {"side": "home", "line": -2.5, "price": -120, "strong": True, "play": False, "result": "win"}
+
+
+def test_spread_plays_count_mid_and_low_major_from_the_start_date_only(monkeypatch):
+    """Decision 133: a call counts as a spread play on a game whose higher tier
+    is mid- or low-major, graded at the best number, from PLAYS_FROM on."""
+    def game(i, home_tier, away_tier):
+        return {"id": i, "home": {"abbr": f"H{i}"}, "away": {"abbr": f"A{i}"}, "tiers": {"home": home_tier, "away": away_tier},
+                "spread": {"current": -3.5, "proj": -8.0, "homePrice": -110,
+                           "best": {"home": {"line": -2.5, "price": -110}, "away": {"line": 4.0, "price": -110}}}}
+    board = {"teams": {}, "games": [game("1", "mid_major", "low_major"), game("2", "low_major", "low_major"),
+                                    game("3", "high_major", "low_major"), {**game("4", None, None), "tiers": None}]}
+    finals = {str(i): {"home": 70, "away": 67, "finish": "REG"} for i in range(1, 5)}
+    monkeypatch.setattr(SETTLE, "finals", lambda sport, day: finals)
+    monkeypatch.setattr(SETTLE, "CAPTURES", None)
+    body, _ = SETTLE.settle_day("cbb", SETTLE.PLAYS_FROM, board)
+    s = body["summary"]
+    assert (s["ats"]["w"], s["ats"]["l"]) == (4, 0)
+    assert (s["atsPlays"]["w"], s["atsPlays"]["l"]) == (2, 0)
+    assert [g["markets"]["spread"]["call"]["play"] for g in body["games"]] == [True, True, False, False]
+    before, _ = SETTLE.settle_day("cbb", date(2026, 12, 15), board)
+    assert (before["summary"]["atsPlays"]["w"], before["summary"]["atsPlays"]["l"]) == (0, 0)
+    assert "atsPlays" in SETTLE.SEASON_KEYS
 
 
 def test_the_capture_store_gives_the_best_number_before_the_board_froze():
