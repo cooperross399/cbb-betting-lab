@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-15T22:46+00:00",
-  "captures": 643,
+  "as_of": "2026-12-16T02:27+00:00",
+  "captures": 644,
   "cells": [
     {
       "beat_close": 0.5955056179775281,
@@ -38,20 +38,51 @@
       "ungraded": 28
     },
     {
-      "beat_close": 0.8,
-      "games": 4,
-      "graded": 5,
+      "beat_close": 0.6,
+      "games": 9,
+      "graded": 10,
       "high": null,
       "low": null,
-      "mean": 0.009641947613628554,
-      "shops": 7,
+      "mean": -0.009111584276282624,
+      "shops": 16,
       "tier": "unplaced",
-      "ungraded": 2
+      "ungraded": 6
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [],
-  "latest_capture": "2026-12-15T22:41:39+00:00",
+  "current": [
+    {
+      "american": 105,
+      "away_team": "Albany Great Danes",
+      "book": "hardrockbet",
+      "books": 13,
+      "commence": "2026-12-17T00:00:00+00:00",
+      "edge": 0.025,
+      "event_id": "35a2be91cee6b1e46f81cdca993942da",
+      "fair_american": 100,
+      "game": "Albany Great Danes at St. Bonaventure Bonnies",
+      "home_team": "St. Bonaventure Bonnies",
+      "line": 142.5,
+      "market": "total_points",
+      "selection": "under"
+    },
+    {
+      "american": -285,
+      "away_team": "Alabama Crimson Tide",
+      "book": "betmgm",
+      "books": 13,
+      "commence": "2026-12-17T00:00:00+00:00",
+      "edge": 0.0212,
+      "event_id": "bd1ff81ba9c728326c091d9a97660538",
+      "fair_american": -310,
+      "game": "Alabama Crimson Tide at South Florida Bulls",
+      "home_team": "South Florida Bulls",
+      "line": null,
+      "market": "moneyline",
+      "selection": "away"
+    }
+  ],
+  "latest_capture": "2026-12-16T02:20:14+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
