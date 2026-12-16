@@ -1,8 +1,24 @@
 {
   "alert_edge": 0.03,
-  "alerts": [],
-  "as_of": "2026-12-16T05:07+00:00",
-  "captures": 649,
+  "alerts": [
+    {
+      "american": 140,
+      "away_team": "Louisiana Tech Bulldogs",
+      "book": "hardrockbet",
+      "books": 18,
+      "commence": "2026-12-17T01:30:00+00:00",
+      "edge": 0.0348,
+      "event_id": "af8483d8a7159f73fddd74979251ea1a",
+      "fair_american": 132,
+      "game": "Louisiana Tech Bulldogs at Troy Trojans",
+      "home_team": "Troy Trojans",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    }
+  ],
+  "as_of": "2026-12-16T06:02+00:00",
+  "captures": 650,
   "cells": [
     {
       "beat_close": 0.5955056179775281,
@@ -67,6 +83,21 @@
       "selection": "under"
     },
     {
+      "american": 185,
+      "away_team": "Ohio Bobcats",
+      "book": "ballybet",
+      "books": 18,
+      "commence": "2026-12-17T00:00:00+00:00",
+      "edge": 0.0217,
+      "event_id": "5ed4a21cc3de82f1403baa11bb6973d3",
+      "fair_american": 179,
+      "game": "Ohio Bobcats at Ball State Cardinals",
+      "home_team": "Ball State Cardinals",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    },
+    {
       "american": 105,
       "away_team": "Oral Roberts Golden Eagles",
       "book": "betparx",
@@ -80,9 +111,24 @@
       "line": -24.5,
       "market": "spread",
       "selection": "home"
+    },
+    {
+      "american": 140,
+      "away_team": "Louisiana Tech Bulldogs",
+      "book": "hardrockbet",
+      "books": 18,
+      "commence": "2026-12-17T01:30:00+00:00",
+      "edge": 0.0348,
+      "event_id": "af8483d8a7159f73fddd74979251ea1a",
+      "fair_american": 132,
+      "game": "Louisiana Tech Bulldogs at Troy Trojans",
+      "home_team": "Troy Trojans",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-16T05:03:29+00:00",
+  "latest_capture": "2026-12-16T05:56:42+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
