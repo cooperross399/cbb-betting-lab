@@ -1,39 +1,8 @@
 {
   "alert_edge": 0.03,
-  "alerts": [
-    {
-      "american": -150,
-      "away_team": "Akron Zips",
-      "book": "hardrockbet",
-      "books": 18,
-      "commence": "2026-12-16T23:30:00+00:00",
-      "edge": 0.0405,
-      "event_id": "770069fe11019e352e1d0e73da77840c",
-      "fair_american": -166,
-      "game": "Akron Zips at Buffalo Bulls",
-      "home_team": "Buffalo Bulls",
-      "line": null,
-      "market": "moneyline",
-      "selection": "away"
-    },
-    {
-      "american": -176,
-      "away_team": "Alabama St Hornets",
-      "book": "fanduel",
-      "books": 6,
-      "commence": "2026-12-17T00:00:00+00:00",
-      "edge": 0.0375,
-      "event_id": "bd4a008c93901f59cd2d1bcd340a0548",
-      "fair_american": -196,
-      "game": "Alabama St Hornets at West Florida Argonauts",
-      "home_team": "West Florida Argonauts",
-      "line": null,
-      "market": "moneyline",
-      "selection": "home"
-    }
-  ],
-  "as_of": "2026-12-16T03:47+00:00",
-  "captures": 646,
+  "alerts": [],
+  "as_of": "2026-12-16T04:27+00:00",
+  "captures": 647,
   "cells": [
     {
       "beat_close": 0.5955056179775281,
@@ -83,36 +52,6 @@
   "correction_factor": 1.8980067319667684,
   "current": [
     {
-      "american": -150,
-      "away_team": "Akron Zips",
-      "book": "hardrockbet",
-      "books": 18,
-      "commence": "2026-12-16T23:30:00+00:00",
-      "edge": 0.0405,
-      "event_id": "770069fe11019e352e1d0e73da77840c",
-      "fair_american": -166,
-      "game": "Akron Zips at Buffalo Bulls",
-      "home_team": "Buffalo Bulls",
-      "line": null,
-      "market": "moneyline",
-      "selection": "away"
-    },
-    {
-      "american": -176,
-      "away_team": "Alabama St Hornets",
-      "book": "fanduel",
-      "books": 6,
-      "commence": "2026-12-17T00:00:00+00:00",
-      "edge": 0.0375,
-      "event_id": "bd4a008c93901f59cd2d1bcd340a0548",
-      "fair_american": -196,
-      "game": "Alabama St Hornets at West Florida Argonauts",
-      "home_team": "West Florida Argonauts",
-      "line": null,
-      "market": "moneyline",
-      "selection": "home"
-    },
-    {
       "american": 105,
       "away_team": "Albany Great Danes",
       "book": "hardrockbet",
@@ -126,9 +65,24 @@
       "line": 142.5,
       "market": "total_points",
       "selection": "under"
+    },
+    {
+      "american": 105,
+      "away_team": "Oral Roberts Golden Eagles",
+      "book": "betparx",
+      "books": 19,
+      "commence": "2026-12-17T01:00:00+00:00",
+      "edge": 0.025,
+      "event_id": "7cfc39abd3a0663966fb5db36c3f3d2c",
+      "fair_american": -100,
+      "game": "Oral Roberts Golden Eagles at Oklahoma St Cowboys",
+      "home_team": "Oklahoma St Cowboys",
+      "line": -24.5,
+      "market": "spread",
+      "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-16T03:42:22+00:00",
+  "latest_capture": "2026-12-16T04:21:13+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
