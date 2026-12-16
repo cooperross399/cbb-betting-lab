@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-16T02:27+00:00",
-  "captures": 644,
+  "as_of": "2026-12-16T02:45+00:00",
+  "captures": 645,
   "cells": [
     {
       "beat_close": 0.5955056179775281,
@@ -65,24 +65,9 @@
       "line": 142.5,
       "market": "total_points",
       "selection": "under"
-    },
-    {
-      "american": -285,
-      "away_team": "Alabama Crimson Tide",
-      "book": "betmgm",
-      "books": 13,
-      "commence": "2026-12-17T00:00:00+00:00",
-      "edge": 0.0212,
-      "event_id": "bd1ff81ba9c728326c091d9a97660538",
-      "fair_american": -310,
-      "game": "Alabama Crimson Tide at South Florida Bulls",
-      "home_team": "South Florida Bulls",
-      "line": null,
-      "market": "moneyline",
-      "selection": "away"
     }
   ],
-  "latest_capture": "2026-12-16T02:20:14+00:00",
+  "latest_capture": "2026-12-16T02:41:20+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
