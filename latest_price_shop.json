@@ -1,24 +1,8 @@
 {
   "alert_edge": 0.03,
-  "alerts": [
-    {
-      "american": 100,
-      "away_team": "Charleston Southern Buccaneers",
-      "book": "hardrockbet",
-      "books": 5,
-      "commence": "2026-12-17T00:00:00+00:00",
-      "edge": 0.0301,
-      "event_id": "5a6fcf2e596c7207f2c877abed1fabdc",
-      "fair_american": -106,
-      "game": "Charleston Southern Buccaneers at North Florida Ospreys",
-      "home_team": "North Florida Ospreys",
-      "line": 2.5,
-      "market": "spread",
-      "selection": "away"
-    }
-  ],
-  "as_of": "2026-12-16T17:47+00:00",
-  "captures": 660,
+  "alerts": [],
+  "as_of": "2026-12-16T19:01+00:00",
+  "captures": 661,
   "cells": [
     {
       "beat_close": 0.5824175824175825,
@@ -68,37 +52,22 @@
   "correction_factor": 1.8980067319667684,
   "current": [
     {
-      "american": 100,
-      "away_team": "Charleston Southern Buccaneers",
+      "american": 110,
+      "away_team": "Lipscomb Bisons",
       "book": "hardrockbet",
-      "books": 5,
-      "commence": "2026-12-17T00:00:00+00:00",
-      "edge": 0.0301,
-      "event_id": "5a6fcf2e596c7207f2c877abed1fabdc",
-      "fair_american": -106,
-      "game": "Charleston Southern Buccaneers at North Florida Ospreys",
-      "home_team": "North Florida Ospreys",
-      "line": 2.5,
+      "books": 13,
+      "commence": "2026-12-17T00:30:00+00:00",
+      "edge": 0.0256,
+      "event_id": "ef6578ae39d519b9df4a9232a6711f3c",
+      "fair_american": 105,
+      "game": "Lipscomb Bisons at Western Kentucky Hilltoppers",
+      "home_team": "Western Kentucky Hilltoppers",
+      "line": 14.5,
       "market": "spread",
       "selection": "away"
-    },
-    {
-      "american": -136,
-      "away_team": "Charleston Southern Buccaneers",
-      "book": "ballybet",
-      "books": 17,
-      "commence": "2026-12-17T00:00:00+00:00",
-      "edge": 0.0283,
-      "event_id": "5a6fcf2e596c7207f2c877abed1fabdc",
-      "fair_american": -145,
-      "game": "Charleston Southern Buccaneers at North Florida Ospreys",
-      "home_team": "North Florida Ospreys",
-      "line": null,
-      "market": "moneyline",
-      "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-16T17:41:44+00:00",
+  "latest_capture": "2026-12-16T18:55:00+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
