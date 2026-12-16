@@ -1,17 +1,17 @@
 {
- "as_of": "2026-12-15",
- "picks": 588,
+ "as_of": "2026-12-16",
+ "picks": 590,
  "comments_read": 1,
  "outcomes": {
-  "lost": 354,
+  "lost": 355,
   "pending": 2,
   "unsettleable": 1,
-  "won": 231
+  "won": 232
  },
  "clv": {
-  "picks": 341,
+  "picks": 342,
   "mean": -0.0013,
-  "beatClosePct": 50.4
+  "beatClosePct": 50.3
  },
  "rows": [
   {
@@ -12923,8 +12923,8 @@
    "model": 0.19634387099651474,
    "edge": 0.1860300871048064,
    "tier": "high_major",
-   "outcome": "pending",
-   "result": null,
+   "outcome": "won",
+   "result": "win",
    "closeProbability": null,
    "clv": null
   },
@@ -12945,10 +12945,54 @@
    "model": 0.5499001446753434,
    "edge": 0.029435052399457096,
    "tier": "mid_major",
+   "outcome": "lost",
+   "result": "loss",
+   "closeProbability": 0.3908,
+   "clv": -0.0092
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "morning",
+   "eventId": "770069fe11019e352e1d0e73da77840c",
+   "home": "Buffalo Bulls",
+   "away": "Akron Zips",
+   "market": "moneyline",
+   "segment": "game",
+   "category": "Straight up",
+   "selection": "home",
+   "line": null,
+   "price": 170.0,
+   "betDownTo": 168.0,
+   "book": "ballybet",
+   "model": 0.4238247202690349,
+   "edge": 0.03045453413865995,
+   "tier": "mid_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.3956,
-   "clv": -0.0044
+   "closeProbability": 0.3803,
+   "clv": 0.0099
+  },
+  {
+   "date": "2026-12-16",
+   "slot": "morning",
+   "eventId": "bd1ff81ba9c728326c091d9a97660538",
+   "home": "South Florida Bulls",
+   "away": "Alabama Crimson Tide",
+   "market": "alternate_spread",
+   "segment": "game",
+   "category": "ATS",
+   "selection": "away",
+   "line": -15.5,
+   "price": 360.0,
+   "betDownTo": 360.0,
+   "book": "fanduel",
+   "model": 0.2112900850889294,
+   "edge": 0.07115444703466123,
+   "tier": "high_major",
+   "outcome": "pending",
+   "result": null,
+   "closeProbability": 0.2198,
+   "clv": 0.0025
   }
  ],
  "notes": [
