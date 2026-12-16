@@ -1,8 +1,24 @@
 {
   "alert_edge": 0.03,
-  "alerts": [],
-  "as_of": "2026-12-16T13:48+00:00",
-  "captures": 658,
+  "alerts": [
+    {
+      "american": 300,
+      "away_team": "South Alabama Jaguars",
+      "book": "hardrockbet",
+      "books": 20,
+      "commence": "2026-12-17T01:00:00+00:00",
+      "edge": 0.0361,
+      "event_id": "6d2aee0f02711c56dbf46092ea388a29",
+      "fair_american": 286,
+      "game": "South Alabama Jaguars at Arkansas St Red Wolves",
+      "home_team": "Arkansas St Red Wolves",
+      "line": null,
+      "market": "moneyline",
+      "selection": "away"
+    }
+  ],
+  "as_of": "2026-12-16T17:21+00:00",
+  "captures": 659,
   "cells": [
     {
       "beat_close": 0.5824175824175825,
@@ -50,8 +66,24 @@
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [],
-  "latest_capture": "2026-12-16T13:41:44+00:00",
+  "current": [
+    {
+      "american": 300,
+      "away_team": "South Alabama Jaguars",
+      "book": "hardrockbet",
+      "books": 20,
+      "commence": "2026-12-17T01:00:00+00:00",
+      "edge": 0.0361,
+      "event_id": "6d2aee0f02711c56dbf46092ea388a29",
+      "fair_american": 286,
+      "game": "South Alabama Jaguars at Arkansas St Red Wolves",
+      "home_team": "Arkansas St Red Wolves",
+      "line": null,
+      "market": "moneyline",
+      "selection": "away"
+    }
+  ],
+  "latest_capture": "2026-12-16T17:15:00+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
