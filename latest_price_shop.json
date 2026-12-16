@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-16T21:08+00:00",
-  "captures": 665,
+  "as_of": "2026-12-16T21:47+00:00",
+  "captures": 666,
   "cells": [
     {
       "beat_close": 0.5824175824175825,
@@ -50,8 +50,24 @@
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [],
-  "latest_capture": "2026-12-16T21:02:42+00:00",
+  "current": [
+    {
+      "american": 105,
+      "away_team": "Tenn-Martin Skyhawks",
+      "book": "fanatics",
+      "books": 18,
+      "commence": "2026-12-16T23:30:00+00:00",
+      "edge": 0.0203,
+      "event_id": "bfcd465ce0b4f3b26eba852fddb40e69",
+      "fair_american": 101,
+      "game": "Tenn-Martin Skyhawks at Penn State Nittany Lions",
+      "home_team": "Penn State Nittany Lions",
+      "line": -9.5,
+      "market": "spread",
+      "selection": "home"
+    }
+  ],
+  "latest_capture": "2026-12-16T21:41:41+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
