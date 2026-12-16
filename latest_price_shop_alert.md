@@ -1,5 +1,5 @@
-**CBB price shop: 1 new price(s) at least 3% better than the market's fair price** (prices as of Wed 12:15 PM ET)
+**CBB price shop: 1 new price(s) at least 3% better than the market's fair price** (prices as of Wed 12:41 PM ET)
 
-- South Alabama Jaguars at Arkansas St Red Wolves, South Alabama Jaguars moneyline: **+300 at hardrockbet** (fair +286, +3.6%; 20 books), tip Wed 8:00 PM ET
+- Charleston Southern Buccaneers at North Florida Ospreys, Charleston Southern Buccaneers +2.5: **+100 at hardrockbet** (fair -106, +3.0%; 5 books), tip Wed 7:00 PM ET
 
 A slow book, not a model pick: no model is read and nothing is staked. Prices move; check the book before betting.
