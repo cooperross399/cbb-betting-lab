@@ -1,24 +1,8 @@
 {
   "alert_edge": 0.03,
-  "alerts": [
-    {
-      "american": -111,
-      "away_team": "Bellarmine Knights",
-      "book": "courtside",
-      "books": 7,
-      "commence": "2026-12-17T01:00:00+00:00",
-      "edge": 0.0363,
-      "event_id": "8a16eaa7faff2b27d17e82645b5de153",
-      "fair_american": -120,
-      "game": "Bellarmine Knights at Southern Indiana Screaming Eagles",
-      "home_team": "Southern Indiana Screaming Eagles",
-      "line": 138.5,
-      "market": "total_points",
-      "selection": "under"
-    }
-  ],
-  "as_of": "2026-12-16T06:36+00:00",
-  "captures": 651,
+  "alerts": [],
+  "as_of": "2026-12-16T07:02+00:00",
+  "captures": 652,
   "cells": [
     {
       "beat_close": 0.5955056179775281,
@@ -98,7 +82,7 @@
       "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-16T06:31:46+00:00",
+  "latest_capture": "2026-12-16T06:57:51+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
