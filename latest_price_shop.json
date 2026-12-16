@@ -1,8 +1,24 @@
 {
   "alert_edge": 0.03,
-  "alerts": [],
-  "as_of": "2026-12-16T08:08+00:00",
-  "captures": 655,
+  "alerts": [
+    {
+      "american": -165,
+      "away_team": "Longwood Lancers",
+      "book": "rebet",
+      "books": 11,
+      "commence": "2026-12-17T00:00:00+00:00",
+      "edge": 0.0436,
+      "event_id": "2d4dc7d7f7caafd393fee14da5cf4cf5",
+      "fair_american": -186,
+      "game": "Longwood Lancers at Elon Phoenix",
+      "home_team": "Elon Phoenix",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    }
+  ],
+  "as_of": "2026-12-16T08:36+00:00",
+  "captures": 656,
   "cells": [
     {
       "beat_close": 0.5955056179775281,
@@ -52,6 +68,21 @@
   "correction_factor": 1.8980067319667684,
   "current": [
     {
+      "american": -165,
+      "away_team": "Longwood Lancers",
+      "book": "rebet",
+      "books": 11,
+      "commence": "2026-12-17T00:00:00+00:00",
+      "edge": 0.0436,
+      "event_id": "2d4dc7d7f7caafd393fee14da5cf4cf5",
+      "fair_american": -186,
+      "game": "Longwood Lancers at Elon Phoenix",
+      "home_team": "Elon Phoenix",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    },
+    {
       "american": -111,
       "away_team": "Bellarmine Knights",
       "book": "courtside",
@@ -82,7 +113,7 @@
       "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-16T08:00:46+00:00",
+  "latest_capture": "2026-12-16T08:30:00+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
