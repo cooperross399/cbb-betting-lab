@@ -1,24 +1,8 @@
 {
   "alert_edge": 0.03,
-  "alerts": [
-    {
-      "american": -125,
-      "away_team": "Manhattan Jaspers",
-      "book": "betparx",
-      "books": 17,
-      "commence": "2026-12-18T00:00:00+00:00",
-      "edge": 0.035,
-      "event_id": "b073759c046ab523e4ab20bf76781c0d",
-      "fair_american": -135,
-      "game": "Manhattan Jaspers at Wagner Seahawks",
-      "home_team": "Wagner Seahawks",
-      "line": null,
-      "market": "moneyline",
-      "selection": "home"
-    }
-  ],
-  "as_of": "2026-12-17T20:18+00:00",
-  "captures": 679,
+  "alerts": [],
+  "as_of": "2026-12-17T21:20+00:00",
+  "captures": 680,
   "cells": [
     {
       "beat_close": 0.5894736842105263,
@@ -66,54 +50,8 @@
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [
-    {
-      "american": -125,
-      "away_team": "Manhattan Jaspers",
-      "book": "betparx",
-      "books": 17,
-      "commence": "2026-12-18T00:00:00+00:00",
-      "edge": 0.035,
-      "event_id": "b073759c046ab523e4ab20bf76781c0d",
-      "fair_american": -135,
-      "game": "Manhattan Jaspers at Wagner Seahawks",
-      "home_team": "Wagner Seahawks",
-      "line": null,
-      "market": "moneyline",
-      "selection": "home"
-    },
-    {
-      "american": 100,
-      "away_team": "Green Bay Phoenix",
-      "book": "hardrockbet",
-      "books": 20,
-      "commence": "2026-12-18T01:00:00+00:00",
-      "edge": 0.0232,
-      "event_id": "5dc483657b85ab36080abe90f40b9672",
-      "fair_american": -105,
-      "game": "Green Bay Phoenix at North Dakota Fighting Hawks",
-      "home_team": "North Dakota Fighting Hawks",
-      "line": null,
-      "market": "moneyline",
-      "selection": "away"
-    },
-    {
-      "american": -110,
-      "away_team": "Utah Tech Trailblazers",
-      "book": "fanatics",
-      "books": 3,
-      "commence": "2026-12-19T01:00:00+00:00",
-      "edge": 0.0206,
-      "event_id": "a440bbec847705848c55d9e6f4c7df64",
-      "fair_american": -115,
-      "game": "Utah Tech Trailblazers at UC Riverside Highlanders",
-      "home_team": "UC Riverside Highlanders",
-      "line": 154.0,
-      "market": "total_points",
-      "selection": "over"
-    }
-  ],
-  "latest_capture": "2026-12-17T20:13:45+00:00",
+  "current": [],
+  "latest_capture": "2026-12-17T21:13:57+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
