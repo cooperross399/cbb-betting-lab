@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-17T01:19+00:00",
-  "captures": 671,
+  "as_of": "2026-12-17T02:19+00:00",
+  "captures": 672,
   "cells": [
     {
       "beat_close": 0.5824175824175825,
@@ -38,13 +38,13 @@
       "ungraded": 28
     },
     {
-      "beat_close": 0.631578947368421,
-      "games": 14,
-      "graded": 19,
+      "beat_close": 0.6,
+      "games": 15,
+      "graded": 20,
       "high": null,
       "low": null,
-      "mean": -0.003508391635955446,
-      "shops": 23,
+      "mean": -0.004445948309396747,
+      "shops": 24,
       "tier": "unplaced",
       "ungraded": 4
     }
@@ -52,22 +52,22 @@
   "correction_factor": 1.8980067319667684,
   "current": [
     {
-      "american": -375,
-      "away_team": "Nicholls St Colonels",
-      "book": "betmgm",
-      "books": 6,
-      "commence": "2026-12-18T01:30:00+00:00",
-      "edge": 0.0292,
-      "event_id": "9b72e676273c1fcced1a1edf8cc8996f",
-      "fair_american": -433,
-      "game": "Nicholls St Colonels at Houston Christian Huskies",
-      "home_team": "Houston Christian Huskies",
+      "american": 240,
+      "away_team": "North Carolina A&T Aggies",
+      "book": "hardrockbet",
+      "books": 12,
+      "commence": "2026-12-18T01:00:00+00:00",
+      "edge": 0.0273,
+      "event_id": "c52ccafedcf0cd491e822e00775c5f08",
+      "fair_american": 231,
+      "game": "North Carolina A&T Aggies at Howard Bison",
+      "home_team": "Howard Bison",
       "line": null,
       "market": "moneyline",
-      "selection": "home"
+      "selection": "away"
     }
   ],
-  "latest_capture": "2026-12-17T01:13:44+00:00",
+  "latest_capture": "2026-12-17T02:13:42+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
