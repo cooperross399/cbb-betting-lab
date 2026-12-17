@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-17T00:19+00:00",
-  "captures": 670,
+  "as_of": "2026-12-17T01:19+00:00",
+  "captures": 671,
   "cells": [
     {
       "beat_close": 0.5824175824175825,
@@ -38,20 +38,36 @@
       "ungraded": 28
     },
     {
-      "beat_close": 0.625,
-      "games": 11,
-      "graded": 16,
+      "beat_close": 0.631578947368421,
+      "games": 14,
+      "graded": 19,
       "high": null,
       "low": null,
-      "mean": -0.004834827717407585,
-      "shops": 19,
+      "mean": -0.003508391635955446,
+      "shops": 23,
       "tier": "unplaced",
-      "ungraded": 3
+      "ungraded": 4
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [],
-  "latest_capture": "2026-12-17T00:13:49+00:00",
+  "current": [
+    {
+      "american": -375,
+      "away_team": "Nicholls St Colonels",
+      "book": "betmgm",
+      "books": 6,
+      "commence": "2026-12-18T01:30:00+00:00",
+      "edge": 0.0292,
+      "event_id": "9b72e676273c1fcced1a1edf8cc8996f",
+      "fair_american": -433,
+      "game": "Nicholls St Colonels at Houston Christian Huskies",
+      "home_team": "Houston Christian Huskies",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    }
+  ],
+  "latest_capture": "2026-12-17T01:13:44+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
