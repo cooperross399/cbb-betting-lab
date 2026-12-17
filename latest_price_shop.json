@@ -1,24 +1,8 @@
 {
   "alert_edge": 0.03,
-  "alerts": [
-    {
-      "american": 220,
-      "away_team": "Middle Tennessee Blue Raiders",
-      "book": "hardrockbet",
-      "books": 20,
-      "commence": "2026-12-18T00:30:00+00:00",
-      "edge": 0.0574,
-      "event_id": "91065d73bb0760d7f2758c95207ba0bc",
-      "fair_american": 203,
-      "game": "Middle Tennessee Blue Raiders at UAB Blazers",
-      "home_team": "UAB Blazers",
-      "line": null,
-      "market": "moneyline",
-      "selection": "away"
-    }
-  ],
-  "as_of": "2026-12-17T18:20+00:00",
-  "captures": 677,
+  "alerts": [],
+  "as_of": "2026-12-17T19:19+00:00",
+  "captures": 678,
   "cells": [
     {
       "beat_close": 0.5894736842105263,
@@ -66,24 +50,8 @@
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [
-    {
-      "american": 220,
-      "away_team": "Middle Tennessee Blue Raiders",
-      "book": "hardrockbet",
-      "books": 20,
-      "commence": "2026-12-18T00:30:00+00:00",
-      "edge": 0.0574,
-      "event_id": "91065d73bb0760d7f2758c95207ba0bc",
-      "fair_american": 203,
-      "game": "Middle Tennessee Blue Raiders at UAB Blazers",
-      "home_team": "UAB Blazers",
-      "line": null,
-      "market": "moneyline",
-      "selection": "away"
-    }
-  ],
-  "latest_capture": "2026-12-17T18:13:46+00:00",
+  "current": [],
+  "latest_capture": "2026-12-17T19:13:39+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
