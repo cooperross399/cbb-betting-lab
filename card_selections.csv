@@ -589,3 +589,5 @@ slate_date,card_slot,event_id,commence_time,home_team,away_team,market,segment,p
 2026-12-15,morning,4093bbec3321c59e85d15d1ed16da3f6,2026-12-16T01:00:00Z,Evansville Purple Aces,Drake Bulldogs,moneyline,game,,home,,150.0,148.0,hardrockbet,0.5499001446753434,0.029435052399457096,mid_major,state
 2026-12-16,morning,bd1ff81ba9c728326c091d9a97660538,2026-12-17T00:00:00Z,South Florida Bulls,Alabama Crimson Tide,alternate_spread,game,,away,-15.5,360.0,360.0,fanduel,0.2112900850889294,0.07115444703466123,high_major,state
 2026-12-16,morning,770069fe11019e352e1d0e73da77840c,2026-12-16T23:30:00Z,Buffalo Bulls,Akron Zips,moneyline,game,,home,,170.0,168.0,ballybet,0.4238247202690349,0.03045453413865995,mid_major,state
+2026-12-17,morning,c52ccafedcf0cd491e822e00775c5f08,2026-12-18T01:00:00Z,Howard Bison,North Carolina A&T Aggies,moneyline,game,,home,,-230.0,-236.0,hardrockbet,0.7383727488429364,0.028916007360032303,mid_major,state
+2026-12-17,morning,b073759c046ab523e4ab20bf76781c0d,2026-12-18T00:00:00Z,Wagner Seahawks,Manhattan Jaspers,moneyline,game,,home,,-113.0,-113.0,fanduel,0.6339104619320908,0.02321778540315278,low_major,state
