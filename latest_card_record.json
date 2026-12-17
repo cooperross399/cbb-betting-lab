@@ -13013,8 +13013,8 @@
    "tier": "low_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.5739,
-   "clv": 0.0434
+   "closeProbability": 0.5676,
+   "clv": 0.0371
   },
   {
    "date": "2026-12-17",
@@ -13035,8 +13035,8 @@
    "tier": "mid_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.6978,
-   "clv": 0.0008
+   "closeProbability": 0.7183,
+   "clv": 0.0213
   }
  ],
  "notes": [

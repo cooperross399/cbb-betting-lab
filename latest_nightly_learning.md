@@ -20,9 +20,39 @@ Per tier, never pooled. These are forecast-accuracy figures on free data: they s
 
 ## What the ratings took from it
 
-Refitted on 1,794 game(s) this season, through 2026-12-15 (was 1,794, through 2026-12-15). 0 team(s) moved by 0.05 points per 100 or more.
+Refitted on 1,835 game(s) this season, through 2026-12-16 (was 1,794, through 2026-12-15). 246 team(s) moved by 0.05 points per 100 or more.
 
-Median share of each rating still carried by the preseason prior: offence 16% → 16%, defence 31% → 31%, tempo 16% → 16%. This falls as the season's results take over.
+Median share of each rating still carried by the preseason prior: offence 16% → 15%, defence 31% → 30%, tempo 16% → 15%. This falls as the season's results take over.
+
+**Biggest risers** (net rating, points per 100 on a neutral floor):
+
+| Team | Tier | Before | After | Change |
+|:---|:---|---:|---:|---:|
+| Florida International | mid-major | -3.75 | -1.36 | +2.39 |
+| Syracuse | high-major | +14.87 | +17.05 | +2.18 |
+| Arkansas State | mid-major | +0.96 | +3.12 | +2.16 |
+| San Francisco | mid-major | +1.72 | +3.70 | +1.98 |
+| Boise State | mid-major | +13.63 | +15.37 | +1.74 |
+| Tennessee | high-major | +18.48 | +20.08 | +1.60 |
+| Butler | high-major | +10.14 | +11.70 | +1.55 |
+| Coastal Carolina | mid-major | -8.66 | -7.24 | +1.42 |
+| Miami | high-major | +28.06 | +29.41 | +1.35 |
+| Southern | low-major | -13.31 | -12.19 | +1.11 |
+
+**Biggest fallers** (net rating, points per 100 on a neutral floor):
+
+| Team | Tier | Before | After | Change |
+|:---|:---|---:|---:|---:|
+| South Alabama | mid-major | -3.74 | -6.10 | -2.36 |
+| UCF | high-major | +14.56 | +12.25 | -2.30 |
+| Canisius | low-major | -23.62 | -25.62 | -2.01 |
+| Utah Valley | low-major | +3.49 | +1.51 | -1.99 |
+| Texas State | mid-major | +13.01 | +11.07 | -1.94 |
+| Morehead State | low-major | -12.75 | -14.66 | -1.91 |
+| Georgia Southern | mid-major | -7.82 | -9.45 | -1.63 |
+| South Carolina Upstate | low-major | -16.42 | -17.91 | -1.48 |
+| UNC Asheville | low-major | -5.74 | -7.19 | -1.45 |
+| West Florida | unplaced | -7.96 | -9.21 | -1.25 |
 
 ## The other two learners
 
@@ -47,4 +77,4 @@ Median share of each rating still carried by the preseason prior: offence 16% �
 | 2026-12-13 | 36 | 11.99 | 12.64 | 80.6% | 16% |
 | 2026-12-14 | 16 | 9.24 | 13.96 | 81.2% | 16% |
 | 2026-12-15 | 45 | 8.83 | 12.51 | 91.1% | 16% |
-| 2026-12-16 | 53 | 10.40 | 16.04 | 88.7% | 16% |
+| 2026-12-16 | 53 | 10.40 | 16.04 | 88.7% | 15% |

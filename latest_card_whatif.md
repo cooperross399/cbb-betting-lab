@@ -2,14 +2,14 @@
 
 Each slot's candidates (every wager that cleared the flat 2% bar and every gate except the stricter bars) replayed through the card's rules as they stand today, and again with each rule switched the other way, one at a time. Graded by the forward ledger's settlement at the candidate's own price, sized on the record's 1u ladder. **Per tier; the column under each rule is what switching it would have changed**, in units. A small sample, and not a demonstrated effect either way.
 
-**Window:** 2026-11-26 to 2026-12-17 (22 slate day(s), 964 candidate(s)).
+**Window:** 2026-11-26 to 2026-12-17 (22 slate day(s), 974 candidate(s)).
 
 | Variant | high-major | mid-major | low-major |
 |:---|---:|---:|---:|
 | Today's card | 5-5-0 +2.16u (+24.5%, n=10) | 22-15-0 +9.33u (+18.7%, n=37, 1 pending) | 22-14-0 +6.88u (+13.9%, n=36, 1 pending) |
-| Without: 5% bar on alt ladders and team totals (decision 116) | 9-6-0 +5.66u (+31.6%, n=15) | 23-18-0 +6.05u (+11.2%, n=41, 1 pending) | 62-39-0 -9.64u (-4.6%, n=101, 2 pending) |
+| Without: 5% bar on alt ladders and team totals (decision 116) | 9-6-0 +5.66u (+31.6%, n=15) | 23-18-0 +6.05u (+11.2%, n=41, 1 pending) | 62-39-0 -9.64u (-4.6%, n=101, 3 pending) |
 | With: 4% bar at -150 or shorter (decision 116, off since 120) | 5-5-0 +2.16u (+24.5%, n=10) | 14-13-0 +4.32u (+16.2%, n=27) | 20-12-0 +10.43u (+26.8%, n=32, 1 pending) |
-| Without: 6% bar on the evening card's new games (decisions 116, 130) | 7-5-0 +3.21u (+32.8%, n=12) | 25-20-0 +8.34u (+15.2%, n=45, 1 pending) | 32-18-0 +9.24u (+15.8%, n=50, 1 pending) |
+| Without: 6% bar on the evening card's new games (decisions 116, 130) | 7-5-0 +3.21u (+32.8%, n=12) | 25-20-0 +8.34u (+15.2%, n=45, 1 pending) | 32-18-0 +9.24u (+15.8%, n=50, 2 pending) |
 | Without: evening re-lists only at the morning's number (decision 116) | 5-5-0 +2.16u (+24.5%, n=10) | 22-15-0 +9.33u (+18.7%, n=37, 1 pending) | 22-14-0 +6.88u (+13.9%, n=36, 1 pending) |
 | Without: 7% bar on alt spreads at +200 or longer (decision 120) | 6-7-0 +2.46u (+23.2%, n=13) | 22-15-0 +9.33u (+18.7%, n=37, 1 pending) | 23-15-0 +7.28u (+14.2%, n=38, 1 pending) |
 | Without: big edges shrunk, moneylines first, for a game's slot (decision 120) | 5-5-0 +2.16u (+24.5%, n=10) | 22-15-0 +9.33u (+18.7%, n=37, 1 pending) | 22-14-0 +6.83u (+13.8%, n=36, 1 pending) |
