@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-18T02:20+00:00",
-  "captures": 685,
+  "as_of": "2026-12-18T03:19+00:00",
+  "captures": 686,
   "cells": [
     {
       "beat_close": 0.5894736842105263,
@@ -50,8 +50,24 @@
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [],
-  "latest_capture": "2026-12-18T02:13:59+00:00",
+  "current": [
+    {
+      "american": -188,
+      "away_team": "Le Moyne Dolphins",
+      "book": "fanduel",
+      "books": 6,
+      "commence": "2026-12-19T00:00:00+00:00",
+      "edge": 0.0202,
+      "event_id": "7df21b8fa29050d92981af022946bf16",
+      "fair_american": -199,
+      "game": "Le Moyne Dolphins at Saint Peter's Peacocks",
+      "home_team": "Saint Peter's Peacocks",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    }
+  ],
+  "latest_capture": "2026-12-18T03:13:50+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
