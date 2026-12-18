@@ -1,9 +1,10 @@
 {
  "as_of": "2026-12-18",
- "picks": 592,
+ "picks": 593,
  "comments_read": 1,
  "outcomes": {
   "lost": 358,
+  "pending": 1,
   "unsettleable": 1,
   "won": 233
  },
@@ -13036,6 +13037,28 @@
    "result": "win",
    "closeProbability": 0.7286,
    "clv": 0.0316
+  },
+  {
+   "date": "2026-12-18",
+   "slot": "evening",
+   "eventId": "7c354cc49c8d3fae19d521b4e5bd4991",
+   "home": "Davidson Wildcats",
+   "away": "Drake Bulldogs",
+   "market": "alternate_spread",
+   "segment": "game",
+   "category": "ATS",
+   "selection": "home",
+   "line": -9.5,
+   "price": 275.0,
+   "betDownTo": 248.0,
+   "book": "hardrockbet",
+   "model": 0.38069295470082276,
+   "edge": 0.15401822242572183,
+   "tier": "mid_major",
+   "outcome": "pending",
+   "result": null,
+   "closeProbability": 0.3166,
+   "clv": 0.0499
   }
  ],
  "notes": [
