@@ -1,24 +1,8 @@
 {
   "alert_edge": 0.03,
-  "alerts": [
-    {
-      "american": 100,
-      "away_team": "Kentucky Wildcats",
-      "book": "williamhill_us",
-      "books": 11,
-      "commence": "2026-12-19T19:30:00+00:00",
-      "edge": 0.0331,
-      "event_id": "f585fc6bd512bd82b621b686993fa147",
-      "fair_american": -107,
-      "game": "Kentucky Wildcats at North Carolina Tar Heels",
-      "home_team": "North Carolina Tar Heels",
-      "line": null,
-      "market": "moneyline",
-      "selection": "away"
-    }
-  ],
-  "as_of": "2026-12-18T21:19+00:00",
-  "captures": 693,
+  "alerts": [],
+  "as_of": "2026-12-18T22:20+00:00",
+  "captures": 694,
   "cells": [
     {
       "beat_close": 0.5894736842105263,
@@ -68,22 +52,37 @@
   "correction_factor": 1.8980067319667684,
   "current": [
     {
-      "american": 100,
+      "american": 105,
       "away_team": "Kentucky Wildcats",
       "book": "williamhill_us",
-      "books": 11,
+      "books": 14,
       "commence": "2026-12-19T19:30:00+00:00",
-      "edge": 0.0331,
+      "edge": 0.0488,
       "event_id": "f585fc6bd512bd82b621b686993fa147",
-      "fair_american": -107,
+      "fair_american": -105,
       "game": "Kentucky Wildcats at North Carolina Tar Heels",
       "home_team": "North Carolina Tar Heels",
       "line": null,
       "market": "moneyline",
       "selection": "away"
+    },
+    {
+      "american": -215,
+      "away_team": "NC State Wolfpack",
+      "book": "espnbet",
+      "books": 5,
+      "commence": "2026-12-20T00:00:00+00:00",
+      "edge": 0.0216,
+      "event_id": "59c91a721ead513c9949ca3a2eacfa7c",
+      "fair_american": -230,
+      "game": "NC State Wolfpack at Ole Miss Rebels",
+      "home_team": "Ole Miss Rebels",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-18T21:13:49+00:00",
+  "latest_capture": "2026-12-18T22:13:50+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
