@@ -1,17 +1,16 @@
 {
- "as_of": "2026-12-17",
+ "as_of": "2026-12-18",
  "picks": 592,
  "comments_read": 1,
  "outcomes": {
-  "lost": 357,
-  "pending": 2,
+  "lost": 358,
   "unsettleable": 1,
-  "won": 232
+  "won": 233
  },
  "clv": {
-  "picks": 344,
-  "mean": -0.0012,
-  "beatClosePct": 50.6
+  "picks": 346,
+  "mean": -0.0009,
+  "beatClosePct": 50.9
  },
  "rows": [
   {
@@ -13011,10 +13010,10 @@
    "model": 0.6339104619320908,
    "edge": 0.02321778540315278,
    "tier": "low_major",
-   "outcome": "pending",
-   "result": null,
-   "closeProbability": 0.5676,
-   "clv": 0.0371
+   "outcome": "lost",
+   "result": "loss",
+   "closeProbability": 0.5711,
+   "clv": 0.0406
   },
   {
    "date": "2026-12-17",
@@ -13033,10 +13032,10 @@
    "model": 0.7383727488429364,
    "edge": 0.028916007360032303,
    "tier": "mid_major",
-   "outcome": "pending",
-   "result": null,
-   "closeProbability": 0.7183,
-   "clv": 0.0213
+   "outcome": "won",
+   "result": "win",
+   "closeProbability": 0.7286,
+   "clv": 0.0316
   }
  ],
  "notes": [

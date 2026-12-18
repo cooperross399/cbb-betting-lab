@@ -973,3 +973,9 @@ slate_date,card_slot,event_id,commence_time,home_team,away_team,market,segment,p
 2026-12-17,evening,2e39a0488f2eebbb3af4e406e50660a6,2026-12-18T02:30:00Z,Oregon St Beavers,Cleveland St Vikings,alternate_total_points,game,,under,157.5,mid_major,116.0,betrivers,0.4774901215812035,0.031378662615399566
 2026-12-17,evening,2e39a0488f2eebbb3af4e406e50660a6,2026-12-18T02:30:00Z,Oregon St Beavers,Cleveland St Vikings,alternate_total_points,game,,under,159.5,mid_major,-105.0,hardrockbet,0.5229610295338091,0.02101915289934153
 2026-12-17,evening,2e39a0488f2eebbb3af4e406e50660a6,2026-12-18T02:30:00Z,Oregon St Beavers,Cleveland St Vikings,alternate_total_points,game,,under,160.5,mid_major,-115.0,hardrockbet,0.5478885554854348,0.024313386342334598
+2026-12-18,morning,bd2c2fc8f3afd733d469c089f4ef6dec,2026-12-18T21:30:00Z,Nevada Wolf Pack,Colorado St Rams,alternate_spread,game,,home,-9.5,mid_major,220.0,betrivers,0.32414177034415725,0.037253665101303346
+2026-12-18,morning,b5a3f20449e902364f7a57c85db65d2e,2026-12-18T22:30:00Z,Indiana Hoosiers,Missouri Tigers,total_points_h1,h1,,under,70.5,high_major,105.0,bovada,0.4979777904261932,0.02085447037369592
+2026-12-18,morning,60a48c5a37aca1cc622e076146d2f8e7,2026-12-18T23:00:00Z,Florida Gators,Grand Canyon Antelopes,alternate_spread,game,,away,4.5,high_major,260.0,fanduel,0.28973158590595305,0.04303370926143102
+2026-12-18,morning,7c354cc49c8d3fae19d521b4e5bd4991,2026-12-19T00:00:00Z,Davidson Wildcats,Drake Bulldogs,alternate_spread,game,,home,3.5,mid_major,-260.0,bovada,0.7373001637738482,0.020877149840712983
+2026-12-18,morning,1d3bc2e639b0e9d8c10075719748d962,2026-12-19T00:00:00Z,Richmond Spiders,William & Mary Tribe,alternate_spread,game,,home,2.5,mid_major,-300.0,bovada,0.7663644445598546,0.021819259413139447
+2026-12-18,morning,419e518960c1105619f74f298465fcf7,2026-12-19T01:00:00Z,Bradley Braves,Belmont Bruins,alternate_spread,game,,away,2.5,mid_major,-190.0,bovada,0.67369932133982,0.02827791151867265
