@@ -1,57 +1,89 @@
 {
   "alert_edge": 0.03,
-  "alerts": [],
-  "as_of": "2026-12-18T20:24+00:00",
-  "captures": 692,
+  "alerts": [
+    {
+      "american": 100,
+      "away_team": "Kentucky Wildcats",
+      "book": "williamhill_us",
+      "books": 11,
+      "commence": "2026-12-19T19:30:00+00:00",
+      "edge": 0.0331,
+      "event_id": "f585fc6bd512bd82b621b686993fa147",
+      "fair_american": -107,
+      "game": "Kentucky Wildcats at North Carolina Tar Heels",
+      "home_team": "North Carolina Tar Heels",
+      "line": null,
+      "market": "moneyline",
+      "selection": "away"
+    }
+  ],
+  "as_of": "2026-12-18T21:19+00:00",
+  "captures": 693,
   "cells": [
     {
-      "beat_close": null,
-      "games": 0,
-      "graded": 0,
-      "high": null,
-      "low": null,
-      "mean": null,
-      "shops": 0,
+      "beat_close": 0.5894736842105263,
+      "games": 81,
+      "graded": 95,
+      "high": 0.17945328391521892,
+      "low": -0.06441679398418143,
+      "mean": 0.057518244965518744,
+      "shops": 143,
       "tier": "high_major",
-      "ungraded": 0
+      "ungraded": 48
     },
     {
-      "beat_close": null,
-      "games": 0,
-      "graded": 0,
-      "high": null,
-      "low": null,
-      "mean": null,
-      "shops": 0,
+      "beat_close": 0.6273291925465838,
+      "games": 137,
+      "graded": 161,
+      "high": 0.1015322912587683,
+      "low": -0.025752443950377193,
+      "mean": 0.03788992365419555,
+      "shops": 232,
       "tier": "mid_major",
-      "ungraded": 0
+      "ungraded": 71
     },
     {
-      "beat_close": null,
-      "games": 0,
-      "graded": 0,
+      "beat_close": 0.6593406593406593,
+      "games": 78,
+      "graded": 91,
+      "high": 0.0276225645221659,
+      "low": -0.012038760859939688,
+      "mean": 0.007791901831113106,
+      "shops": 121,
+      "tier": "low_major",
+      "ungraded": 30
+    },
+    {
+      "beat_close": 0.8,
+      "games": 4,
+      "graded": 5,
       "high": null,
       "low": null,
-      "mean": null,
-      "shops": 0,
-      "tier": "low_major",
-      "ungraded": 0
-    },
-    {
-      "beat_close": 0.6278409090909091,
-      "games": 300,
-      "graded": 352,
-      "high": 0.07929532130476669,
-      "low": -0.009285186164146218,
-      "mean": 0.03500506757031024,
-      "shops": 503,
+      "mean": 0.009641947613628554,
+      "shops": 7,
       "tier": "unplaced",
-      "ungraded": 151
+      "ungraded": 2
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [],
-  "latest_capture": "2026-12-18T20:14:02+00:00",
+  "current": [
+    {
+      "american": 100,
+      "away_team": "Kentucky Wildcats",
+      "book": "williamhill_us",
+      "books": 11,
+      "commence": "2026-12-19T19:30:00+00:00",
+      "edge": 0.0331,
+      "event_id": "f585fc6bd512bd82b621b686993fa147",
+      "fair_american": -107,
+      "game": "Kentucky Wildcats at North Carolina Tar Heels",
+      "home_team": "North Carolina Tar Heels",
+      "line": null,
+      "market": "moneyline",
+      "selection": "away"
+    }
+  ],
+  "latest_capture": "2026-12-18T21:13:49+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
