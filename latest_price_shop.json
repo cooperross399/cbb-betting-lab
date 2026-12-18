@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-18T22:20+00:00",
-  "captures": 694,
+  "as_of": "2026-12-18T23:20+00:00",
+  "captures": 695,
   "cells": [
     {
       "beat_close": 0.5894736842105263,
@@ -67,22 +67,22 @@
       "selection": "away"
     },
     {
-      "american": -215,
-      "away_team": "NC State Wolfpack",
-      "book": "espnbet",
+      "american": 320,
+      "away_team": "Baylor Bears",
+      "book": "williamhill_us",
       "books": 5,
-      "commence": "2026-12-20T00:00:00+00:00",
-      "edge": 0.0216,
-      "event_id": "59c91a721ead513c9949ca3a2eacfa7c",
-      "fair_american": -230,
-      "game": "NC State Wolfpack at Ole Miss Rebels",
-      "home_team": "Ole Miss Rebels",
+      "commence": "2026-12-20T03:00:00+00:00",
+      "edge": 0.0271,
+      "event_id": "1361e6368dd031f64992a6d73986af66",
+      "fair_american": 309,
+      "game": "Baylor Bears at Washington Huskies",
+      "home_team": "Washington Huskies",
       "line": null,
       "market": "moneyline",
       "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-18T22:13:50+00:00",
+  "latest_capture": "2026-12-18T23:13:54+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
