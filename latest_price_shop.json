@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-18T14:22+00:00",
-  "captures": 687,
+  "as_of": "2026-12-18T16:19+00:00",
+  "captures": 688,
   "cells": [
     {
       "beat_close": 0.5894736842105263,
@@ -52,22 +52,22 @@
   "correction_factor": 1.8980067319667684,
   "current": [
     {
-      "american": 100,
-      "away_team": "Iowa State Cyclones",
-      "book": "espnbet",
-      "books": 6,
-      "commence": "2026-12-19T02:30:00+00:00",
-      "edge": 0.0242,
-      "event_id": "1aa8345a100bf9aa48d06c559fa549df",
-      "fair_american": -105,
-      "game": "Iowa State Cyclones at Missouri St Bears",
-      "home_team": "Missouri St Bears",
-      "line": -30.5,
-      "market": "spread",
+      "american": -150,
+      "away_team": "Pepperdine Waves",
+      "book": "bovada",
+      "books": 20,
+      "commence": "2026-12-19T02:00:00+00:00",
+      "edge": 0.0262,
+      "event_id": "b086c07563af69d3df9b40177806b6d3",
+      "fair_american": -160,
+      "game": "Pepperdine Waves at Montana Grizzlies",
+      "home_team": "Montana Grizzlies",
+      "line": null,
+      "market": "moneyline",
       "selection": "away"
     }
   ],
-  "latest_capture": "2026-12-18T14:13:53+00:00",
+  "latest_capture": "2026-12-18T16:13:47+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
