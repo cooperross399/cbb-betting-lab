@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-18T16:19+00:00",
-  "captures": 688,
+  "as_of": "2026-12-18T17:20+00:00",
+  "captures": 689,
   "cells": [
     {
       "beat_close": 0.5894736842105263,
@@ -50,24 +50,8 @@
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [
-    {
-      "american": -150,
-      "away_team": "Pepperdine Waves",
-      "book": "bovada",
-      "books": 20,
-      "commence": "2026-12-19T02:00:00+00:00",
-      "edge": 0.0262,
-      "event_id": "b086c07563af69d3df9b40177806b6d3",
-      "fair_american": -160,
-      "game": "Pepperdine Waves at Montana Grizzlies",
-      "home_team": "Montana Grizzlies",
-      "line": null,
-      "market": "moneyline",
-      "selection": "away"
-    }
-  ],
-  "latest_capture": "2026-12-18T16:13:47+00:00",
+  "current": [],
+  "latest_capture": "2026-12-18T17:13:49+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
