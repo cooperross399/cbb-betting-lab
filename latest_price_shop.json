@@ -1,57 +1,57 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-18T19:20+00:00",
-  "captures": 691,
+  "as_of": "2026-12-18T20:24+00:00",
+  "captures": 692,
   "cells": [
     {
-      "beat_close": 0.5894736842105263,
-      "games": 81,
-      "graded": 95,
-      "high": 0.17945328391521892,
-      "low": -0.06441679398418143,
-      "mean": 0.057518244965518744,
-      "shops": 143,
-      "tier": "high_major",
-      "ungraded": 48
-    },
-    {
-      "beat_close": 0.6273291925465838,
-      "games": 137,
-      "graded": 161,
-      "high": 0.1015322912587683,
-      "low": -0.025752443950377193,
-      "mean": 0.03788992365419555,
-      "shops": 232,
-      "tier": "mid_major",
-      "ungraded": 71
-    },
-    {
-      "beat_close": 0.6593406593406593,
-      "games": 78,
-      "graded": 91,
-      "high": 0.0276225645221659,
-      "low": -0.012038760859939688,
-      "mean": 0.007791901831113106,
-      "shops": 121,
-      "tier": "low_major",
-      "ungraded": 30
-    },
-    {
-      "beat_close": 0.8,
-      "games": 4,
-      "graded": 5,
+      "beat_close": null,
+      "games": 0,
+      "graded": 0,
       "high": null,
       "low": null,
-      "mean": 0.009641947613628554,
-      "shops": 7,
+      "mean": null,
+      "shops": 0,
+      "tier": "high_major",
+      "ungraded": 0
+    },
+    {
+      "beat_close": null,
+      "games": 0,
+      "graded": 0,
+      "high": null,
+      "low": null,
+      "mean": null,
+      "shops": 0,
+      "tier": "mid_major",
+      "ungraded": 0
+    },
+    {
+      "beat_close": null,
+      "games": 0,
+      "graded": 0,
+      "high": null,
+      "low": null,
+      "mean": null,
+      "shops": 0,
+      "tier": "low_major",
+      "ungraded": 0
+    },
+    {
+      "beat_close": 0.6278409090909091,
+      "games": 300,
+      "graded": 352,
+      "high": 0.07929532130476669,
+      "low": -0.009285186164146218,
+      "mean": 0.03500506757031024,
+      "shops": 503,
       "tier": "unplaced",
-      "ungraded": 2
+      "ungraded": 151
     }
   ],
   "correction_factor": 1.8980067319667684,
   "current": [],
-  "latest_capture": "2026-12-18T19:13:56+00:00",
+  "latest_capture": "2026-12-18T20:14:02+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
