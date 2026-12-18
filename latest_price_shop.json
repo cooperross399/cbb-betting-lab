@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-18T03:19+00:00",
-  "captures": 686,
+  "as_of": "2026-12-18T14:22+00:00",
+  "captures": 687,
   "cells": [
     {
       "beat_close": 0.5894736842105263,
@@ -16,58 +16,58 @@
       "ungraded": 48
     },
     {
-      "beat_close": 0.6289308176100629,
-      "games": 135,
-      "graded": 159,
-      "high": 0.10306786680140026,
-      "low": -0.02561332349470425,
-      "mean": 0.038727271653348,
-      "shops": 230,
+      "beat_close": 0.6273291925465838,
+      "games": 137,
+      "graded": 161,
+      "high": 0.1015322912587683,
+      "low": -0.025752443950377193,
+      "mean": 0.03788992365419555,
+      "shops": 232,
       "tier": "mid_major",
       "ungraded": 71
     },
     {
-      "beat_close": 0.6477272727272727,
-      "games": 75,
-      "graded": 88,
-      "high": 0.02747638124281224,
-      "low": -0.013350794194788417,
-      "mean": 0.007062793524011912,
-      "shops": 117,
+      "beat_close": 0.6593406593406593,
+      "games": 78,
+      "graded": 91,
+      "high": 0.0276225645221659,
+      "low": -0.012038760859939688,
+      "mean": 0.007791901831113106,
+      "shops": 121,
       "tier": "low_major",
-      "ungraded": 29
+      "ungraded": 30
     },
     {
       "beat_close": 0.8,
-      "games": 9,
-      "graded": 10,
+      "games": 4,
+      "graded": 5,
       "high": null,
       "low": null,
-      "mean": 0.007838849002953873,
-      "shops": 13,
+      "mean": 0.009641947613628554,
+      "shops": 7,
       "tier": "unplaced",
-      "ungraded": 3
+      "ungraded": 2
     }
   ],
   "correction_factor": 1.8980067319667684,
   "current": [
     {
-      "american": -188,
-      "away_team": "Le Moyne Dolphins",
-      "book": "fanduel",
+      "american": 100,
+      "away_team": "Iowa State Cyclones",
+      "book": "espnbet",
       "books": 6,
-      "commence": "2026-12-19T00:00:00+00:00",
-      "edge": 0.0202,
-      "event_id": "7df21b8fa29050d92981af022946bf16",
-      "fair_american": -199,
-      "game": "Le Moyne Dolphins at Saint Peter's Peacocks",
-      "home_team": "Saint Peter's Peacocks",
-      "line": null,
-      "market": "moneyline",
-      "selection": "home"
+      "commence": "2026-12-19T02:30:00+00:00",
+      "edge": 0.0242,
+      "event_id": "1aa8345a100bf9aa48d06c559fa549df",
+      "fair_american": -105,
+      "game": "Iowa State Cyclones at Missouri St Bears",
+      "home_team": "Missouri St Bears",
+      "line": -30.5,
+      "market": "spread",
+      "selection": "away"
     }
   ],
-  "latest_capture": "2026-12-18T03:13:50+00:00",
+  "latest_capture": "2026-12-18T14:13:53+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
