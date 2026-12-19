@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-19T21:19+00:00",
-  "captures": 706,
+  "as_of": "2026-12-19T22:18+00:00",
+  "captures": 707,
   "cells": [
     {
       "beat_close": 0.5833333333333334,
@@ -38,36 +38,51 @@
       "ungraded": 30
     },
     {
-      "beat_close": 0.7857142857142857,
-      "games": 12,
-      "graded": 14,
+      "beat_close": 0.7058823529411765,
+      "games": 15,
+      "graded": 17,
       "high": null,
       "low": null,
-      "mean": 0.012009592237745654,
-      "shops": 20,
+      "mean": 0.13402434518244952,
+      "shops": 25,
       "tier": "unplaced",
-      "ungraded": 6
+      "ungraded": 8
     }
   ],
   "correction_factor": 1.8980067319667684,
   "current": [
     {
-      "american": 100,
-      "away_team": "Lamar Cardinals",
-      "book": "williamhill_us",
-      "books": 15,
-      "commence": "2026-12-19T21:30:00+00:00",
-      "edge": 0.0283,
-      "event_id": "225843d2b562ef8f8eeea0324db5aeb2",
-      "fair_american": -106,
-      "game": "Lamar Cardinals at Texas A&M-CC Islanders",
-      "home_team": "Texas A&M-CC Islanders",
+      "american": -110,
+      "away_team": "Stephen F. Austin Lumberjacks",
+      "book": "hardrockbet",
+      "books": 16,
+      "commence": "2026-12-19T22:30:00+00:00",
+      "edge": 0.0206,
+      "event_id": "89bedd1f0b144ce4a3483724d09104b9",
+      "fair_american": -115,
+      "game": "Stephen F. Austin Lumberjacks at UT Rio Grande Valley Vaqueros",
+      "home_team": "UT Rio Grande Valley Vaqueros",
+      "line": null,
+      "market": "moneyline",
+      "selection": "away"
+    },
+    {
+      "american": 245,
+      "away_team": "BYU Cougars",
+      "book": "betparx",
+      "books": 21,
+      "commence": "2026-12-20T03:00:00+00:00",
+      "edge": 0.0213,
+      "event_id": "7dc75447d34388632fb0c1557ee919d0",
+      "fair_american": 238,
+      "game": "BYU Cougars at San Diego St Aztecs",
+      "home_team": "San Diego St Aztecs",
       "line": null,
       "market": "moneyline",
       "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-19T21:14:01+00:00",
+  "latest_capture": "2026-12-19T22:13:39+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
