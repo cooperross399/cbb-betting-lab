@@ -1,24 +1,8 @@
 {
   "alert_edge": 0.03,
-  "alerts": [
-    {
-      "american": 525,
-      "away_team": "Gonzaga Bulldogs",
-      "book": "fanatics",
-      "books": 15,
-      "commence": "2026-12-19T22:00:00+00:00",
-      "edge": 2.125,
-      "event_id": "0b71f7ec8e8fa620cf7a96de634537c1",
-      "fair_american": 100,
-      "game": "Gonzaga Bulldogs at Michigan St Spartans",
-      "home_team": "Michigan St Spartans",
-      "line": null,
-      "market": "moneyline",
-      "selection": "away"
-    }
-  ],
-  "as_of": "2026-12-19T18:20+00:00",
-  "captures": 703,
+  "alerts": [],
+  "as_of": "2026-12-19T19:20+00:00",
+  "captures": 704,
   "cells": [
     {
       "beat_close": 0.5833333333333334,
@@ -60,45 +44,14 @@
       "high": null,
       "low": null,
       "mean": 0.005344030239746407,
-      "shops": 9,
+      "shops": 11,
       "tier": "unplaced",
-      "ungraded": 3
+      "ungraded": 5
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [
-    {
-      "american": -220,
-      "away_team": "West Florida Argonauts",
-      "book": "fanduel",
-      "books": 16,
-      "commence": "2026-12-19T19:00:00+00:00",
-      "edge": 0.0232,
-      "event_id": "83cc97ecefcdf9ec705b9483e04f40d2",
-      "fair_american": -237,
-      "game": "West Florida Argonauts at West Georgia Wolves",
-      "home_team": "West Georgia Wolves",
-      "line": null,
-      "market": "moneyline",
-      "selection": "home"
-    },
-    {
-      "american": 525,
-      "away_team": "Gonzaga Bulldogs",
-      "book": "fanatics",
-      "books": 15,
-      "commence": "2026-12-19T22:00:00+00:00",
-      "edge": 2.125,
-      "event_id": "0b71f7ec8e8fa620cf7a96de634537c1",
-      "fair_american": 100,
-      "game": "Gonzaga Bulldogs at Michigan St Spartans",
-      "home_team": "Michigan St Spartans",
-      "line": null,
-      "market": "moneyline",
-      "selection": "away"
-    }
-  ],
-  "latest_capture": "2026-12-19T18:13:49+00:00",
+  "current": [],
+  "latest_capture": "2026-12-19T19:14:00+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
