@@ -1,8 +1,24 @@
 {
   "alert_edge": 0.03,
-  "alerts": [],
-  "as_of": "2026-12-19T17:18+00:00",
-  "captures": 702,
+  "alerts": [
+    {
+      "american": 525,
+      "away_team": "Gonzaga Bulldogs",
+      "book": "fanatics",
+      "books": 15,
+      "commence": "2026-12-19T22:00:00+00:00",
+      "edge": 2.125,
+      "event_id": "0b71f7ec8e8fa620cf7a96de634537c1",
+      "fair_american": 100,
+      "game": "Gonzaga Bulldogs at Michigan St Spartans",
+      "home_team": "Michigan St Spartans",
+      "line": null,
+      "market": "moneyline",
+      "selection": "away"
+    }
+  ],
+  "as_of": "2026-12-19T18:20+00:00",
+  "captures": 703,
   "cells": [
     {
       "beat_close": 0.5833333333333334,
@@ -38,66 +54,51 @@
       "ungraded": 30
     },
     {
-      "beat_close": 0.8,
-      "games": 4,
-      "graded": 5,
+      "beat_close": 0.6666666666666666,
+      "games": 5,
+      "graded": 6,
       "high": null,
       "low": null,
-      "mean": 0.009641947613628554,
-      "shops": 7,
+      "mean": 0.005344030239746407,
+      "shops": 9,
       "tier": "unplaced",
-      "ungraded": 2
+      "ungraded": 3
     }
   ],
   "correction_factor": 1.8980067319667684,
   "current": [
     {
-      "american": 240,
-      "away_team": "Towson Tigers",
-      "book": "hardrockbet",
-      "books": 20,
-      "commence": "2026-12-19T20:30:00+00:00",
-      "edge": 0.0291,
-      "event_id": "19c0e93965b86b10a0ff1256101e74df",
-      "fair_american": 230,
-      "game": "Towson Tigers at George Mason Patriots",
-      "home_team": "George Mason Patriots",
+      "american": -220,
+      "away_team": "West Florida Argonauts",
+      "book": "fanduel",
+      "books": 16,
+      "commence": "2026-12-19T19:00:00+00:00",
+      "edge": 0.0232,
+      "event_id": "83cc97ecefcdf9ec705b9483e04f40d2",
+      "fair_american": -237,
+      "game": "West Florida Argonauts at West Georgia Wolves",
+      "home_team": "West Georgia Wolves",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    },
+    {
+      "american": 525,
+      "away_team": "Gonzaga Bulldogs",
+      "book": "fanatics",
+      "books": 15,
+      "commence": "2026-12-19T22:00:00+00:00",
+      "edge": 2.125,
+      "event_id": "0b71f7ec8e8fa620cf7a96de634537c1",
+      "fair_american": 100,
+      "game": "Gonzaga Bulldogs at Michigan St Spartans",
+      "home_team": "Michigan St Spartans",
       "line": null,
       "market": "moneyline",
       "selection": "away"
-    },
-    {
-      "american": -350,
-      "away_team": "Albany Great Danes",
-      "book": "fanduel",
-      "books": 17,
-      "commence": "2026-12-19T21:00:00+00:00",
-      "edge": 0.0204,
-      "event_id": "647016b9bbd87944f4270697055628ba",
-      "fair_american": -385,
-      "game": "Albany Great Danes at Drexel Dragons",
-      "home_team": "Drexel Dragons",
-      "line": null,
-      "market": "moneyline",
-      "selection": "home"
-    },
-    {
-      "american": -240,
-      "away_team": "Colorado Buffaloes",
-      "book": "fanduel",
-      "books": 19,
-      "commence": "2026-12-19T22:30:00+00:00",
-      "edge": 0.0243,
-      "event_id": "d0b9e15f683536172895c5f7ef61273a",
-      "fair_american": -261,
-      "game": "Colorado Buffaloes at Purdue Boilermakers",
-      "home_team": "Purdue Boilermakers",
-      "line": null,
-      "market": "moneyline",
-      "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-19T17:13:43+00:00",
+  "latest_capture": "2026-12-19T18:13:49+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
