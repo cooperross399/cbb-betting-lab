@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-18T23:20+00:00",
-  "captures": 695,
+  "as_of": "2026-12-19T00:20+00:00",
+  "captures": 696,
   "cells": [
     {
       "beat_close": 0.5894736842105263,
@@ -38,13 +38,13 @@
       "ungraded": 30
     },
     {
-      "beat_close": 0.8,
-      "games": 4,
-      "graded": 5,
+      "beat_close": 0.8333333333333334,
+      "games": 5,
+      "graded": 6,
       "high": null,
       "low": null,
-      "mean": 0.009641947613628554,
-      "shops": 7,
+      "mean": 0.013986942154545027,
+      "shops": 8,
       "tier": "unplaced",
       "ungraded": 2
     }
@@ -52,37 +52,37 @@
   "correction_factor": 1.8980067319667684,
   "current": [
     {
-      "american": 105,
-      "away_team": "Kentucky Wildcats",
-      "book": "williamhill_us",
-      "books": 14,
-      "commence": "2026-12-19T19:30:00+00:00",
-      "edge": 0.0488,
-      "event_id": "f585fc6bd512bd82b621b686993fa147",
-      "fair_american": -105,
-      "game": "Kentucky Wildcats at North Carolina Tar Heels",
-      "home_team": "North Carolina Tar Heels",
+      "american": 500,
+      "away_team": "Alabama St Hornets",
+      "book": "betrivers",
+      "books": 17,
+      "commence": "2026-12-19T01:30:00+00:00",
+      "edge": 0.0278,
+      "event_id": "3fdceeb92fa970c7306e08a5f73d73a7",
+      "fair_american": 484,
+      "game": "Alabama St Hornets at Air Force Falcons",
+      "home_team": "Air Force Falcons",
       "line": null,
       "market": "moneyline",
       "selection": "away"
     },
     {
-      "american": 320,
-      "away_team": "Baylor Bears",
-      "book": "williamhill_us",
-      "books": 5,
-      "commence": "2026-12-20T03:00:00+00:00",
-      "edge": 0.0271,
-      "event_id": "1361e6368dd031f64992a6d73986af66",
-      "fair_american": 309,
-      "game": "Baylor Bears at Washington Huskies",
-      "home_team": "Washington Huskies",
-      "line": null,
-      "market": "moneyline",
-      "selection": "home"
+      "american": 100,
+      "away_team": "Tennessee Tech Golden Eagles",
+      "book": "hardrockbet",
+      "books": 14,
+      "commence": "2026-12-19T18:00:00+00:00",
+      "edge": 0.0229,
+      "event_id": "d128e2c2e0a3ab1a9f062da79f4529b1",
+      "fair_american": -105,
+      "game": "Tennessee Tech Golden Eagles at The Citadel Bulldogs",
+      "home_team": "The Citadel Bulldogs",
+      "line": -11.5,
+      "market": "spread",
+      "selection": "away"
     }
   ],
-  "latest_capture": "2026-12-18T23:13:54+00:00",
+  "latest_capture": "2026-12-19T00:13:50+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
