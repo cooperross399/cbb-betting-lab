@@ -1,8 +1,24 @@
 {
   "alert_edge": 0.03,
-  "alerts": [],
-  "as_of": "2026-12-19T19:20+00:00",
-  "captures": 704,
+  "alerts": [
+    {
+      "american": 150,
+      "away_team": "Gonzaga Bulldogs",
+      "book": "fanatics",
+      "books": 16,
+      "commence": "2026-12-19T22:00:00+00:00",
+      "edge": 0.2669,
+      "event_id": "0b71f7ec8e8fa620cf7a96de634537c1",
+      "fair_american": -103,
+      "game": "Gonzaga Bulldogs at Michigan St Spartans",
+      "home_team": "Michigan St Spartans",
+      "line": null,
+      "market": "moneyline",
+      "selection": "away"
+    }
+  ],
+  "as_of": "2026-12-19T20:20+00:00",
+  "captures": 705,
   "cells": [
     {
       "beat_close": 0.5833333333333334,
@@ -38,20 +54,36 @@
       "ungraded": 30
     },
     {
-      "beat_close": 0.6666666666666666,
-      "games": 5,
-      "graded": 6,
+      "beat_close": 0.7272727272727273,
+      "games": 9,
+      "graded": 11,
       "high": null,
       "low": null,
-      "mean": 0.005344030239746407,
-      "shops": 11,
+      "mean": 0.01124518370450586,
+      "shops": 16,
       "tier": "unplaced",
       "ungraded": 5
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [],
-  "latest_capture": "2026-12-19T19:14:00+00:00",
+  "current": [
+    {
+      "american": 150,
+      "away_team": "Gonzaga Bulldogs",
+      "book": "fanatics",
+      "books": 16,
+      "commence": "2026-12-19T22:00:00+00:00",
+      "edge": 0.2669,
+      "event_id": "0b71f7ec8e8fa620cf7a96de634537c1",
+      "fair_american": -103,
+      "game": "Gonzaga Bulldogs at Michigan St Spartans",
+      "home_team": "Michigan St Spartans",
+      "line": null,
+      "market": "moneyline",
+      "selection": "away"
+    }
+  ],
+  "latest_capture": "2026-12-19T20:13:47+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
