@@ -1,17 +1,17 @@
 {
  "as_of": "2026-12-19",
- "picks": 606,
+ "picks": 608,
  "comments_read": 1,
  "outcomes": {
-  "lost": 358,
-  "pending": 13,
+  "lost": 359,
+  "pending": 14,
   "unsettleable": 1,
   "won": 234
  },
  "clv": {
-  "picks": 347,
-  "mean": -0.0009,
-  "beatClosePct": 51.0
+  "picks": 348,
+  "mean": -0.0008,
+  "beatClosePct": 51.1
  },
  "rows": [
   {
@@ -13079,8 +13079,8 @@
    "tier": "high_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.3085,
-   "clv": 0.0055
+   "closeProbability": 0.2927,
+   "clv": -0.0103
   },
   {
    "date": "2026-12-19",
@@ -13121,10 +13121,10 @@
    "model": 0.2797941910636539,
    "edge": 0.039361056694515284,
    "tier": "low_major",
-   "outcome": "pending",
-   "result": null,
-   "closeProbability": 0.2553,
-   "clv": 0.0379
+   "outcome": "lost",
+   "result": "loss",
+   "closeProbability": 0.2344,
+   "clv": 0.017
   },
   {
    "date": "2026-12-19",
@@ -13145,8 +13145,8 @@
    "tier": "mid_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.5373,
-   "clv": 0.0181
+   "closeProbability": 0.5249,
+   "clv": 0.0057
   },
   {
    "date": "2026-12-19",
@@ -13167,8 +13167,8 @@
    "tier": "high_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.4783,
-   "clv": 0.2981
+   "closeProbability": 0.5,
+   "clv": 0.3198
   },
   {
    "date": "2026-12-19",
@@ -13189,8 +13189,8 @@
    "tier": "low_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.5468,
-   "clv": 0.0346
+   "closeProbability": 0.5067,
+   "clv": -0.0055
   },
   {
    "date": "2026-12-19",
@@ -13211,8 +13211,8 @@
    "tier": "mid_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.5146,
-   "clv": -0.0203
+   "closeProbability": 0.5325,
+   "clv": -0.0024
   },
   {
    "date": "2026-12-19",
@@ -13233,8 +13233,8 @@
    "tier": "low_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.5,
-   "clv": 0.0
+   "closeProbability": 0.4751,
+   "clv": -0.0249
   },
   {
    "date": "2026-12-19",
@@ -13255,8 +13255,8 @@
    "tier": "low_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.5,
-   "clv": 0.0652
+   "closeProbability": 0.4751,
+   "clv": 0.0403
   },
   {
    "date": "2026-12-19",
@@ -13321,8 +13321,8 @@
    "tier": "low_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.5953,
-   "clv": 0.0301
+   "closeProbability": 0.5201,
+   "clv": -0.0451
   },
   {
    "date": "2026-12-19",
@@ -13343,8 +13343,52 @@
    "tier": "mid_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.5542,
-   "clv": 0.0304
+   "closeProbability": 0.5987,
+   "clv": 0.0749
+  },
+  {
+   "date": "2026-12-19",
+   "slot": "evening",
+   "eventId": "7dc75447d34388632fb0c1557ee919d0",
+   "home": "San Diego St Aztecs",
+   "away": "BYU Cougars",
+   "market": "alternate_spread",
+   "segment": "game",
+   "category": "ATS",
+   "selection": "away",
+   "line": -11.5,
+   "price": 260.0,
+   "betDownTo": 253.0,
+   "book": "hardrockbet",
+   "model": 0.23671505974802096,
+   "edge": 0.09190114122266779,
+   "tier": "high_major",
+   "outcome": "pending",
+   "result": null,
+   "closeProbability": 0.2927,
+   "clv": 0.0149
+  },
+  {
+   "date": "2026-12-19",
+   "slot": "evening",
+   "eventId": "02b6bd295e907c8645d51e13afd060b1",
+   "home": "East Texas A&M Lions",
+   "away": "SE Louisiana Lions",
+   "market": "spread",
+   "segment": "game",
+   "category": "ATS",
+   "selection": "home",
+   "line": -1.5,
+   "price": -105.0,
+   "betDownTo": -107.0,
+   "book": "hardrockbet",
+   "model": 0.5862225239572457,
+   "edge": 0.03175022967391139,
+   "tier": "low_major",
+   "outcome": "pending",
+   "result": null,
+   "closeProbability": 0.5,
+   "clv": -0.0122
   }
  ],
  "notes": [

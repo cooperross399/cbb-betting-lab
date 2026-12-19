@@ -605,3 +605,5 @@ slate_date,card_slot,event_id,commence_time,home_team,away_team,market,segment,p
 2026-12-19,morning,50b6701c2c366db1e02af9d72961d0e8,2026-12-19T19:00:00Z,Temple Owls,Wright St Raiders,spread,game,,away,1.5,-110.0,-115.0,betmgm,0.6158681484944898,0.04158920801302046,mid_major,state
 2026-12-19,morning,56d0e4ce7716f0a022abdd2de114ede6,2026-12-19T20:00:00Z,Arkansas St Red Wolves,Georgia Southern Eagles,total_points,game,,under,178.0,-108.0,-108.0,lowvig,0.6995181841246959,0.021030856274654175,mid_major,state
 2026-12-19,morning,71c8e6a6e7177fc39fc883ecf931907c,2026-12-19T19:00:00Z,Navy Midshipmen,Presbyterian Blue Hose,total_points,game,,over,134.5,100.0,100.0,espnbet,0.6081522489118393,0.020857446114777023,low_major,state
+2026-12-19,evening,7dc75447d34388632fb0c1557ee919d0,2026-12-20T03:00:00Z,San Diego St Aztecs,BYU Cougars,alternate_spread,game,,away,-11.5,260.0,253.0,hardrockbet,0.23671505974802096,0.09190114122266779,high_major,state
+2026-12-19,evening,02b6bd295e907c8645d51e13afd060b1,2026-12-19T23:00:00Z,East Texas A&M Lions,SE Louisiana Lions,spread,game,,home,-1.5,-105.0,-107.0,hardrockbet,0.5862225239572457,0.03175022967391139,low_major,state
