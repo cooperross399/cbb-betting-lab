@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-19T01:20+00:00",
-  "captures": 697,
+  "as_of": "2026-12-19T02:18+00:00",
+  "captures": 698,
   "cells": [
     {
       "beat_close": 0.5894736842105263,
@@ -38,13 +38,13 @@
       "ungraded": 30
     },
     {
-      "beat_close": 0.625,
-      "games": 7,
-      "graded": 8,
+      "beat_close": 0.5,
+      "games": 9,
+      "graded": 10,
       "high": null,
       "low": null,
-      "mean": -0.0015666834206804758,
-      "shops": 10,
+      "mean": -0.006701369699816906,
+      "shops": 12,
       "tier": "unplaced",
       "ungraded": 2
     }
@@ -52,12 +52,27 @@
   "correction_factor": 1.8980067319667684,
   "current": [
     {
+      "american": -375,
+      "away_team": "Monmouth Hawks",
+      "book": "betmgm",
+      "books": 14,
+      "commence": "2026-12-19T18:00:00+00:00",
+      "edge": 0.0234,
+      "event_id": "8a25f13e54678f0f20a3de11dbd91b6b",
+      "fair_american": -421,
+      "game": "Monmouth Hawks at Pennsylvania Quakers",
+      "home_team": "Pennsylvania Quakers",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    },
+    {
       "american": 100,
       "away_team": "Tennessee Tech Golden Eagles",
       "book": "hardrockbet",
-      "books": 14,
+      "books": 12,
       "commence": "2026-12-19T18:00:00+00:00",
-      "edge": 0.0229,
+      "edge": 0.0232,
       "event_id": "d128e2c2e0a3ab1a9f062da79f4529b1",
       "fair_american": -105,
       "game": "Tennessee Tech Golden Eagles at The Citadel Bulldogs",
@@ -65,9 +80,54 @@
       "line": -11.5,
       "market": "spread",
       "selection": "away"
+    },
+    {
+      "american": -245,
+      "away_team": "Queens University Royals",
+      "book": "fanatics",
+      "books": 6,
+      "commence": "2026-12-19T21:00:00+00:00",
+      "edge": 0.0219,
+      "event_id": "f62cb71e7b2c61ccd30ce3a28a265a14",
+      "fair_american": -265,
+      "game": "Queens University Royals at North Alabama Lions",
+      "home_team": "North Alabama Lions",
+      "line": null,
+      "market": "moneyline",
+      "selection": "away"
+    },
+    {
+      "american": 108,
+      "away_team": "Virginia Tech Hokies",
+      "book": "betparx",
+      "books": 13,
+      "commence": "2026-12-19T21:30:00+00:00",
+      "edge": 0.0255,
+      "event_id": "71c6207d24a104123d2c2b73b71a60d0",
+      "fair_american": 103,
+      "game": "Virginia Tech Hokies at UCF Knights",
+      "home_team": "UCF Knights",
+      "line": 1.5,
+      "market": "spread",
+      "selection": "home"
+    },
+    {
+      "american": -210,
+      "away_team": "NC State Wolfpack",
+      "book": "espnbet",
+      "books": 14,
+      "commence": "2026-12-20T00:00:00+00:00",
+      "edge": 0.0261,
+      "event_id": "59c91a721ead513c9949ca3a2eacfa7c",
+      "fair_american": -228,
+      "game": "NC State Wolfpack at Ole Miss Rebels",
+      "home_team": "Ole Miss Rebels",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-19T01:13:48+00:00",
+  "latest_capture": "2026-12-19T02:14:04+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
