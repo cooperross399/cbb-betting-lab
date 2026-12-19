@@ -1,24 +1,8 @@
 {
   "alert_edge": 0.03,
-  "alerts": [
-    {
-      "american": 150,
-      "away_team": "Gonzaga Bulldogs",
-      "book": "fanatics",
-      "books": 16,
-      "commence": "2026-12-19T22:00:00+00:00",
-      "edge": 0.2669,
-      "event_id": "0b71f7ec8e8fa620cf7a96de634537c1",
-      "fair_american": -103,
-      "game": "Gonzaga Bulldogs at Michigan St Spartans",
-      "home_team": "Michigan St Spartans",
-      "line": null,
-      "market": "moneyline",
-      "selection": "away"
-    }
-  ],
-  "as_of": "2026-12-19T20:20+00:00",
-  "captures": 705,
+  "alerts": [],
+  "as_of": "2026-12-19T21:19+00:00",
+  "captures": 706,
   "cells": [
     {
       "beat_close": 0.5833333333333334,
@@ -54,36 +38,36 @@
       "ungraded": 30
     },
     {
-      "beat_close": 0.7272727272727273,
-      "games": 9,
-      "graded": 11,
+      "beat_close": 0.7857142857142857,
+      "games": 12,
+      "graded": 14,
       "high": null,
       "low": null,
-      "mean": 0.01124518370450586,
-      "shops": 16,
+      "mean": 0.012009592237745654,
+      "shops": 20,
       "tier": "unplaced",
-      "ungraded": 5
+      "ungraded": 6
     }
   ],
   "correction_factor": 1.8980067319667684,
   "current": [
     {
-      "american": 150,
-      "away_team": "Gonzaga Bulldogs",
-      "book": "fanatics",
-      "books": 16,
-      "commence": "2026-12-19T22:00:00+00:00",
-      "edge": 0.2669,
-      "event_id": "0b71f7ec8e8fa620cf7a96de634537c1",
-      "fair_american": -103,
-      "game": "Gonzaga Bulldogs at Michigan St Spartans",
-      "home_team": "Michigan St Spartans",
+      "american": 100,
+      "away_team": "Lamar Cardinals",
+      "book": "williamhill_us",
+      "books": 15,
+      "commence": "2026-12-19T21:30:00+00:00",
+      "edge": 0.0283,
+      "event_id": "225843d2b562ef8f8eeea0324db5aeb2",
+      "fair_american": -106,
+      "game": "Lamar Cardinals at Texas A&M-CC Islanders",
+      "home_team": "Texas A&M-CC Islanders",
       "line": null,
       "market": "moneyline",
-      "selection": "away"
+      "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-19T20:13:47+00:00",
+  "latest_capture": "2026-12-19T21:14:01+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
