@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-19T00:20+00:00",
-  "captures": 696,
+  "as_of": "2026-12-19T01:20+00:00",
+  "captures": 697,
   "cells": [
     {
       "beat_close": 0.5894736842105263,
@@ -38,34 +38,19 @@
       "ungraded": 30
     },
     {
-      "beat_close": 0.8333333333333334,
-      "games": 5,
-      "graded": 6,
+      "beat_close": 0.625,
+      "games": 7,
+      "graded": 8,
       "high": null,
       "low": null,
-      "mean": 0.013986942154545027,
-      "shops": 8,
+      "mean": -0.0015666834206804758,
+      "shops": 10,
       "tier": "unplaced",
       "ungraded": 2
     }
   ],
   "correction_factor": 1.8980067319667684,
   "current": [
-    {
-      "american": 500,
-      "away_team": "Alabama St Hornets",
-      "book": "betrivers",
-      "books": 17,
-      "commence": "2026-12-19T01:30:00+00:00",
-      "edge": 0.0278,
-      "event_id": "3fdceeb92fa970c7306e08a5f73d73a7",
-      "fair_american": 484,
-      "game": "Alabama St Hornets at Air Force Falcons",
-      "home_team": "Air Force Falcons",
-      "line": null,
-      "market": "moneyline",
-      "selection": "away"
-    },
     {
       "american": 100,
       "away_team": "Tennessee Tech Golden Eagles",
@@ -82,7 +67,7 @@
       "selection": "away"
     }
   ],
-  "latest_capture": "2026-12-19T00:13:50+00:00",
+  "latest_capture": "2026-12-19T01:13:48+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
