@@ -1,39 +1,8 @@
 {
   "alert_edge": 0.03,
-  "alerts": [
-    {
-      "american": 245,
-      "away_team": "Arkansas Razorbacks",
-      "book": "betrivers",
-      "books": 21,
-      "commence": "2026-12-19T23:30:00+00:00",
-      "edge": 0.0318,
-      "event_id": "520b321e0d1f70743a32cf8ea2206714",
-      "fair_american": 234,
-      "game": "Arkansas Razorbacks at Arizona Wildcats",
-      "home_team": "Arizona Wildcats",
-      "line": null,
-      "market": "moneyline",
-      "selection": "away"
-    },
-    {
-      "american": 300,
-      "away_team": "CSU Bakersfield Roadrunners",
-      "book": "hardrockbet",
-      "books": 20,
-      "commence": "2026-12-20T02:00:00+00:00",
-      "edge": 0.0331,
-      "event_id": "12826bc53ebfa857870fe9a8d3d58c88",
-      "fair_american": 287,
-      "game": "CSU Bakersfield Roadrunners at Loyola Marymount Lions",
-      "home_team": "Loyola Marymount Lions",
-      "line": null,
-      "market": "moneyline",
-      "selection": "away"
-    }
-  ],
-  "as_of": "2026-12-19T23:19+00:00",
-  "captures": 708,
+  "alerts": [],
+  "as_of": "2026-12-20T00:18+00:00",
+  "captures": 709,
   "cells": [
     {
       "beat_close": 0.5833333333333334,
@@ -69,66 +38,20 @@
       "ungraded": 30
     },
     {
-      "beat_close": 0.7368421052631579,
-      "games": 17,
-      "graded": 19,
+      "beat_close": 0.7619047619047619,
+      "games": 19,
+      "graded": 21,
       "high": null,
       "low": null,
-      "mean": 0.12342036242367112,
-      "shops": 27,
+      "mean": 0.11383731858848727,
+      "shops": 30,
       "tier": "unplaced",
-      "ungraded": 8
+      "ungraded": 9
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [
-    {
-      "american": 245,
-      "away_team": "Arkansas Razorbacks",
-      "book": "betrivers",
-      "books": 21,
-      "commence": "2026-12-19T23:30:00+00:00",
-      "edge": 0.0318,
-      "event_id": "520b321e0d1f70743a32cf8ea2206714",
-      "fair_american": 234,
-      "game": "Arkansas Razorbacks at Arizona Wildcats",
-      "home_team": "Arizona Wildcats",
-      "line": null,
-      "market": "moneyline",
-      "selection": "away"
-    },
-    {
-      "american": 300,
-      "away_team": "CSU Bakersfield Roadrunners",
-      "book": "hardrockbet",
-      "books": 20,
-      "commence": "2026-12-20T02:00:00+00:00",
-      "edge": 0.0331,
-      "event_id": "12826bc53ebfa857870fe9a8d3d58c88",
-      "fair_american": 287,
-      "game": "CSU Bakersfield Roadrunners at Loyola Marymount Lions",
-      "home_team": "Loyola Marymount Lions",
-      "line": null,
-      "market": "moneyline",
-      "selection": "away"
-    },
-    {
-      "american": 245,
-      "away_team": "BYU Cougars",
-      "book": "betparx",
-      "books": 21,
-      "commence": "2026-12-20T03:00:00+00:00",
-      "edge": 0.02,
-      "event_id": "7dc75447d34388632fb0c1557ee919d0",
-      "fair_american": 238,
-      "game": "BYU Cougars at San Diego St Aztecs",
-      "home_team": "San Diego St Aztecs",
-      "line": null,
-      "market": "moneyline",
-      "selection": "home"
-    }
-  ],
-  "latest_capture": "2026-12-19T23:14:00+00:00",
+  "current": [],
+  "latest_capture": "2026-12-20T00:13:42+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
