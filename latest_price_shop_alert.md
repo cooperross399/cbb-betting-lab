@@ -1,5 +1,0 @@
-**CBB price shop: 1 new price(s) at least 3% better than the market's fair price** (prices as of Sun 5:13 PM ET)
-
-- New Mexico Lobos at Oregon St Beavers, Oregon St Beavers +1.5: **-101 at lowvig** (fair -109, +4.0%; 9 books), tip Mon 8:00 PM ET
-
-A slow book, not a model pick: no model is read and nothing is staked. Prices move; check the book before betting.
