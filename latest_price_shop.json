@@ -1,8 +1,39 @@
 {
   "alert_edge": 0.03,
-  "alerts": [],
-  "as_of": "2026-12-20T00:18+00:00",
-  "captures": 709,
+  "alerts": [
+    {
+      "american": 250,
+      "away_team": "BYU Cougars",
+      "book": "betparx",
+      "books": 21,
+      "commence": "2026-12-20T03:00:00+00:00",
+      "edge": 0.0668,
+      "event_id": "7dc75447d34388632fb0c1557ee919d0",
+      "fair_american": 228,
+      "game": "BYU Cougars at San Diego St Aztecs",
+      "home_team": "San Diego St Aztecs",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    },
+    {
+      "american": 440,
+      "away_team": "Kent State Golden Flashes",
+      "book": "ballybet",
+      "books": 12,
+      "commence": "2026-12-21T00:00:00+00:00",
+      "edge": 0.0376,
+      "event_id": "3a9ce89a7389562b1f8121ab482148f2",
+      "fair_american": 420,
+      "game": "Kent State Golden Flashes at Omaha Mavericks",
+      "home_team": "Omaha Mavericks",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    }
+  ],
+  "as_of": "2026-12-20T01:20+00:00",
+  "captures": 710,
   "cells": [
     {
       "beat_close": 0.5833333333333334,
@@ -50,8 +81,69 @@
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [],
-  "latest_capture": "2026-12-20T00:13:42+00:00",
+  "current": [
+    {
+      "american": 106,
+      "away_team": "CSU Bakersfield Roadrunners",
+      "book": "lowvig",
+      "books": 6,
+      "commence": "2026-12-20T02:00:00+00:00",
+      "edge": 0.0277,
+      "event_id": "12826bc53ebfa857870fe9a8d3d58c88",
+      "fair_american": 100,
+      "game": "CSU Bakersfield Roadrunners at Loyola Marymount Lions",
+      "home_team": "Loyola Marymount Lions",
+      "line": 149.5,
+      "market": "total_points",
+      "selection": "under"
+    },
+    {
+      "american": 250,
+      "away_team": "BYU Cougars",
+      "book": "betparx",
+      "books": 21,
+      "commence": "2026-12-20T03:00:00+00:00",
+      "edge": 0.0668,
+      "event_id": "7dc75447d34388632fb0c1557ee919d0",
+      "fair_american": 228,
+      "game": "BYU Cougars at San Diego St Aztecs",
+      "home_team": "San Diego St Aztecs",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    },
+    {
+      "american": 105,
+      "away_team": "Houston Cougars",
+      "book": "betparx",
+      "books": 17,
+      "commence": "2026-12-20T18:00:00+00:00",
+      "edge": 0.025,
+      "event_id": "47756232234ebaa20f75b8594e18a3a5",
+      "fair_american": 100,
+      "game": "Houston Cougars at Florida St Seminoles",
+      "home_team": "Florida St Seminoles",
+      "line": -12.5,
+      "market": "spread",
+      "selection": "away"
+    },
+    {
+      "american": 440,
+      "away_team": "Kent State Golden Flashes",
+      "book": "ballybet",
+      "books": 12,
+      "commence": "2026-12-21T00:00:00+00:00",
+      "edge": 0.0376,
+      "event_id": "3a9ce89a7389562b1f8121ab482148f2",
+      "fair_american": 420,
+      "game": "Kent State Golden Flashes at Omaha Mavericks",
+      "home_team": "Omaha Mavericks",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    }
+  ],
+  "latest_capture": "2026-12-20T01:14:05+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
