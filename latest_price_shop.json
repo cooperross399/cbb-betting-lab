@@ -1,24 +1,8 @@
 {
   "alert_edge": 0.03,
-  "alerts": [
-    {
-      "american": 145,
-      "away_team": "Delaware Blue Hens",
-      "book": "hardrockbet",
-      "books": 17,
-      "commence": "2026-12-20T18:00:00+00:00",
-      "edge": 0.0413,
-      "event_id": "37c703451a95daf55f049520ba3d1f49",
-      "fair_american": 135,
-      "game": "Delaware Blue Hens at Bryant Bulldogs",
-      "home_team": "Bryant Bulldogs",
-      "line": null,
-      "market": "moneyline",
-      "selection": "home"
-    }
-  ],
-  "as_of": "2026-12-20T16:20+00:00",
-  "captures": 714,
+  "alerts": [],
+  "as_of": "2026-12-20T17:20+00:00",
+  "captures": 715,
   "cells": [
     {
       "beat_close": 0.6132075471698113,
@@ -66,24 +50,8 @@
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [
-    {
-      "american": 145,
-      "away_team": "Delaware Blue Hens",
-      "book": "hardrockbet",
-      "books": 17,
-      "commence": "2026-12-20T18:00:00+00:00",
-      "edge": 0.0413,
-      "event_id": "37c703451a95daf55f049520ba3d1f49",
-      "fair_american": 135,
-      "game": "Delaware Blue Hens at Bryant Bulldogs",
-      "home_team": "Bryant Bulldogs",
-      "line": null,
-      "market": "moneyline",
-      "selection": "home"
-    }
-  ],
-  "latest_capture": "2026-12-20T16:13:48+00:00",
+  "current": [],
+  "latest_capture": "2026-12-20T17:14:02+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
