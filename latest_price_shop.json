@@ -1,8 +1,24 @@
 {
   "alert_edge": 0.03,
-  "alerts": [],
-  "as_of": "2026-12-20T02:21+00:00",
-  "captures": 711,
+  "alerts": [
+    {
+      "american": 450,
+      "away_team": "Kent State Golden Flashes",
+      "book": "hardrockbet",
+      "books": 16,
+      "commence": "2026-12-21T00:00:00+00:00",
+      "edge": 0.0736,
+      "event_id": "3a9ce89a7389562b1f8121ab482148f2",
+      "fair_american": 412,
+      "game": "Kent State Golden Flashes at Omaha Mavericks",
+      "home_team": "Omaha Mavericks",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    }
+  ],
+  "as_of": "2026-12-20T03:19+00:00",
+  "captures": 712,
   "cells": [
     {
       "beat_close": 0.5833333333333334,
@@ -38,13 +54,13 @@
       "ungraded": 30
     },
     {
-      "beat_close": 0.7727272727272727,
-      "games": 20,
-      "graded": 22,
+      "beat_close": 0.7916666666666666,
+      "games": 22,
+      "graded": 24,
       "high": null,
       "low": null,
-      "mean": 0.1107019193153957,
-      "shops": 32,
+      "mean": 0.10478599859467362,
+      "shops": 34,
       "tier": "unplaced",
       "ungraded": 10
     }
@@ -52,27 +68,27 @@
   "correction_factor": 1.8980067319667684,
   "current": [
     {
-      "american": 105,
-      "away_team": "Houston Cougars",
-      "book": "betparx",
-      "books": 18,
+      "american": 112,
+      "away_team": "Northwestern Wildcats",
+      "book": "betrivers",
+      "books": 9,
       "commence": "2026-12-20T18:00:00+00:00",
-      "edge": 0.025,
-      "event_id": "47756232234ebaa20f75b8594e18a3a5",
-      "fair_american": 100,
-      "game": "Houston Cougars at Florida St Seminoles",
-      "home_team": "Florida St Seminoles",
-      "line": -12.5,
+      "edge": 0.0206,
+      "event_id": "ad2793c4c155c70740b41e34a0e2761b",
+      "fair_american": 108,
+      "game": "Northwestern Wildcats at Oklahoma St Cowboys",
+      "home_team": "Oklahoma St Cowboys",
+      "line": -16.5,
       "market": "spread",
-      "selection": "away"
+      "selection": "home"
     },
     {
-      "american": 104,
+      "american": 105,
       "away_team": "Portland St Vikings",
-      "book": "ballybet",
-      "books": 15,
+      "book": "hardrockbet",
+      "books": 16,
       "commence": "2026-12-20T21:30:00+00:00",
-      "edge": 0.02,
+      "edge": 0.025,
       "event_id": "471e20cf5f923043fdcf3bc9d67b59fc",
       "fair_american": -100,
       "game": "Portland St Vikings at Oregon Ducks",
@@ -82,14 +98,14 @@
       "selection": "home"
     },
     {
-      "american": 440,
+      "american": 450,
       "away_team": "Kent State Golden Flashes",
-      "book": "ballybet",
-      "books": 14,
+      "book": "hardrockbet",
+      "books": 16,
       "commence": "2026-12-21T00:00:00+00:00",
-      "edge": 0.0563,
+      "edge": 0.0736,
       "event_id": "3a9ce89a7389562b1f8121ab482148f2",
-      "fair_american": 411,
+      "fair_american": 412,
       "game": "Kent State Golden Flashes at Omaha Mavericks",
       "home_team": "Omaha Mavericks",
       "line": null,
@@ -97,7 +113,7 @@
       "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-20T02:14:05+00:00",
+  "latest_capture": "2026-12-20T03:13:50+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
