@@ -1,17 +1,17 @@
 {
- "as_of": "2026-12-19",
- "picks": 608,
+ "as_of": "2026-12-20",
+ "picks": 612,
  "comments_read": 1,
  "outcomes": {
-  "lost": 359,
-  "pending": 14,
-  "unsettleable": 1,
-  "won": 234
+  "lost": 368,
+  "pending": 4,
+  "unsettleable": 2,
+  "won": 238
  },
  "clv": {
-  "picks": 348,
-  "mean": -0.0008,
-  "beatClosePct": 51.1
+  "picks": 361,
+  "mean": 0.0005,
+  "beatClosePct": 51.8
  },
  "rows": [
   {
@@ -13077,8 +13077,8 @@
    "model": 0.3811811890392942,
    "edge": 0.08544645397604556,
    "tier": "high_major",
-   "outcome": "pending",
-   "result": null,
+   "outcome": "lost",
+   "result": "loss",
    "closeProbability": 0.2927,
    "clv": -0.0103
   },
@@ -13099,10 +13099,10 @@
    "model": 0.3151540142289456,
    "edge": 0.05354913926226845,
    "tier": "high_major",
-   "outcome": "pending",
-   "result": null,
-   "closeProbability": 0.3752,
-   "clv": 0.0303
+   "outcome": "lost",
+   "result": "loss",
+   "closeProbability": 0.3581,
+   "clv": 0.0132
   },
   {
    "date": "2026-12-19",
@@ -13143,8 +13143,8 @@
    "model": 0.6995181841246959,
    "edge": 0.021030856274654175,
    "tier": "mid_major",
-   "outcome": "pending",
-   "result": null,
+   "outcome": "won",
+   "result": "win",
    "closeProbability": 0.5249,
    "clv": 0.0057
   },
@@ -13165,10 +13165,10 @@
    "model": 0.44634756540496234,
    "edge": 1.730769185262497,
    "tier": "high_major",
-   "outcome": "pending",
-   "result": null,
-   "closeProbability": 0.5,
-   "clv": 0.3198
+   "outcome": "lost",
+   "result": "loss",
+   "closeProbability": 0.5065,
+   "clv": 0.3263
   },
   {
    "date": "2026-12-19",
@@ -13187,10 +13187,10 @@
    "model": 0.5678648037774866,
    "edge": 0.025318406481438904,
    "tier": "low_major",
-   "outcome": "pending",
-   "result": null,
-   "closeProbability": 0.5067,
-   "clv": -0.0055
+   "outcome": "won",
+   "result": "win",
+   "closeProbability": 0.513,
+   "clv": 0.0008
   },
   {
    "date": "2026-12-19",
@@ -13209,10 +13209,10 @@
    "model": 0.552521467793029,
    "edge": 0.027806286784976653,
    "tier": "mid_major",
-   "outcome": "pending",
-   "result": null,
-   "closeProbability": 0.5325,
-   "clv": -0.0024
+   "outcome": "won",
+   "result": "win",
+   "closeProbability": 0.5427,
+   "clv": 0.0079
   },
   {
    "date": "2026-12-19",
@@ -13231,8 +13231,8 @@
    "model": 0.6081522489118393,
    "edge": 0.020857446114777023,
    "tier": "low_major",
-   "outcome": "pending",
-   "result": null,
+   "outcome": "lost",
+   "result": "loss",
    "closeProbability": 0.4751,
    "clv": -0.0249
   },
@@ -13253,8 +13253,8 @@
    "model": 0.4288402172414569,
    "edge": 0.06003343991610621,
    "tier": "low_major",
-   "outcome": "pending",
-   "result": null,
+   "outcome": "won",
+   "result": "win",
    "closeProbability": 0.4751,
    "clv": 0.0403
   },
@@ -13275,8 +13275,8 @@
    "model": 0.6990783474109552,
    "edge": 0.051865101938831426,
    "tier": "low_major",
-   "outcome": "pending",
-   "result": null,
+   "outcome": "lost",
+   "result": "loss",
    "closeProbability": 0.6419,
    "clv": 0.0266
   },
@@ -13297,7 +13297,7 @@
    "model": 0.3993523306850298,
    "edge": 0.09587353520474551,
    "tier": "high_major",
-   "outcome": "pending",
+   "outcome": "unsettleable",
    "result": null,
    "closeProbability": null,
    "clv": null
@@ -13319,10 +13319,10 @@
    "model": 0.6179852219262769,
    "edge": 0.03158852805697854,
    "tier": "low_major",
-   "outcome": "pending",
-   "result": null,
-   "closeProbability": 0.5201,
-   "clv": -0.0451
+   "outcome": "lost",
+   "result": "loss",
+   "closeProbability": 0.5325,
+   "clv": -0.0327
   },
   {
    "date": "2026-12-19",
@@ -13341,8 +13341,8 @@
    "model": 0.6158681484944898,
    "edge": 0.04158920801302046,
    "tier": "mid_major",
-   "outcome": "pending",
-   "result": null,
+   "outcome": "lost",
+   "result": "loss",
    "closeProbability": 0.5987,
    "clv": 0.0749
   },
@@ -13363,10 +13363,10 @@
    "model": 0.23671505974802096,
    "edge": 0.09190114122266779,
    "tier": "high_major",
-   "outcome": "pending",
-   "result": null,
-   "closeProbability": 0.2927,
-   "clv": 0.0149
+   "outcome": "lost",
+   "result": "loss",
+   "closeProbability": 0.3085,
+   "clv": 0.0308
   },
   {
    "date": "2026-12-19",
@@ -13385,10 +13385,98 @@
    "model": 0.5862225239572457,
    "edge": 0.03175022967391139,
    "tier": "low_major",
+   "outcome": "lost",
+   "result": "loss",
+   "closeProbability": 0.5,
+   "clv": -0.0122
+  },
+  {
+   "date": "2026-12-20",
+   "slot": "morning",
+   "eventId": "53c90fb3fc4c3ff7b3698df446f10cc4",
+   "home": "North Texas Mean Green",
+   "away": "Bethune-Cookman Wildcats",
+   "market": "spread",
+   "segment": "game",
+   "category": "ATS",
+   "selection": "away",
+   "line": 11.5,
+   "price": -101.0,
+   "betDownTo": -101.0,
+   "book": "lowvig",
+   "model": 0.6204918139897591,
+   "edge": 0.022541010420968455,
+   "tier": "mid_major",
    "outcome": "pending",
    "result": null,
    "closeProbability": 0.5,
-   "clv": -0.0122
+   "clv": -0.0025
+  },
+  {
+   "date": "2026-12-20",
+   "slot": "morning",
+   "eventId": "37c703451a95daf55f049520ba3d1f49",
+   "home": "Bryant Bulldogs",
+   "away": "Delaware Blue Hens",
+   "market": "moneyline",
+   "segment": "game",
+   "category": "Straight up",
+   "selection": "away",
+   "line": null,
+   "price": -125.0,
+   "betDownTo": -125.0,
+   "book": "betrivers",
+   "model": 0.7144858669396001,
+   "edge": 0.020170082641476572,
+   "tier": "mid_major",
+   "outcome": "pending",
+   "result": null,
+   "closeProbability": 0.5325,
+   "clv": -0.0231
+  },
+  {
+   "date": "2026-12-20",
+   "slot": "morning",
+   "eventId": "303300ec1c3c832259f8751b1fddf075",
+   "home": "New Hampshire Wildcats",
+   "away": "Manhattan Jaspers",
+   "market": "moneyline",
+   "segment": "game",
+   "category": "Straight up",
+   "selection": "home",
+   "line": null,
+   "price": -105.0,
+   "betDownTo": -107.0,
+   "book": "espnbet",
+   "model": 0.6727107997398672,
+   "edge": 0.03044766089792339,
+   "tier": "low_major",
+   "outcome": "pending",
+   "result": null,
+   "closeProbability": 0.5468,
+   "clv": 0.0346
+  },
+  {
+   "date": "2026-12-20",
+   "slot": "morning",
+   "eventId": "f065cbe4838e897ec6b8c5dabc8b8c64",
+   "home": "CSU Fullerton Titans",
+   "away": "Utah Tech Trailblazers",
+   "market": "spread",
+   "segment": "game",
+   "category": "ATS",
+   "selection": "home",
+   "line": -8.5,
+   "price": -110.0,
+   "betDownTo": -116.0,
+   "book": "circasports",
+   "model": 0.5138585028953067,
+   "edge": 0.04731161953791352,
+   "tier": "low_major",
+   "outcome": "pending",
+   "result": null,
+   "closeProbability": 0.4638,
+   "clv": -0.06
   }
  ],
  "notes": [
