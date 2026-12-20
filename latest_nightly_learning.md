@@ -6,8 +6,8 @@
 
 | Tier | Games | Margin miss (avg) | Margin bias | Total miss (avg) | Total bias | Winner called |
 |:---|---:|---:|---:|---:|---:|---:|
-| high-major | 17 | 8.2 | -0.4 | 11.6 | -3.4 | 76.5% |
-| mid-major | 27 | 9.5 | -1.0 | 14.1 | -0.8 | 74.1% |
+| high-major | 17 | 8.1 | -1.1 | 11.6 | -3.4 | 76.5% |
+| mid-major | 27 | 9.5 | -1.5 | 14.1 | -0.8 | 74.1% |
 | low-major | 45 | 14.1 | +0.3 | 11.7 | +1.3 | 68.9% |
 
 Per tier, never pooled. These are forecast-accuracy figures on free data: they say how close the projections were, not whether any bet had an edge. Bets are graded on the Record tab and in the forward ledger.
@@ -17,13 +17,43 @@ Per tier, never pooled. These are forecast-accuracy figures on free data: they s
 - Tennessee Tech at The Citadel: projected -8.6 (home), finished -52; total 162.4 projected, 166 scored.
 - Quinnipiac at UCLA: projected +28.3 (home), finished +68; total 144.9 projected, 160 scored.
 - Morehead State at UNC Asheville: projected +5.9 (home), finished -30; total 143.4 projected, 156 scored.
-- North Carolina at Kentucky: projected +1.6 (home), finished +31; total 152.0 projected, 179 scored.
+- Kentucky at North Carolina: projected -1.6 (home), finished -31; total 152.0 projected, 179 scored.
 
 ## What the ratings took from it
 
-Refitted on 1,875 game(s) this season, through 2026-12-18 (was 1,875, through 2026-12-18). 0 team(s) moved by 0.05 points per 100 or more.
+Refitted on 1,955 game(s) this season, through 2026-12-19 (was 1,875, through 2026-12-18). 302 team(s) moved by 0.05 points per 100 or more.
 
-Median share of each rating still carried by the preseason prior: offence 15% → 15%, defence 30% → 30%, tempo 15% → 15%. This falls as the season's results take over.
+Median share of each rating still carried by the preseason prior: offence 15% → 14%, defence 30% → 29%, tempo 15% → 15%. This falls as the season's results take over.
+
+**Biggest risers** (net rating, points per 100 on a neutral floor):
+
+| Team | Tier | Before | After | Change |
+|:---|:---|---:|---:|---:|
+| Morehead State | low-major | -14.65 | -11.62 | +3.02 |
+| Tennessee Tech | low-major | +6.26 | +9.27 | +3.01 |
+| Sacramento State | low-major | -7.30 | -4.33 | +2.96 |
+| UCLA | high-major | +28.58 | +31.44 | +2.86 |
+| James Madison | mid-major | +3.43 | +6.04 | +2.62 |
+| Kentucky | high-major | +17.32 | +19.73 | +2.41 |
+| North Florida | low-major | -10.02 | -7.63 | +2.40 |
+| Florida Gulf Coast | low-major | -5.24 | -2.88 | +2.37 |
+| Mercyhurst | low-major | -15.42 | -13.15 | +2.26 |
+| Old Dominion | mid-major | +2.33 | +4.56 | +2.23 |
+
+**Biggest fallers** (net rating, points per 100 on a neutral floor):
+
+| Team | Tier | Before | After | Change |
+|:---|:---|---:|---:|---:|
+| Tarleton State | low-major | -4.28 | -7.34 | -3.06 |
+| The Citadel | low-major | -13.51 | -16.56 | -3.06 |
+| UNC Asheville | low-major | -7.15 | -10.07 | -2.93 |
+| Quinnipiac | low-major | -8.98 | -11.89 | -2.91 |
+| Fresno State | mid-major | +1.00 | -1.47 | -2.47 |
+| UT Arlington | low-major | -2.73 | -5.16 | -2.44 |
+| South Alabama | mid-major | -6.05 | -8.48 | -2.42 |
+| Texas Southern | low-major | -14.33 | -16.69 | -2.36 |
+| Southern Miss | mid-major | -7.33 | -9.67 | -2.34 |
+| North Carolina | high-major | +17.20 | +14.90 | -2.30 |
 
 ## The other two learners
 
@@ -48,4 +78,4 @@ Median share of each rating still carried by the preseason prior: offence 15% �
 | 2026-12-16 | 53 | 10.40 | 16.04 | 88.7% | 15% |
 | 2026-12-17 | 18 | 15.63 | 12.18 | 83.3% | 15% |
 | 2026-12-18 | 41 | 10.35 | 17.44 | 85.4% | 15% |
-| 2026-12-19 | 89 | 11.54 | 12.40 | 71.9% | 15% |
+| 2026-12-19 | 89 | 11.52 | 12.41 | 71.9% | 15% |
