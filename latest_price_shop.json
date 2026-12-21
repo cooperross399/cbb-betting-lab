@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-20T23:19+00:00",
-  "captures": 721,
+  "as_of": "2026-12-21T00:19+00:00",
+  "captures": 722,
   "cells": [
     {
       "beat_close": 0.6132075471698113,
@@ -38,36 +38,20 @@
       "ungraded": 35
     },
     {
-      "beat_close": 0.6666666666666666,
-      "games": 8,
-      "graded": 9,
+      "beat_close": 0.6,
+      "games": 9,
+      "graded": 10,
       "high": null,
       "low": null,
-      "mean": 0.01225076880586604,
-      "shops": 11,
+      "mean": 0.002110397782523532,
+      "shops": 12,
       "tier": "unplaced",
       "ungraded": 2
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [
-    {
-      "american": -101,
-      "away_team": "New Mexico Lobos",
-      "book": "lowvig",
-      "books": 10,
-      "commence": "2026-12-22T01:00:00+00:00",
-      "edge": 0.0289,
-      "event_id": "0470c3ebf82eda785761a3d43ebc6fc3",
-      "fair_american": -107,
-      "game": "New Mexico Lobos at Oregon St Beavers",
-      "home_team": "Oregon St Beavers",
-      "line": 1.5,
-      "market": "spread",
-      "selection": "home"
-    }
-  ],
-  "latest_capture": "2026-12-20T23:13:52+00:00",
+  "current": [],
+  "latest_capture": "2026-12-21T00:13:47+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
