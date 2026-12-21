@@ -1,8 +1,24 @@
 {
   "alert_edge": 0.03,
-  "alerts": [],
-  "as_of": "2026-12-21T01:20+00:00",
-  "captures": 723,
+  "alerts": [
+    {
+      "american": -114,
+      "away_team": "Le Moyne Dolphins",
+      "book": "fanduel",
+      "books": 3,
+      "commence": "2026-12-21T19:00:00+00:00",
+      "edge": 0.0308,
+      "event_id": "40df4735baf00831af34766c8073631c",
+      "fair_american": -122,
+      "game": "Le Moyne Dolphins at Notre Dame Fighting Irish",
+      "home_team": "Notre Dame Fighting Irish",
+      "line": 28.5,
+      "market": "spread",
+      "selection": "away"
+    }
+  ],
+  "as_of": "2026-12-21T02:20+00:00",
+  "captures": 724,
   "cells": [
     {
       "beat_close": 0.6132075471698113,
@@ -50,8 +66,54 @@
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [],
-  "latest_capture": "2026-12-21T01:13:51+00:00",
+  "current": [
+    {
+      "american": -114,
+      "away_team": "Le Moyne Dolphins",
+      "book": "fanduel",
+      "books": 3,
+      "commence": "2026-12-21T19:00:00+00:00",
+      "edge": 0.0308,
+      "event_id": "40df4735baf00831af34766c8073631c",
+      "fair_american": -122,
+      "game": "Le Moyne Dolphins at Notre Dame Fighting Irish",
+      "home_team": "Notre Dame Fighting Irish",
+      "line": 28.5,
+      "market": "spread",
+      "selection": "away"
+    },
+    {
+      "american": 185,
+      "away_team": "Santa Clara Broncos",
+      "book": "betrivers",
+      "books": 13,
+      "commence": "2026-12-21T22:30:00+00:00",
+      "edge": 0.0222,
+      "event_id": "b061824a6248d7b8fd42d605ad0a625c",
+      "fair_american": 179,
+      "game": "Santa Clara Broncos at Boise State Broncos",
+      "home_team": "Boise State Broncos",
+      "line": null,
+      "market": "moneyline",
+      "selection": "away"
+    },
+    {
+      "american": -225,
+      "away_team": "Green Bay Phoenix",
+      "book": "fanduel",
+      "books": 10,
+      "commence": "2026-12-22T01:00:00+00:00",
+      "edge": 0.0261,
+      "event_id": "f290dd1d90896d25e7700c5440891d87",
+      "fair_american": -245,
+      "game": "Green Bay Phoenix at South Dakota St Jackrabbits",
+      "home_team": "South Dakota St Jackrabbits",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    }
+  ],
+  "latest_capture": "2026-12-21T02:13:50+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
