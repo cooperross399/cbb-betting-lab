@@ -1,24 +1,8 @@
 {
   "alert_edge": 0.03,
-  "alerts": [
-    {
-      "american": 165,
-      "away_team": "Tulsa Golden Hurricane",
-      "book": "hardrockbet",
-      "books": 20,
-      "commence": "2026-12-21T21:00:00+00:00",
-      "edge": 0.0347,
-      "event_id": "d0b5a707047e2ef7bcce00dced8fc3cc",
-      "fair_american": 156,
-      "game": "Tulsa Golden Hurricane at San Francisco Dons",
-      "home_team": "San Francisco Dons",
-      "line": null,
-      "market": "moneyline",
-      "selection": "home"
-    }
-  ],
-  "as_of": "2026-12-21T19:04+00:00",
-  "captures": 730,
+  "alerts": [],
+  "as_of": "2026-12-21T19:55+00:00",
+  "captures": 731,
   "cells": [
     {
       "beat_close": 0.5961538461538461,
@@ -68,22 +52,22 @@
   "correction_factor": 1.8980067319667684,
   "current": [
     {
-      "american": 165,
-      "away_team": "Tulsa Golden Hurricane",
-      "book": "hardrockbet",
-      "books": 20,
-      "commence": "2026-12-21T21:00:00+00:00",
-      "edge": 0.0347,
-      "event_id": "d0b5a707047e2ef7bcce00dced8fc3cc",
-      "fair_american": 156,
-      "game": "Tulsa Golden Hurricane at San Francisco Dons",
-      "home_team": "San Francisco Dons",
-      "line": null,
-      "market": "moneyline",
+      "american": 100,
+      "away_team": "Omaha Mavericks",
+      "book": "espnbet",
+      "books": 10,
+      "commence": "2026-12-22T00:00:00+00:00",
+      "edge": 0.0232,
+      "event_id": "cd54bed56ce36ac611f64ce8f19fa11e",
+      "fair_american": -105,
+      "game": "Omaha Mavericks at Howard Bison",
+      "home_team": "Howard Bison",
+      "line": -3.5,
+      "market": "spread",
       "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-21T18:59:20+00:00",
+  "latest_capture": "2026-12-21T19:47:56+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
