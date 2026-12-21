@@ -1,8 +1,24 @@
 {
   "alert_edge": 0.03,
-  "alerts": [],
-  "as_of": "2026-12-21T15:29+00:00",
-  "captures": 727,
+  "alerts": [
+    {
+      "american": 190,
+      "away_team": "Appalachian St Mountaineers",
+      "book": "hardrockbet",
+      "books": 17,
+      "commence": "2026-12-21T19:00:00+00:00",
+      "edge": 0.031,
+      "event_id": "5f1427cee3f77e6b6566a1774b5f2101",
+      "fair_american": 181,
+      "game": "Appalachian St Mountaineers at Grambling St Tigers",
+      "home_team": "Grambling St Tigers",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    }
+  ],
+  "as_of": "2026-12-21T17:49+00:00",
+  "captures": 728,
   "cells": [
     {
       "beat_close": 0.5961538461538461,
@@ -52,22 +68,22 @@
   "correction_factor": 1.8980067319667684,
   "current": [
     {
-      "american": 100,
-      "away_team": "Lindenwood Lions",
+      "american": 190,
+      "away_team": "Appalachian St Mountaineers",
       "book": "hardrockbet",
-      "books": 16,
-      "commence": "2026-12-22T01:00:00+00:00",
-      "edge": 0.0232,
-      "event_id": "e3a5bae98bdfc4ed9424ce67044f515e",
-      "fair_american": -105,
-      "game": "Lindenwood Lions at Kansas St Wildcats",
-      "home_team": "Kansas St Wildcats",
-      "line": 18.5,
-      "market": "spread",
-      "selection": "away"
+      "books": 17,
+      "commence": "2026-12-21T19:00:00+00:00",
+      "edge": 0.031,
+      "event_id": "5f1427cee3f77e6b6566a1774b5f2101",
+      "fair_american": 181,
+      "game": "Appalachian St Mountaineers at Grambling St Tigers",
+      "home_team": "Grambling St Tigers",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-21T15:21:48+00:00",
+  "latest_capture": "2026-12-21T17:42:35+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
