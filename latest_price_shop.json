@@ -1,24 +1,8 @@
 {
   "alert_edge": 0.03,
-  "alerts": [
-    {
-      "american": -114,
-      "away_team": "Le Moyne Dolphins",
-      "book": "fanduel",
-      "books": 3,
-      "commence": "2026-12-21T19:00:00+00:00",
-      "edge": 0.0308,
-      "event_id": "40df4735baf00831af34766c8073631c",
-      "fair_american": -122,
-      "game": "Le Moyne Dolphins at Notre Dame Fighting Irish",
-      "home_team": "Notre Dame Fighting Irish",
-      "line": 28.5,
-      "market": "spread",
-      "selection": "away"
-    }
-  ],
-  "as_of": "2026-12-21T02:20+00:00",
-  "captures": 724,
+  "alerts": [],
+  "as_of": "2026-12-21T03:18+00:00",
+  "captures": 725,
   "cells": [
     {
       "beat_close": 0.6132075471698113,
@@ -71,9 +55,9 @@
       "american": -114,
       "away_team": "Le Moyne Dolphins",
       "book": "fanduel",
-      "books": 3,
+      "books": 4,
       "commence": "2026-12-21T19:00:00+00:00",
-      "edge": 0.0308,
+      "edge": 0.031,
       "event_id": "40df4735baf00831af34766c8073631c",
       "fair_american": -122,
       "game": "Le Moyne Dolphins at Notre Dame Fighting Irish",
@@ -83,27 +67,27 @@
       "selection": "away"
     },
     {
-      "american": 185,
-      "away_team": "Santa Clara Broncos",
-      "book": "betrivers",
+      "american": 375,
+      "away_team": "UIC Flames",
+      "book": "hardrockbet",
       "books": 13,
-      "commence": "2026-12-21T22:30:00+00:00",
-      "edge": 0.0222,
-      "event_id": "b061824a6248d7b8fd42d605ad0a625c",
-      "fair_american": 179,
-      "game": "Santa Clara Broncos at Boise State Broncos",
-      "home_team": "Boise State Broncos",
+      "commence": "2026-12-21T20:00:00+00:00",
+      "edge": 0.0237,
+      "event_id": "a8f23ce19902d7ca683dcf884c9dc224",
+      "fair_american": 364,
+      "game": "UIC Flames at Missouri St Bears",
+      "home_team": "Missouri St Bears",
       "line": null,
       "market": "moneyline",
-      "selection": "away"
+      "selection": "home"
     },
     {
       "american": -225,
       "away_team": "Green Bay Phoenix",
       "book": "fanduel",
-      "books": 10,
+      "books": 13,
       "commence": "2026-12-22T01:00:00+00:00",
-      "edge": 0.0261,
+      "edge": 0.0263,
       "event_id": "f290dd1d90896d25e7700c5440891d87",
       "fair_american": -245,
       "game": "Green Bay Phoenix at South Dakota St Jackrabbits",
@@ -113,7 +97,7 @@
       "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-21T02:13:50+00:00",
+  "latest_capture": "2026-12-21T03:13:42+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
