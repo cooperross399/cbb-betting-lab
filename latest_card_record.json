@@ -13519,8 +13519,8 @@
    "tier": "mid_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.4819,
-   "clv": 0.0034
+   "closeProbability": 0.4101,
+   "clv": -0.0684
   },
   {
    "date": "2026-12-21",
@@ -13541,8 +13541,8 @@
    "tier": "mid_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.5181,
-   "clv": 0.0181
+   "closeProbability": 0.4458,
+   "clv": -0.0542
   },
   {
    "date": "2026-12-21",
@@ -13563,8 +13563,8 @@
    "tier": "low_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.3389,
-   "clv": 0.0164
+   "closeProbability": 0.334,
+   "clv": 0.0114
   },
   {
    "date": "2026-12-21",
@@ -13585,8 +13585,8 @@
    "tier": "mid_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.6581,
-   "clv": 0.0355
+   "closeProbability": 0.6281,
+   "clv": 0.0055
   }
  ],
  "notes": [
