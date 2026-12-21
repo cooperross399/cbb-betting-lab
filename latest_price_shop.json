@@ -1,8 +1,24 @@
 {
   "alert_edge": 0.03,
-  "alerts": [],
-  "as_of": "2026-12-21T17:58+00:00",
-  "captures": 729,
+  "alerts": [
+    {
+      "american": 165,
+      "away_team": "Tulsa Golden Hurricane",
+      "book": "hardrockbet",
+      "books": 20,
+      "commence": "2026-12-21T21:00:00+00:00",
+      "edge": 0.0347,
+      "event_id": "d0b5a707047e2ef7bcce00dced8fc3cc",
+      "fair_american": 156,
+      "game": "Tulsa Golden Hurricane at San Francisco Dons",
+      "home_team": "San Francisco Dons",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    }
+  ],
+  "as_of": "2026-12-21T19:04+00:00",
+  "captures": 730,
   "cells": [
     {
       "beat_close": 0.5961538461538461,
@@ -38,36 +54,36 @@
       "ungraded": 35
     },
     {
-      "beat_close": 0.8,
-      "games": 4,
-      "graded": 5,
+      "beat_close": 0.8333333333333334,
+      "games": 5,
+      "graded": 6,
       "high": null,
       "low": null,
-      "mean": 0.009641947613628554,
-      "shops": 7,
+      "mean": 0.008579993342949196,
+      "shops": 9,
       "tier": "unplaced",
-      "ungraded": 2
+      "ungraded": 3
     }
   ],
   "correction_factor": 1.8980067319667684,
   "current": [
     {
-      "american": 190,
-      "away_team": "Appalachian St Mountaineers",
+      "american": 165,
+      "away_team": "Tulsa Golden Hurricane",
       "book": "hardrockbet",
-      "books": 17,
-      "commence": "2026-12-21T19:00:00+00:00",
-      "edge": 0.031,
-      "event_id": "5f1427cee3f77e6b6566a1774b5f2101",
-      "fair_american": 181,
-      "game": "Appalachian St Mountaineers at Grambling St Tigers",
-      "home_team": "Grambling St Tigers",
+      "books": 20,
+      "commence": "2026-12-21T21:00:00+00:00",
+      "edge": 0.0347,
+      "event_id": "d0b5a707047e2ef7bcce00dced8fc3cc",
+      "fair_american": 156,
+      "game": "Tulsa Golden Hurricane at San Francisco Dons",
+      "home_team": "San Francisco Dons",
       "line": null,
       "market": "moneyline",
       "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-21T17:53:11+00:00",
+  "latest_capture": "2026-12-21T18:59:20+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
