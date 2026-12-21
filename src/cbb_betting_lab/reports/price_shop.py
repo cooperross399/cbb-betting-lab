@@ -54,7 +54,13 @@ import pandas as pd
 
 from cbb_betting_lab import stats as S
 from cbb_betting_lab.models.trust import MIN_FAIR_BOOKS
-from cbb_betting_lab.reports.card_pricing import PRICE_BAND
+from cbb_betting_lab.reports.card_pricing import (
+    OFF_MARKET_GAP,
+    OFF_MARKET_MIN_OTHERS,
+    PRICE_BAND,
+    Quote,
+    on_market_quotes,
+)
 
 #: The least a book's price must beat the fair price by to be listed: the
 #: card's own edge bar, so a shop and a pick clear the same height.
@@ -144,6 +150,9 @@ def fair_board(store: pd.DataFrame | None, *, min_books: int = MIN_FAIR_BOOKS) -
     fair = fair[fair["size"] >= min_books].rename(columns={"median": "fair_first", "size": "books"})
     if fair.empty:
         return pd.DataFrame(columns=columns)
+    # A book's quote far more generous than the rest is an error rather than a
+    # price, and is never the best one (decision 134; `card_pricing.on_market_quotes`).
+    frame = frame[_on_market(frame, keys + ["selection"])]
     best = frame.loc[frame.groupby(keys + ["selection"])["decimal"].idxmax()]
     out = best.merge(fair.reset_index(), on=keys, how="inner")
     out["fair"] = out["fair_first"].where(out["first_side"], 1.0 - out["fair_first"])
@@ -151,6 +160,32 @@ def fair_board(store: pd.DataFrame | None, *, min_books: int = MIN_FAIR_BOOKS) -
     out["best_american"] = pd.to_numeric(out["american_odds"], errors="coerce")
     out["books"] = out["books"].astype(int)
     return out[columns].reset_index(drop=True)
+
+
+def _on_market(frame: pd.DataFrame, keys: list[str]) -> pd.Series:
+    """Which rows survive `card_pricing.on_market_quotes` inside their group.
+
+    Only a row that could be off the market is checked one by one: its implied
+    probability must sit more than `OFF_MARKET_GAP` below the highest in its
+    group, which every off-market quote's does, because the median of the other
+    books is never above their highest."""
+    implied = 1.0 / frame["decimal"]
+    groups = frame.groupby(keys, sort=False)
+    size = groups["decimal"].transform("size")
+    highest = implied.groupby([frame[k] for k in keys], sort=False).transform("max")
+    suspect = (size > OFF_MARKET_MIN_OTHERS) & (implied < highest - OFF_MARKET_GAP)
+    keep = pd.Series(True, index=frame.index)
+    if not suspect.any():
+        return keep
+    for _, group in frame[frame.set_index(keys).index.isin(
+            frame[suspect].set_index(keys).index)].groupby(keys, sort=False):
+        quotes = [Quote(book=str(i), american_odds=float(o))
+                  for i, o in zip(group.index, group["american_odds"])]
+        kept = {q.book for q in on_market_quotes(quotes)}
+        for i in group.index:
+            if str(i) not in kept:
+                keep[i] = False
+    return keep
 
 
 def shops(board: pd.DataFrame, *, allowlisted: Iterable[str] | None = None,
