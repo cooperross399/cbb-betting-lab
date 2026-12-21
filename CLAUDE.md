@@ -1473,6 +1473,18 @@ number (`settle_results.SPREAD_PLAY_TIERS`, `atsPlays`), counted from 16
 December, because the tiers were chosen on those games. Site only: nothing the
 card prices or picks moves, nothing is registered and no receipt is touched.
 
+### 2026-12-21: the card does not take a quote no other book is near (decision 134)
+
+The weekly review. On 2026-12-19 the morning card took Gonzaga at Michigan St
+at +455 at one book, an edge of +173% sized 0.6u, while the next capture had
+fifteen books near -110 on the same side. `card_pricing.on_market_quotes`
+now leaves out of the card's prices, and the price shop's best price, any quote
+whose implied probability sits more than ten points below the median of at
+least three other books on the same wager; before tip that happened twelve
+times in 2.6 million captured quotes, all moneylines. A defect fix: nothing is
+registered, no gate or bar moves, the quote stays in the stores as offered,
+no receipt is touched and no frozen opinion is re-cut.
+
 ## Contract strings — never change these
 
 Cooper's scheduled routines hard-code these. Renaming any of them silently

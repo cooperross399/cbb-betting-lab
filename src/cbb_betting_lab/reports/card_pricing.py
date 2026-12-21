@@ -114,6 +114,56 @@ EDGE_THRESHOLD = 0.02
 #: mis-keyed line, a book's error left hanging — and they all live out here.
 PRICE_BAND: tuple[float, float] = (-400.0, 600.0)
 
+#: A quote this far more generous than the other books is an error, not a price.
+#:
+#: Measured, not assumed (decision 134): over 2.6 million pre-tip book quotes
+#: in the line-movement captures from 2026-10-24 to 2026-12-21, a quote whose
+#: implied probability sat more than ten points below the median of at least
+#: three other books on the same wager happened twelve times, every one a
+#: moneyline at one of two books. On 2026-12-19 the morning card took a quote
+#: like that, Gonzaga at Michigan St at +455 at one book, when the next capture
+#: had fifteen books at -105 to -118 on the same side; the card printed an edge of +173% and a 0.6u stake on a price
+#: that was never there to bet. The PRICE_BAND above does not reach it, because
+#: +455 is inside the band. Such a quote is left out of the prices the card
+#: reads; it is still written to the forward ledger and the capture store as
+#: offered, because a refused quote is not a deleted one.
+OFF_MARKET_GAP = 0.10
+#: The other books a quote is compared against. Fewer than this and there is no
+#: market to be off.
+OFF_MARKET_MIN_OTHERS = 3
+
+
+def _raw_implied(american: float) -> float | None:
+    odds = _as_float(american)
+    if odds is None or odds == 0.0 or -100.0 < odds < 100.0:
+        return None
+    return -odds / (-odds + 100.0) if odds < 0 else 100.0 / (odds + 100.0)
+
+
+def on_market_quotes(quotes: Iterable["Quote"], *, gap: float = OFF_MARKET_GAP,
+                     min_others: int = OFF_MARKET_MIN_OTHERS) -> tuple["Quote", ...]:
+    """The quotes on one wager that are not off the market. See :data:`OFF_MARKET_GAP`.
+
+    A quote is off the market when at least `min_others` other books quote the
+    same wager and its implied probability lies more than `gap` below their
+    median. Only the generous side is refused: a book that is stingy costs the
+    card nothing, because the card takes the best price and never that one.
+    """
+    quotes = tuple(quotes)
+    implied = [_raw_implied(q.american_odds) for q in quotes]
+    kept = []
+    for i, quote in enumerate(quotes):
+        others = sorted(p for j, p in enumerate(implied) if j != i and p is not None)
+        mine = implied[i]
+        if mine is not None and len(others) >= min_others:
+            mid = len(others) // 2
+            median = others[mid] if len(others) % 2 else (others[mid - 1] + others[mid]) / 2.0
+            if mine < median - gap:
+                continue
+        kept.append(quote)
+    return tuple(kept)
+
+
 #: One game is one event. See the module docstring.
 MAX_POSITIONS_PER_GAME = 1
 #: And one night may be one observation. See the module docstring.
@@ -574,7 +624,7 @@ def select(
 
         priced = [
             (quote, expected_value(probability, quote.american_odds))
-            for quote in wager.quotes
+            for quote in on_market_quotes(wager.quotes)
         ]
         flat = [
             (q, e) for q, e in priced
