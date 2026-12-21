@@ -3,15 +3,15 @@
  "picks": 617,
  "comments_read": 1,
  "outcomes": {
-  "lost": 370,
-  "pending": 5,
+  "lost": 371,
+  "pending": 4,
   "unsettleable": 1,
   "won": 241
  },
  "clv": {
-  "picks": 365,
-  "mean": 0.0007,
-  "beatClosePct": 52.1
+  "picks": 366,
+  "mean": 0.0009,
+  "beatClosePct": 52.2
  },
  "rows": [
   {
@@ -13495,8 +13495,8 @@
    "model": 0.4392257615409543,
    "edge": 0.10107756318191075,
    "tier": "mid_major",
-   "outcome": "pending",
-   "result": null,
+   "outcome": "lost",
+   "result": "loss",
    "closeProbability": 0.3581,
    "clv": 0.0456
   },
