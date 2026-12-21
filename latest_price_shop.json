@@ -1,24 +1,8 @@
 {
   "alert_edge": 0.03,
-  "alerts": [
-    {
-      "american": 190,
-      "away_team": "Appalachian St Mountaineers",
-      "book": "hardrockbet",
-      "books": 17,
-      "commence": "2026-12-21T19:00:00+00:00",
-      "edge": 0.031,
-      "event_id": "5f1427cee3f77e6b6566a1774b5f2101",
-      "fair_american": 181,
-      "game": "Appalachian St Mountaineers at Grambling St Tigers",
-      "home_team": "Grambling St Tigers",
-      "line": null,
-      "market": "moneyline",
-      "selection": "home"
-    }
-  ],
-  "as_of": "2026-12-21T17:49+00:00",
-  "captures": 728,
+  "alerts": [],
+  "as_of": "2026-12-21T17:58+00:00",
+  "captures": 729,
   "cells": [
     {
       "beat_close": 0.5961538461538461,
@@ -83,7 +67,7 @@
       "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-21T17:42:35+00:00",
+  "latest_capture": "2026-12-21T17:53:11+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
