@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-21T19:55+00:00",
-  "captures": 731,
+  "as_of": "2026-12-21T20:22+00:00",
+  "captures": 732,
   "cells": [
     {
       "beat_close": 0.5961538461538461,
@@ -38,19 +38,34 @@
       "ungraded": 35
     },
     {
-      "beat_close": 0.8333333333333334,
-      "games": 5,
-      "graded": 6,
+      "beat_close": 0.7142857142857143,
+      "games": 6,
+      "graded": 7,
       "high": null,
       "low": null,
-      "mean": 0.008579993342949196,
-      "shops": 9,
+      "mean": -0.0016026989000200245,
+      "shops": 10,
       "tier": "unplaced",
       "ungraded": 3
     }
   ],
   "correction_factor": 1.8980067319667684,
   "current": [
+    {
+      "american": 165,
+      "away_team": "Tulsa Golden Hurricane",
+      "book": "hardrockbet",
+      "books": 20,
+      "commence": "2026-12-21T21:00:00+00:00",
+      "edge": 0.0262,
+      "event_id": "d0b5a707047e2ef7bcce00dced8fc3cc",
+      "fair_american": 158,
+      "game": "Tulsa Golden Hurricane at San Francisco Dons",
+      "home_team": "San Francisco Dons",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    },
     {
       "american": 100,
       "away_team": "Omaha Mavericks",
@@ -67,7 +82,7 @@
       "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-21T19:47:56+00:00",
+  "latest_capture": "2026-12-21T20:16:20+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
