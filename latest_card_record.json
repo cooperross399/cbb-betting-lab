@@ -1,17 +1,17 @@
 {
  "as_of": "2026-12-22",
- "picks": 622,
+ "picks": 623,
  "comments_read": 1,
  "outcomes": {
-  "lost": 375,
-  "pending": 5,
+  "lost": 376,
+  "pending": 4,
   "unsettleable": 1,
-  "won": 241
+  "won": 242
  },
  "clv": {
-  "picks": 370,
-  "mean": 0.0007,
-  "beatClosePct": 52.2
+  "picks": 372,
+  "mean": 0.0008,
+  "beatClosePct": 52.4
  },
  "rows": [
   {
@@ -13607,8 +13607,8 @@
    "tier": "high_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.5,
-   "clv": -0.0238
+   "closeProbability": 0.5362,
+   "clv": 0.0124
   },
   {
    "date": "2026-12-22",
@@ -13627,8 +13627,8 @@
    "model": 0.5978915001376275,
    "edge": 0.028847235710693475,
    "tier": "low_major",
-   "outcome": "pending",
-   "result": null,
+   "outcome": "won",
+   "result": "win",
    "closeProbability": 0.5362,
    "clv": 0.0362
   },
@@ -13651,8 +13651,8 @@
    "tier": "high_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.4638,
-   "clv": -0.0124
+   "closeProbability": 0.5,
+   "clv": 0.0238
   },
   {
    "date": "2026-12-22",
@@ -13673,8 +13673,8 @@
    "tier": "low_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.5249,
-   "clv": 0.0011
+   "closeProbability": 0.5,
+   "clv": -0.0238
   },
   {
    "date": "2026-12-22",
@@ -13693,10 +13693,32 @@
    "model": 0.19780454458070218,
    "edge": 0.0219373088200725,
    "tier": "mid_major",
+   "outcome": "lost",
+   "result": "loss",
+   "closeProbability": 0.2046,
+   "clv": 0.0228
+  },
+  {
+   "date": "2026-12-22",
+   "slot": "evening",
+   "eventId": "54240e03bbca6c4f0995fecdb18b7f25",
+   "home": "Chattanooga Mocs",
+   "away": "Samford Bulldogs",
+   "market": "total_points_h1",
+   "segment": "h1",
+   "category": "Totals",
+   "selection": "over",
+   "line": 72.5,
+   "price": 138.0,
+   "betDownTo": 137.0,
+   "book": "fanduel",
+   "model": 0.5242649938593364,
+   "edge": 0.06768402149353459,
+   "tier": "low_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.2087,
-   "clv": 0.0269
+   "closeProbability": null,
+   "clv": null
   }
  ],
  "notes": [

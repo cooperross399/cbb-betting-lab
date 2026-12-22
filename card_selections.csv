@@ -621,3 +621,4 @@ slate_date,card_slot,event_id,commence_time,home_team,away_team,market,segment,p
 2026-12-22,morning,ea5bb06dbb96e24fae3a2b222ebf511a,2026-12-22T17:00:00Z,Tulane Green Wave,Western Kentucky Hilltoppers,moneyline,game,,home,,450.0,449.0,hardrockbet,0.19780454458070218,0.0219373088200725,mid_major,state
 2026-12-22,morning,002e29b5e97532a15cde70f681e18350,2026-12-23T03:00:00Z,CSU Northridge Matadors,North Dakota St Bison,total_points,game,,over,165.5,-110.0,-113.0,fanduel,0.541586591815064,0.03472104816729504,low_major,state
 2026-12-22,morning,72477ea48532018217ec1ec961b39373,2026-12-22T18:00:00Z,New Hampshire Wildcats,Fairfield Stags,spread,game,,home,4.5,100.0,-101.0,espnbet,0.5978915001376275,0.028847235710693475,low_major,state
+2026-12-22,evening,54240e03bbca6c4f0995fecdb18b7f25,2026-12-23T00:00:00Z,Chattanooga Mocs,Samford Bulldogs,total_points_h1,h1,,over,72.5,138.0,137.0,fanduel,0.5242649938593364,0.06768402149353459,low_major,state
