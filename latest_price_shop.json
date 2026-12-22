@@ -1,24 +1,8 @@
 {
   "alert_edge": 0.03,
-  "alerts": [
-    {
-      "american": 111,
-      "away_team": "Sacred Heart Pioneers",
-      "book": "lowvig",
-      "books": 7,
-      "commence": "2026-12-22T18:00:00+00:00",
-      "edge": 0.0477,
-      "event_id": "46af094c061406d91a7e59b32673bec3",
-      "fair_american": 101,
-      "game": "Sacred Heart Pioneers at Kentucky Wildcats",
-      "home_team": "Kentucky Wildcats",
-      "line": 162.5,
-      "market": "total_points",
-      "selection": "under"
-    }
-  ],
-  "as_of": "2026-12-22T17:20+00:00",
-  "captures": 745,
+  "alerts": [],
+  "as_of": "2026-12-22T18:19+00:00",
+  "captures": 746,
   "cells": [
     {
       "beat_close": 0.6,
@@ -60,30 +44,14 @@
       "high": null,
       "low": null,
       "mean": 0.012159599431036653,
-      "shops": 8,
+      "shops": 9,
       "tier": "unplaced",
-      "ungraded": 2
+      "ungraded": 3
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [
-    {
-      "american": 111,
-      "away_team": "Sacred Heart Pioneers",
-      "book": "lowvig",
-      "books": 7,
-      "commence": "2026-12-22T18:00:00+00:00",
-      "edge": 0.0477,
-      "event_id": "46af094c061406d91a7e59b32673bec3",
-      "fair_american": 101,
-      "game": "Sacred Heart Pioneers at Kentucky Wildcats",
-      "home_team": "Kentucky Wildcats",
-      "line": 162.5,
-      "market": "total_points",
-      "selection": "under"
-    }
-  ],
-  "latest_capture": "2026-12-22T17:14:07+00:00",
+  "current": [],
+  "latest_capture": "2026-12-22T18:13:50+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
