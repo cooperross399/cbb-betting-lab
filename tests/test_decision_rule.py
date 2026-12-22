@@ -65,3 +65,22 @@ def test_a_season_that_loses_is_read_as_a_loser_and_props_are_left_out():
     assert mid["opinions"] == 12_000
     assert mid["outcome"] == DR.STOP_LOSER
     assert next(r for r in record["tiers"] if r["cut"] == "high_major")["outcome"] == DR.DID_NOT_RUN
+
+
+def test_survival_is_labelled_only_where_it_can_change_the_outcome(monkeypatch):
+    """Decision 135: labelling every opinion against the hourly store outran the
+    card run's step and the report vanished from card-feed. A loser, or a row
+    under the floors, never reads the reachability clause, so it is not paid for."""
+    calls = []
+    monkeypatch.setattr(DR, "_survived_roi", lambda rows, store: calls.append(len(rows)) or 0.01)
+    rng = random.Random(7)
+    losing = [_row(i, tier="mid_major", won=rng.random() < 0.40) for i in range(12_000)]
+    record = DR.build_record(pd.DataFrame(losing), looks=152, as_of="2027-04-19", store=pd.DataFrame({"x": [1]}))
+    assert calls == []
+    assert all(r["survived_roi"] is None for r in record["tiers"])
+
+    winning = [_row(i, tier="low_major", won=rng.random() < 0.70) for i in range(12_000)]
+    record = DR.build_record(pd.DataFrame(winning), looks=152, as_of="2027-04-19", store=pd.DataFrame({"x": [1]}))
+    low = next(r for r in record["tiers"] if r["cut"] == "low_major")
+    assert low["survived_roi"] == 0.01 and low["outcome"] == DR.CANDIDATE
+    assert calls, "a row above zero past both floors must read the survival clause"

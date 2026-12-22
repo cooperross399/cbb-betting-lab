@@ -727,15 +727,30 @@ jobs:
         # cards, and the health step says so as a warning.
         id: closing_alarm
         continue-on-error: true
-        timeout-minutes: 5
+        timeout-minutes: 10
         env:
           PYTHONPATH: src
         run: |
           set -eu
           python scripts/run_closing_alarm.py
           cat data/outputs/cbb_closing_alarm.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Apply the April rule and grade the price shop
+        # Their own step since decision 135. They rode in the closing alarm's
+        # five-minute step, and once the alarm alone took three and a half
+        # minutes on a half-million-row ledger the step timed out before the
+        # April rule finished: `latest_decision_rule.md` and
+        # `latest_price_shop.md` were missing from card-feed from 2026-12-09.
+        # SOFT, like the alarm: the card does not read either.
+        id: decision_rule
+        continue-on-error: true
+        timeout-minutes: 10
+        env:
+          PYTHONPATH: src
+        run: |
+          set -eu
           # The April rule's dry run (`reports/decision_rule.py`) reads the
-          # same ledger, so it rides in this step and on the feed beside it.
+          # same ledger as the alarm and rides on the feed beside it.
           python scripts/run_decision_rule.py
           cat data/outputs/cbb_decision_rule.md >> "$GITHUB_STEP_SUMMARY"
           # The price shop's closing-line grades (decision 91), from the same
@@ -990,6 +1005,9 @@ jobs:
           fi
           if [ "${{ steps.closing_alarm.outcome }}" != "success" ]; then
             echo "::warning::The closing-line alarm did not run (outcome: ${{ steps.closing_alarm.outcome }}); the card is unaffected."
+          fi
+          if [ "${{ steps.decision_rule.outcome }}" != "success" ]; then
+            echo "::warning::The April rule's dry run or the price shop's grades did not run (outcome: ${{ steps.decision_rule.outcome }}); the card is unaffected."
           fi
           if [ "${{ steps.nightly_learning.outcome }}" != "success" ]; then
             echo "::warning::Last night was not graded (outcome: ${{ steps.nightly_learning.outcome }}); the ratings still refit on every result in the tables, and the card is unaffected."

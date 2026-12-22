@@ -115,6 +115,15 @@ def queue_entry(n: int, *, direction: str = "higher", stage: str = "discovery") 
     }
 
 
+@pytest.fixture(autouse=True)
+def _withdrawal_switched_on(monkeypatch):
+    """The demotion tests below test the withdrawal machinery, so they run it
+    switched on. `WITHDRAW_ON_DEMOTION` is off in the lab by Cooper's standing
+    instruction (decisions 111 and 135); the tests that pin the OFF state
+    switch it back off themselves."""
+    monkeypatch.setattr(LOOP, "WITHDRAW_ON_DEMOTION", True)
+
+
 @pytest.fixture()
 def lab(tmp_path: Path) -> dict:
     """A complete, empty lab: outputs, processed, manual, scripts."""
@@ -1359,3 +1368,56 @@ def test_the_weekly_backtest_writes_its_own_record_and_not_the_standing_one(
     assert LOOP.GRADED_BETS_FILENAME not in backtest.replace(
         LOOP.DRIFT_GRADED_BETS_FILENAME, ""
     )
+
+
+# --------------------------------------------------------------------------
+# Decision 135: the expired price archive, and withdrawals held
+# --------------------------------------------------------------------------
+
+
+def test_withdrawal_is_off_in_the_lab_itself():
+    """Cooper, 2026-11-19: "dont withdraw anything". The module constant, not
+    the test's monkeypatch, is what the Sunday run reads."""
+    source = Path(LOOP.__file__).read_text(encoding="utf-8")
+    assert "\nWITHDRAW_ON_DEMOTION = False\n" in source
+
+
+def test_a_fired_demotion_is_named_and_held_when_withdrawal_is_off(lab: dict, monkeypatch):
+    monkeypatch.setattr(LOOP, "WITHDRAW_ON_DEMOTION", False)
+    with_siblings(lab)
+    allowlist(lab, "spread")
+    settled_ledger(lab, market="spread", rows=900, profit=-0.30)
+    exit_code = run(lab)
+
+    policy = staging.load(lab["manual"])
+    assert "spread" in policy.allowlist
+    assert not policy.withdrawn
+    assert exit_code == LOOP.EXIT_OK
+    record = json.loads(LOOP.record_path(CBB, lab["outputs"]).read_text(encoding="utf-8"))
+    step = next(s for s in record["steps"] if s["name"] == "check for auto-demotion")
+    assert step["status"] == LOOP.OK
+    assert "spread" in step["detail"] and "would be withdrawn" in step["detail"]
+
+
+def test_an_expired_price_archive_skips_the_price_steps_and_nothing_else(lab: dict):
+    """No bought store could be restored: the price steps are SKIPPED with the
+    reason, the rest of the week runs, and the run is clean rather than red
+    every Sunday for a state nobody can act on."""
+    with_siblings(lab)
+    from cbb_betting_lab.providers import historical as H
+
+    H.store_path(CBB, lab["processed"], H.CARD_WINDOW).unlink()
+    exit_code = run(lab, "--price-store-expired")
+    steps = steps_from(lab)
+
+    for name in (
+        "re-run the price backtest and replication",
+        "verify the backtest record",
+        "re-verify walk-forward",
+        "build the de-vig frame with each bet's complement",
+        "regress outcome on market-implied vs model-implied, weekly",
+    ):
+        assert steps[name] == LOOP.SKIPPED, name
+    assert steps["refit the ratings walk-forward"] == LOOP.OK
+    assert steps["re-render the claims report from its run record"] == LOOP.OK
+    assert exit_code == LOOP.EXIT_OK

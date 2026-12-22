@@ -1485,6 +1485,20 @@ times in 2.6 million captured quotes, all moneylines. A defect fix: nothing is
 registered, no gate or bar moves, the quote stays in the stores as offered,
 no receipt is touched and no frozen opinion is re-cut.
 
+### 2026-12-22: the weekly refit runs without the expired archive, and the April rule is back on the feed (decision 135)
+
+Two jobs repaired, nothing rebought. Weekly Refit and Measure exited red three
+Sundays running because the bought price store's 90-day artifact had expired:
+it now skips the price steps with that reason (`--price-store-expired`) and the
+committed records stand. Its auto-demotion check had also been withdrawing four
+markets in a runner that cannot push; `run_weekly_loop.WITHDRAW_ON_DEMOTION` is
+off on Cooper's *"dont withdraw anything"* (decision 111), so it names them and
+withdraws nothing. And `latest_decision_rule.md` and `latest_price_shop.md` were
+missing from card-feed from 9 December, because they shared the closing alarm's
+five-minute step; they have their own step now, and the April rule labels price
+survival only where it can change an outcome. No outcome, gate or bar moves,
+nothing is registered and no receipt is touched.
+
 ## Contract strings — never change these
 
 Cooper's scheduled routines hard-code these. Renaming any of them silently

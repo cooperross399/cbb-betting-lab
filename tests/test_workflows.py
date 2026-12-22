@@ -2286,6 +2286,7 @@ GAMEDAY_CONTEXT: dict[str, str] = {
     "steps.line_moves.outcome": "success",
     "steps.spread_bias.outcome": "success",
     "steps.closing_alarm.outcome": "success",
+    "steps.decision_rule.outcome": "success",
     "steps.nightly_learning.outcome": "success",
     "steps.settle.outputs.props_excluded": "",
 }
