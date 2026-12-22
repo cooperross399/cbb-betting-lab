@@ -1,24 +1,8 @@
 {
   "alert_edge": 0.03,
-  "alerts": [
-    {
-      "american": 110,
-      "away_team": "Longwood Lancers",
-      "book": "hardrockbet",
-      "books": 13,
-      "commence": "2026-12-23T00:00:00+00:00",
-      "edge": 0.05,
-      "event_id": "0de18895300a5001a7fffd694f231a05",
-      "fair_american": -100,
-      "game": "Longwood Lancers at Georgia Tech Yellow Jackets",
-      "home_team": "Georgia Tech Yellow Jackets",
-      "line": -10.5,
-      "market": "spread",
-      "selection": "home"
-    }
-  ],
-  "as_of": "2026-12-22T13:49+00:00",
-  "captures": 742,
+  "alerts": [],
+  "as_of": "2026-12-22T14:20+00:00",
+  "captures": 743,
   "cells": [
     {
       "beat_close": 0.6,
@@ -81,24 +65,9 @@
       "line": null,
       "market": "moneyline",
       "selection": "away"
-    },
-    {
-      "american": 110,
-      "away_team": "Longwood Lancers",
-      "book": "hardrockbet",
-      "books": 13,
-      "commence": "2026-12-23T00:00:00+00:00",
-      "edge": 0.05,
-      "event_id": "0de18895300a5001a7fffd694f231a05",
-      "fair_american": -100,
-      "game": "Longwood Lancers at Georgia Tech Yellow Jackets",
-      "home_team": "Georgia Tech Yellow Jackets",
-      "line": -10.5,
-      "market": "spread",
-      "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-22T13:41:59+00:00",
+  "latest_capture": "2026-12-22T14:13:47+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
