@@ -1,20 +1,19 @@
 # CBB price shop
 
-As of 2026-12-22T01:18+00:00. Every main-market side where one book's price beats the market's fair price (the median of 3+ books' own no-vig quotes) by at least 2%. No model is read: this is a slow book, not an opinion about the game. Advice only; the card does not read it.
+As of 2026-12-22T02:19+00:00. Every main-market side where one book's price beats the market's fair price (the median of 3+ books' own no-vig quotes) by at least 2%. No model is read: this is a slow book, not an opinion about the game. Advice only; the card does not read it.
 
 ## Right now
 
-From the capture of 2026-12-22T01:13:41+00:00.
+From the capture of 2026-12-22T02:13:45+00:00.
 
 | Tip (UTC) | Game | Side | Book | Price | Fair | Edge |
 |:---|:---|:---|:---|---:|---:|---:|
-| 2026-12-22 19:00 | Colgate Raiders at Clemson Tigers | away +12.5 | fanduel | -105 | -116 | +4.8% |
-| 2026-12-23 01:30 | Creighton Bluejays at Xavier Musketeers | away +5.5 | lowvig | -101 | -119 | +8.1% |
-| 2026-12-23 03:00 | Pacific Tigers at Sacramento St Hornets | home +2.5 | fanduel | -110 | -118 | +3.3% |
+| 2026-12-23 00:00 | Southern Illinois Salukis at Drake Bulldogs | home moneyline | fanduel | -152 | -163 | +2.8% |
+| 2026-12-23 03:00 | Pacific Tigers at Sacramento St Hornets | home +2.5 | espnbet | +100 | -105 | +2.3% |
 
 ## Did the shops beat the close?
 
-Each side's first shop, graded against the fair price of the same side at the same line at the last capture before tip (739 capture(s) read). Per tier, clustered by game, corrected across 251 cumulative hypotheses (x1.8980); a tier needs 30 graded sides for an interval. Closing-line value is not a return.
+Each side's first shop, graded against the fair price of the same side at the same line at the last capture before tip (740 capture(s) read). Per tier, clustered by game, corrected across 251 cumulative hypotheses (x1.8980); a tier needs 30 graded sides for an interval. Closing-line value is not a return.
 
 | Tier | Shops | Graded | Games | Mean CLV | Corrected | Beat the close | Line gone at close |
 |:---|---:|---:|---:|---:|:---|---:|---:|
