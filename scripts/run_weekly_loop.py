@@ -305,6 +305,18 @@ EXIT_FAULT = 2
 #: be a run whose decision nobody acted on.
 EXIT_DEMOTION_PENDING = 3
 
+#: WHETHER A FIRED DEMOTION WITHDRAWS. Off by Cooper's standing instruction of
+#: 2026-11-19, *"dont withdraw anything"* (decision 111), the same instruction
+#: that switched off `closing_gate.GATE_ON` and the rung cap. The check still
+#: runs every week and every market that would have fallen through its
+#: receipt's floor is named in the step and the report; nothing is taken off
+#: the allowlist and the run does not exit :data:`EXIT_DEMOTION_PENDING` for a
+#: withdrawal nobody is going to commit. Before this switch (decision 135) the
+#: loop withdrew four markets in a runner that cannot push, exited red on
+#: 2026-12-07, -14 and -21, and the card went on reading all four, which is
+#: the state this constant now states openly. The tests switch it on.
+WITHDRAW_ON_DEMOTION = False
+
 
 class WeeklyLoopError(RuntimeError):
     """An instrument fault. Distinct from a step that merely did not run."""
@@ -1545,6 +1557,20 @@ def build_parser() -> argparse.ArgumentParser:
     )
     parser.add_argument("--python", default="", help="Interpreter for the subprocesses.")
     parser.add_argument(
+        "--price-store-expired",
+        action="store_true",
+        help=(
+            "The workflow found no unexpired bought price store to restore "
+            "(the purchase artifacts are kept 90 days and the last purchase "
+            "was in September). The price backtest, its verification, the "
+            "de-vig frame and the weekly forecast-skill regression are then "
+            "SKIPPED with that reason rather than run against nothing and "
+            "reported failed every week. The committed records in "
+            "data/outputs/ stand; rebuying the archive is a bulk credit spend "
+            "this loop never makes (decision 135)."
+        ),
+    )
+    parser.add_argument(
         "--dry-run",
         action="store_true",
         help=(
@@ -1693,67 +1719,90 @@ def main(argv: list[str] | None = None) -> int:
     # and the run is already marked degraded so nobody can read it as this
     # week's model. Skipping it as well would turn one missing step into a week
     # with no measurement at all.
-    steps.append(
-        run_script(
-            BACKTEST_SCRIPT,
-            # `--write-graded` is what the regression reads. Without it the
-            # backtest writes a return and no rows, and forecast_skill has
-            # nothing to score — which reads as a null result and is not one.
-            passthrough
-            + [
-                "--write-graded",
-                str(processed_dir / DRIFT_GRADED_BETS_FILENAME),
-                "--output-dir",
-                str(drift_dir),
-            ],
-            scripts_dir=scripts_dir,
-            name="re-run the price backtest and replication",
-            dry_run=args.dry_run,
-            timeout_seconds=timeout_seconds,
-            python=args.python,
+    if args.price_store_expired:
+        # THE BOUGHT ARCHIVE HAS EXPIRED, AND THAT IS A STATE, NOT A FAULT.
+        # Its 90-day artifact lapsed in December and nothing rebuilds it
+        # without buying it again, which this loop never does. Running the
+        # backtest against no store failed it every Sunday from 2026-12-07 and
+        # turned the whole run red for a reason nobody could act on. The
+        # committed records in data/outputs/ stand as the last measurement
+        # (decision 135).
+        reason = (
+            "skipped: no unexpired bought price store could be restored (the "
+            "purchase artifacts are kept 90 days). The committed records in "
+            "data/outputs/ are the last measurement and stand; rebuying the "
+            "archive is a bulk credit spend this loop does not make."
         )
-    )
-    if args.dry_run:
-        # Nothing measured, so there is nothing to verify — and reporting a
-        # record left over from last week as stale would be a dry run inventing
-        # a fault it did not find.
-        backtest_summary = {"readable": False, "dry_run": True}
-        walk_summary = {"verified": False, "dry_run": True}
-        steps.append(
-            Step(
-                name="verify the backtest record",
-                status=SKIPPED,
-                detail="--dry-run: no measurement ran, so there is nothing to verify.",
-            )
-        )
-        steps.append(
-            Step(
-                name="re-verify walk-forward",
-                status=SKIPPED,
-                detail="--dry-run: no measurement ran, so there is nothing to verify.",
-            )
-        )
+        backtest_summary = {"readable": False, "price_store_expired": True}
+        walk_summary = {"verified": False, "price_store_expired": True}
+        for skipped_name in (
+            "re-run the price backtest and replication",
+            "verify the backtest record",
+            "re-verify walk-forward",
+        ):
+            steps.append(Step(name=skipped_name, status=SKIPPED, detail=reason))
     else:
-        # VERIFIES THE RECORD THIS RUN WROTE, WHICH IS THE DRIFT ONE.
-        #
-        # The check asks "did the backtest actually re-run, and is its
-        # correction the ledger's current count?" Pointed at the standing
-        # full-population record it now answers no every week by construction —
-        # that record is the deliberate occasional run's and this loop no longer
-        # touches it, which is the whole point of the separation. Pointing it
-        # there would make a correct state report degraded for ever, and a
-        # status nobody can ever clear is a status nobody reads.
-        verify_step, backtest_summary = verify_backtest_record(
-            PB.record_path(competition, drift_dir),
-            looks_expected=looks,
-            started_at=started_at,
-            replication_record=WC.replication_path(competition, drift_dir),
+        steps.append(
+            run_script(
+                BACKTEST_SCRIPT,
+                # `--write-graded` is what the regression reads. Without it the
+                # backtest writes a return and no rows, and forecast_skill has
+                # nothing to score — which reads as a null result and is not one.
+                passthrough
+                + [
+                    "--write-graded",
+                    str(processed_dir / DRIFT_GRADED_BETS_FILENAME),
+                    "--output-dir",
+                    str(drift_dir),
+                ],
+                scripts_dir=scripts_dir,
+                name="re-run the price backtest and replication",
+                dry_run=args.dry_run,
+                timeout_seconds=timeout_seconds,
+                python=args.python,
+            )
         )
-        steps.append(verify_step)
-        walk_step, walk_summary = verify_walk_forward(
-            Path(args.verify_bets) if args.verify_bets else None
-        )
-        steps.append(walk_step)
+        if args.dry_run:
+            # Nothing measured, so there is nothing to verify — and reporting a
+            # record left over from last week as stale would be a dry run inventing
+            # a fault it did not find.
+            backtest_summary = {"readable": False, "dry_run": True}
+            walk_summary = {"verified": False, "dry_run": True}
+            steps.append(
+                Step(
+                    name="verify the backtest record",
+                    status=SKIPPED,
+                    detail="--dry-run: no measurement ran, so there is nothing to verify.",
+                )
+            )
+            steps.append(
+                Step(
+                    name="re-verify walk-forward",
+                    status=SKIPPED,
+                    detail="--dry-run: no measurement ran, so there is nothing to verify.",
+                )
+            )
+        else:
+            # VERIFIES THE RECORD THIS RUN WROTE, WHICH IS THE DRIFT ONE.
+            #
+            # The check asks "did the backtest actually re-run, and is its
+            # correction the ledger's current count?" Pointed at the standing
+            # full-population record it now answers no every week by construction —
+            # that record is the deliberate occasional run's and this loop no longer
+            # touches it, which is the whole point of the separation. Pointing it
+            # there would make a correct state report degraded for ever, and a
+            # status nobody can ever clear is a status nobody reads.
+            verify_step, backtest_summary = verify_backtest_record(
+                PB.record_path(competition, drift_dir),
+                looks_expected=looks,
+                started_at=started_at,
+                replication_record=WC.replication_path(competition, drift_dir),
+            )
+            steps.append(verify_step)
+            walk_step, walk_summary = verify_walk_forward(
+                Path(args.verify_bets) if args.verify_bets else None
+            )
+            steps.append(walk_step)
 
     # ---- Step 4: re-render the claims report from the run record.
     #
@@ -1764,43 +1813,50 @@ def main(argv: list[str] | None = None) -> int:
     # pre-registration it exists to be. The generated claims report is
     # `data/outputs/cbb_what_we_can_claim.md`, which CLAUDE.md pins as the
     # claims output, and that is what is re-rendered from the run record here.
-    steps.append(
-        run_script(
-            SKILL_FRAME_SCRIPT,
-            # Built from THIS run's graded bets and written beside them. The
-            # step used to take the processed directory alone, which meant it
-            # read whatever `cbb_graded_bets.csv` happened to be there — the
-            # full-population file when a deliberate run had left one, and the
-            # drift run's own output once that started overwriting it. Naming
-            # both ends keeps the drift pipeline closed: drift bets in, drift
-            # frame out, and the standing frame untouched either way.
-            [
-                "--processed-dir", str(processed_dir),
-                "--graded", str(processed_dir / DRIFT_GRADED_BETS_FILENAME),
-                "--out", str(processed_dir / DRIFT_SKILL_FRAME_FILENAME),
-            ],
-            scripts_dir=scripts_dir,
-            name="build the de-vig frame with each bet's complement",
-            dry_run=args.dry_run,
-            timeout_seconds=timeout_seconds,
-            python=args.python,
+    if args.price_store_expired:
+        for skipped_name in (
+            "build the de-vig frame with each bet's complement",
+            "regress outcome on market-implied vs model-implied, weekly",
+        ):
+            steps.append(Step(name=skipped_name, status=SKIPPED, detail=reason))
+    else:
+        steps.append(
+            run_script(
+                SKILL_FRAME_SCRIPT,
+                # Built from THIS run's graded bets and written beside them. The
+                # step used to take the processed directory alone, which meant it
+                # read whatever `cbb_graded_bets.csv` happened to be there — the
+                # full-population file when a deliberate run had left one, and the
+                # drift run's own output once that started overwriting it. Naming
+                # both ends keeps the drift pipeline closed: drift bets in, drift
+                # frame out, and the standing frame untouched either way.
+                [
+                    "--processed-dir", str(processed_dir),
+                    "--graded", str(processed_dir / DRIFT_GRADED_BETS_FILENAME),
+                    "--out", str(processed_dir / DRIFT_SKILL_FRAME_FILENAME),
+                ],
+                scripts_dir=scripts_dir,
+                name="build the de-vig frame with each bet's complement",
+                dry_run=args.dry_run,
+                timeout_seconds=timeout_seconds,
+                python=args.python,
+            )
         )
-    )
-    steps.append(
-        run_script(
-            FORECAST_SCRIPT,
-            [
-                "--competition", competition.key,
-                "--graded", str(processed_dir / DRIFT_SKILL_FRAME_FILENAME),
-                "--output-dir", str(drift_dir),
-            ],
-            scripts_dir=scripts_dir,
-            name="regress outcome on market-implied vs model-implied, weekly",
-            dry_run=args.dry_run,
-            timeout_seconds=timeout_seconds,
-            python=args.python,
+        steps.append(
+            run_script(
+                FORECAST_SCRIPT,
+                [
+                    "--competition", competition.key,
+                    "--graded", str(processed_dir / DRIFT_SKILL_FRAME_FILENAME),
+                    "--output-dir", str(drift_dir),
+                ],
+                scripts_dir=scripts_dir,
+                name="regress outcome on market-implied vs model-implied, weekly",
+                dry_run=args.dry_run,
+                timeout_seconds=timeout_seconds,
+                python=args.python,
+            )
         )
-    )
     steps.append(
         run_script(
             CLAIMS_SCRIPT,
@@ -1904,6 +1960,38 @@ def main(argv: list[str] | None = None) -> int:
                         f"{len(findings)} allowlisted market(s) checked against "
                         "the floor their receipts declared; none has fallen "
                         "through it."
+                    ),
+                )
+            )
+        elif not WITHDRAW_ON_DEMOTION:
+            # Decision 135, on Cooper's "dont withdraw anything" (decision
+            # 111): named, never applied. The findings are relabelled so the
+            # record and the report say "held", not "withdrawn".
+            findings = [
+                replace(
+                    f,
+                    withdraw=False,
+                    reason=(
+                        "HELD, NOT WITHDRAWN (decision 111, Cooper: \"dont "
+                        "withdraw anything\"): " + f.reason
+                    ),
+                )
+                if f.withdraw
+                else f
+                for f in findings
+            ]
+            steps.append(
+                Step(
+                    name="check for auto-demotion",
+                    status=OK,
+                    detail=(
+                        f"{len(findings)} allowlisted market(s) checked; "
+                        f"{len(withdrawing)} fell through the floor their "
+                        "receipts declared and would be withdrawn: "
+                        + ", ".join(f.market for f in withdrawing)
+                        + ". Nothing was withdrawn: Cooper's standing "
+                        "instruction is that the card withdraws nothing "
+                        "(decisions 111 and 135)."
                     ),
                 )
             )

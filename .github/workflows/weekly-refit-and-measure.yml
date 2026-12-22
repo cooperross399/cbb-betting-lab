@@ -276,7 +276,8 @@ jobs:
           printf '## Bought price store\n\n' >> "$GITHUB_STEP_SUMMARY"
           if [ -z "$FROM_RUN" ]; then
             echo "::warning::No unexpired ${WINDOW}-window store artifact in the last $PURCHASE_RUNS_TO_SEARCH runs of $PURCHASE_WORKFLOW. This week measures no bought population."
-            printf 'No store restored: nothing in the last %s runs of `%s` still holds a `%s` store artifact. The backtest will report the population missing rather than score a store nobody can date.\n' "$PURCHASE_RUNS_TO_SEARCH" "$PURCHASE_WORKFLOW" "$WINDOW" >> "$GITHUB_STEP_SUMMARY"
+            printf 'No store restored: nothing in the last %s runs of `%s` still holds a `%s` store artifact. The price steps are skipped and the committed records stand (decision 135).\n' "$PURCHASE_RUNS_TO_SEARCH" "$PURCHASE_WORKFLOW" "$WINDOW" >> "$GITHUB_STEP_SUMMARY"
+            echo "restored=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
           ROWS=$(wc -l < "$STORE")
@@ -346,6 +347,12 @@ jobs:
           fi
           if [ "${{ inputs.dry_run }}" = "true" ]; then
             FLAGS="$FLAGS --dry-run"
+          fi
+          # The bought archive's 90-day artifact expired in December and is
+          # not rebought (decision 135): the price steps are skipped, not
+          # failed, when the restore step found nothing to restore.
+          if [ "${{ steps.store.outputs.restored }}" = "false" ]; then
+            FLAGS="$FLAGS --price-store-expired"
           fi
           python scripts/run_weekly_loop.py --competition cbb $FLAGS \
             | tee -a "$GITHUB_STEP_SUMMARY"

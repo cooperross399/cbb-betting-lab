@@ -104,7 +104,19 @@ def _survived_roi(rows: pd.DataFrame, store: pd.DataFrame | None) -> float | Non
 def _row(label: str, rows: pd.DataFrame, *, looks: int, store) -> dict:
     interval = FE._interval(rows, looks=looks)
     games_n = int(rows["event_id"].nunique()) if len(rows) else 0
-    survived = _survived_roi(rows, store)
+    # Survival is labelled only where it can change the outcome: past both
+    # floors with a corrected interval above zero. Labelling every opinion
+    # against the hourly store took longer than the card run's five-minute
+    # step allowed once the ledger passed half a million rows, and the
+    # report went missing from card-feed from 2026-12-09 (decision 135).
+    # Below the floors, or on an interval that does not clear zero, the
+    # clause is never read, so nothing about the outcome moves.
+    needed = (
+        len(rows) >= FLOOR_OPINIONS
+        and games_n >= FLOOR_GAMES
+        and float(interval.adjusted_low) > 0
+    )
+    survived = _survived_roi(rows, store) if needed else None
     return {
         "cut": label,
         "opinions": int(len(rows)),
@@ -179,7 +191,9 @@ def render(record: Mapping) -> str:
         f"{record['floor_games']:,} distinct games. Below it the test did not run, and "
         "the number is not read. A candidate is never a green light: a second season "
         "confirms or kills it. A survived-price return of — means survival could not "
-        "be labelled, so the reachability clause is unread rather than passed. The "
+        "be labelled, or was not needed because the row is below the floors or its "
+        "interval does not clear zero; the reachability clause is then unread rather "
+        "than passed. The "
         "pooled row is computed for the stopping rule and is never the headline.",
         "",
     ]
