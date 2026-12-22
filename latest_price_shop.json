@@ -1,8 +1,54 @@
 {
   "alert_edge": 0.03,
-  "alerts": [],
-  "as_of": "2026-12-22T00:21+00:00",
-  "captures": 738,
+  "alerts": [
+    {
+      "american": -105,
+      "away_team": "Colgate Raiders",
+      "book": "fanduel",
+      "books": 4,
+      "commence": "2026-12-22T19:00:00+00:00",
+      "edge": 0.0478,
+      "event_id": "bffc10c95321bd75907836f258e1a307",
+      "fair_american": -116,
+      "game": "Colgate Raiders at Clemson Tigers",
+      "home_team": "Clemson Tigers",
+      "line": 12.5,
+      "market": "spread",
+      "selection": "away"
+    },
+    {
+      "american": -101,
+      "away_team": "Creighton Bluejays",
+      "book": "lowvig",
+      "books": 5,
+      "commence": "2026-12-23T01:30:00+00:00",
+      "edge": 0.081,
+      "event_id": "29a785e6d94e6d8aade9cc50a15a7f86",
+      "fair_american": -119,
+      "game": "Creighton Bluejays at Xavier Musketeers",
+      "home_team": "Xavier Musketeers",
+      "line": 5.5,
+      "market": "spread",
+      "selection": "away"
+    },
+    {
+      "american": -110,
+      "away_team": "Pacific Tigers",
+      "book": "fanduel",
+      "books": 5,
+      "commence": "2026-12-23T03:00:00+00:00",
+      "edge": 0.0331,
+      "event_id": "5e97c2a99c43f6b1ffcd1da2781f2ecd",
+      "fair_american": -118,
+      "game": "Pacific Tigers at Sacramento St Hornets",
+      "home_team": "Sacramento St Hornets",
+      "line": 2.5,
+      "market": "spread",
+      "selection": "home"
+    }
+  ],
+  "as_of": "2026-12-22T01:18+00:00",
+  "captures": 739,
   "cells": [
     {
       "beat_close": 0.5961538461538461,
@@ -38,20 +84,66 @@
       "ungraded": 35
     },
     {
-      "beat_close": 0.8,
-      "games": 9,
-      "graded": 10,
+      "beat_close": 0.6923076923076923,
+      "games": 12,
+      "graded": 13,
       "high": null,
       "low": null,
-      "mean": 0.008221472608833057,
-      "shops": 13,
+      "mean": 0.00268717778871343,
+      "shops": 16,
       "tier": "unplaced",
       "ungraded": 3
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [],
-  "latest_capture": "2026-12-22T00:13:58+00:00",
+  "current": [
+    {
+      "american": -105,
+      "away_team": "Colgate Raiders",
+      "book": "fanduel",
+      "books": 4,
+      "commence": "2026-12-22T19:00:00+00:00",
+      "edge": 0.0478,
+      "event_id": "bffc10c95321bd75907836f258e1a307",
+      "fair_american": -116,
+      "game": "Colgate Raiders at Clemson Tigers",
+      "home_team": "Clemson Tigers",
+      "line": 12.5,
+      "market": "spread",
+      "selection": "away"
+    },
+    {
+      "american": -101,
+      "away_team": "Creighton Bluejays",
+      "book": "lowvig",
+      "books": 5,
+      "commence": "2026-12-23T01:30:00+00:00",
+      "edge": 0.081,
+      "event_id": "29a785e6d94e6d8aade9cc50a15a7f86",
+      "fair_american": -119,
+      "game": "Creighton Bluejays at Xavier Musketeers",
+      "home_team": "Xavier Musketeers",
+      "line": 5.5,
+      "market": "spread",
+      "selection": "away"
+    },
+    {
+      "american": -110,
+      "away_team": "Pacific Tigers",
+      "book": "fanduel",
+      "books": 5,
+      "commence": "2026-12-23T03:00:00+00:00",
+      "edge": 0.0331,
+      "event_id": "5e97c2a99c43f6b1ffcd1da2781f2ecd",
+      "fair_american": -118,
+      "game": "Pacific Tigers at Sacramento St Hornets",
+      "home_team": "Sacramento St Hornets",
+      "line": 2.5,
+      "market": "spread",
+      "selection": "home"
+    }
+  ],
+  "latest_capture": "2026-12-22T01:13:41+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
