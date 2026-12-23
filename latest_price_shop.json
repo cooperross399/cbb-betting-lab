@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-23T14:19+00:00",
-  "captures": 757,
+  "as_of": "2026-12-23T16:24+00:00",
+  "captures": 758,
   "cells": [
     {
       "beat_close": 0.6018518518518519,
@@ -50,8 +50,24 @@
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [],
-  "latest_capture": "2026-12-23T14:13:43+00:00",
+  "current": [
+    {
+      "american": -275,
+      "away_team": "St. John's Red Storm",
+      "book": "hardrockbet",
+      "books": 21,
+      "commence": "2026-12-24T01:00:00+00:00",
+      "edge": 0.0259,
+      "event_id": "4d1d26810af86a4006a39dbc32458ed2",
+      "fair_american": -304,
+      "game": "St. John's Red Storm at Seton Hall Pirates",
+      "home_team": "Seton Hall Pirates",
+      "line": null,
+      "market": "moneyline",
+      "selection": "away"
+    }
+  ],
+  "latest_capture": "2026-12-23T16:13:51+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
