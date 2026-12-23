@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-23T02:24+00:00",
-  "captures": 754,
+  "as_of": "2026-12-23T03:19+00:00",
+  "captures": 755,
   "cells": [
     {
       "beat_close": 0.6,
@@ -44,9 +44,9 @@
       "high": null,
       "low": null,
       "mean": 0.011113720472377265,
-      "shops": 16,
+      "shops": 17,
       "tier": "unplaced",
-      "ungraded": 6
+      "ungraded": 7
     }
   ],
   "correction_factor": 1.8980067319667684,
@@ -55,7 +55,7 @@
       "american": 106,
       "away_team": "St. John's Red Storm",
       "book": "betparx",
-      "books": 15,
+      "books": 18,
       "commence": "2026-12-24T01:00:00+00:00",
       "edge": 0.03,
       "event_id": "4d1d26810af86a4006a39dbc32458ed2",
@@ -67,7 +67,7 @@
       "selection": "away"
     }
   ],
-  "latest_capture": "2026-12-23T02:13:52+00:00",
+  "latest_capture": "2026-12-23T03:13:46+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
