@@ -1,17 +1,16 @@
 {
- "as_of": "2026-12-22",
+ "as_of": "2026-12-23",
  "picks": 623,
  "comments_read": 1,
  "outcomes": {
-  "lost": 376,
-  "pending": 4,
+  "lost": 378,
   "unsettleable": 1,
-  "won": 242
+  "won": 244
  },
  "clv": {
-  "picks": 372,
+  "picks": 375,
   "mean": 0.0008,
-  "beatClosePct": 52.4
+  "beatClosePct": 52.5
  },
  "rows": [
   {
@@ -13605,8 +13604,8 @@
    "model": 0.6304988135219661,
    "edge": 0.05219333713979113,
    "tier": "high_major",
-   "outcome": "pending",
-   "result": null,
+   "outcome": "won",
+   "result": "win",
    "closeProbability": 0.5362,
    "clv": 0.0124
   },
@@ -13649,8 +13648,8 @@
    "model": 0.4240659982781171,
    "edge": 0.046529348948568305,
    "tier": "high_major",
-   "outcome": "pending",
-   "result": null,
+   "outcome": "lost",
+   "result": "loss",
    "closeProbability": 0.5,
    "clv": 0.0238
   },
@@ -13671,8 +13670,8 @@
    "model": 0.541586591815064,
    "edge": 0.03472104816729504,
    "tier": "low_major",
-   "outcome": "pending",
-   "result": null,
+   "outcome": "lost",
+   "result": "loss",
    "closeProbability": 0.5,
    "clv": -0.0238
   },
@@ -13715,8 +13714,8 @@
    "model": 0.5242649938593364,
    "edge": 0.06768402149353459,
    "tier": "low_major",
-   "outcome": "pending",
-   "result": null,
+   "outcome": "won",
+   "result": "win",
    "closeProbability": null,
    "clv": null
   }
