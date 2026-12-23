@@ -1,20 +1,20 @@
 # CBB price shop
 
-As of 2026-12-22T23:23+00:00. Every main-market side where one book's price beats the market's fair price (the median of 3+ books' own no-vig quotes) by at least 2%. No model is read: this is a slow book, not an opinion about the game. Advice only; the card does not read it.
+As of 2026-12-23T00:21+00:00. Every main-market side where one book's price beats the market's fair price (the median of 3+ books' own no-vig quotes) by at least 2%. No model is read: this is a slow book, not an opinion about the game. Advice only; the card does not read it.
 
 ## Right now
 
-Nothing clears the bar in the capture of 2026-12-22T23:13:50+00:00.
+Nothing clears the bar in the capture of 2026-12-23T00:13:46+00:00.
 
 ## Did the shops beat the close?
 
-Each side's first shop, graded against the fair price of the same side at the same line at the last capture before tip (751 capture(s) read). Per tier, clustered by game, corrected across 251 cumulative hypotheses (x1.8980); a tier needs 30 graded sides for an interval. Closing-line value is not a return.
+Each side's first shop, graded against the fair price of the same side at the same line at the last capture before tip (752 capture(s) read). Per tier, clustered by game, corrected across 251 cumulative hypotheses (x1.8980); a tier needs 30 graded sides for an interval. Closing-line value is not a return.
 
 | Tier | Shops | Graded | Games | Mean CLV | Corrected | Beat the close | Line gone at close |
 |:---|---:|---:|---:|---:|:---|---:|---:|
 | high-major | 156 | 105 | 91 | +0.5% | -1.9% to +2.9% (no demonstrated edge) | 60% | 51 |
 | mid-major | 246 | 175 | 151 | +1.2% | -0.2% to +2.7% (no demonstrated edge) | 61% | 71 |
 | low-major | 133 | 98 | 85 | +0.7% | -1.2% to +2.6% (no demonstrated edge) | 65% | 35 |
-| unplaced | 10 | 6 | 5 | +1.2% | — | 83% | 4 |
+| unplaced | 13 | 9 | 8 | +1.2% | — | 78% | 4 |
 
 Line gone at close: the side's line was no longer quoted by enough books at the last capture, so it is ungraded rather than guessed. Unplaced games are ones the forward ledger never froze.
