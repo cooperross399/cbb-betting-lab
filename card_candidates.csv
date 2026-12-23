@@ -1202,3 +1202,5 @@ slate_date,card_slot,event_id,commence_time,home_team,away_team,market,segment,p
 2026-12-22,evening,ae007b334bf793dd463c40e22c4c86f4,2026-12-23T03:00:00Z,Washington St Cougars,Eastern Washington Eagles,alternate_spread,game,,home,-10.5,mid_major,250.0,hardrockbet,0.29318445043560404,0.026145576524614134
 2026-12-22,evening,ae007b334bf793dd463c40e22c4c86f4,2026-12-23T03:00:00Z,Washington St Cougars,Eastern Washington Eagles,alternate_spread,game,,home,-9.5,mid_major,210.0,hardrockbet,0.3290557575128122,0.020072848289717893
 2026-12-23,morning,4d1d26810af86a4006a39dbc32458ed2,2026-12-24T01:00:00Z,Seton Hall Pirates,St. John's Red Storm,spread,game,,home,8.5,high_major,100.0,espnbet,0.5141496126246077,0.028299225249215354
+2026-12-23,evening,eb0ecf30584c1b24bc08a8b7cbbfbeb0,2026-12-24T00:00:00Z,Dayton Flyers,SE Louisiana Lions,team_total_h1,h1,,away_under,30.5,mid_major,-120.0,espnbet,0.5580593855640875,0.023108873534160468
+2026-12-23,evening,3eb19fa8502a3b23ef67e3c16973e0d2,2026-12-24T01:00:00Z,Arizona St Sun Devils,Idaho Vandals,team_total_h1,h1,,home_under,41.5,high_major,-115.0,espnbet,0.5534059031530245,0.03462842763391527
