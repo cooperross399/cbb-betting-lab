@@ -1,30 +1,30 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-23T03:19+00:00",
-  "captures": 755,
+  "as_of": "2026-12-23T13:50+00:00",
+  "captures": 756,
   "cells": [
     {
-      "beat_close": 0.6,
-      "games": 91,
-      "graded": 105,
-      "high": 0.029242558951839907,
-      "low": -0.01888244688897018,
-      "mean": 0.005180056031434866,
-      "shops": 156,
+      "beat_close": 0.6018518518518519,
+      "games": 94,
+      "graded": 108,
+      "high": 0.028598481722043153,
+      "low": -0.01845781608682685,
+      "mean": 0.005070332817608151,
+      "shops": 162,
       "tier": "high_major",
-      "ungraded": 51
+      "ungraded": 54
     },
     {
-      "beat_close": 0.6057142857142858,
-      "games": 151,
-      "graded": 175,
-      "high": 0.027331998851271244,
-      "low": -0.0023917127235859714,
-      "mean": 0.012470143063842637,
-      "shops": 246,
+      "beat_close": 0.6101694915254238,
+      "games": 153,
+      "graded": 177,
+      "high": 0.027367070825467812,
+      "low": -0.0020392466240319648,
+      "mean": 0.012663912100717923,
+      "shops": 250,
       "tier": "mid_major",
-      "ungraded": 71
+      "ungraded": 73
     },
     {
       "beat_close": 0.6530612244897959,
@@ -39,35 +39,19 @@
     },
     {
       "beat_close": 0.8,
-      "games": 9,
-      "graded": 10,
+      "games": 4,
+      "graded": 5,
       "high": null,
       "low": null,
-      "mean": 0.011113720472377265,
-      "shops": 17,
+      "mean": 0.009641947613628554,
+      "shops": 7,
       "tier": "unplaced",
-      "ungraded": 7
+      "ungraded": 2
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [
-    {
-      "american": 106,
-      "away_team": "St. John's Red Storm",
-      "book": "betparx",
-      "books": 18,
-      "commence": "2026-12-24T01:00:00+00:00",
-      "edge": 0.03,
-      "event_id": "4d1d26810af86a4006a39dbc32458ed2",
-      "fair_american": 100,
-      "game": "St. John's Red Storm at Seton Hall Pirates",
-      "home_team": "Seton Hall Pirates",
-      "line": -8.5,
-      "market": "spread",
-      "selection": "away"
-    }
-  ],
-  "latest_capture": "2026-12-23T03:13:46+00:00",
+  "current": [],
+  "latest_capture": "2026-12-23T13:42:18+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
