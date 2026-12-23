@@ -1,24 +1,8 @@
 {
   "alert_edge": 0.03,
-  "alerts": [
-    {
-      "american": 210,
-      "away_team": "NJIT Highlanders",
-      "book": "betrivers",
-      "books": 17,
-      "commence": "2026-12-23T18:00:00+00:00",
-      "edge": 0.0452,
-      "event_id": "c5b1174bdca532ceb0d71703e9d99fcb",
-      "fair_american": 197,
-      "game": "NJIT Highlanders at Wagner Seahawks",
-      "home_team": "Wagner Seahawks",
-      "line": null,
-      "market": "moneyline",
-      "selection": "away"
-    }
-  ],
-  "as_of": "2026-12-23T17:21+00:00",
-  "captures": 759,
+  "alerts": [],
+  "as_of": "2026-12-23T18:20+00:00",
+  "captures": 760,
   "cells": [
     {
       "beat_close": 0.6018518518518519,
@@ -60,45 +44,14 @@
       "high": null,
       "low": null,
       "mean": 0.009641947613628554,
-      "shops": 7,
+      "shops": 8,
       "tier": "unplaced",
-      "ungraded": 2
+      "ungraded": 3
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [
-    {
-      "american": 210,
-      "away_team": "NJIT Highlanders",
-      "book": "betrivers",
-      "books": 17,
-      "commence": "2026-12-23T18:00:00+00:00",
-      "edge": 0.0452,
-      "event_id": "c5b1174bdca532ceb0d71703e9d99fcb",
-      "fair_american": 197,
-      "game": "NJIT Highlanders at Wagner Seahawks",
-      "home_team": "Wagner Seahawks",
-      "line": null,
-      "market": "moneyline",
-      "selection": "away"
-    },
-    {
-      "american": -275,
-      "away_team": "St. John's Red Storm",
-      "book": "hardrockbet",
-      "books": 21,
-      "commence": "2026-12-24T01:00:00+00:00",
-      "edge": 0.0259,
-      "event_id": "4d1d26810af86a4006a39dbc32458ed2",
-      "fair_american": -304,
-      "game": "St. John's Red Storm at Seton Hall Pirates",
-      "home_team": "Seton Hall Pirates",
-      "line": null,
-      "market": "moneyline",
-      "selection": "away"
-    }
-  ],
-  "latest_capture": "2026-12-23T17:13:52+00:00",
+  "current": [],
+  "latest_capture": "2026-12-23T18:13:56+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
