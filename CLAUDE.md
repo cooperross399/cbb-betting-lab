@@ -1601,7 +1601,9 @@ this table.
   **The card and the line-movement capture no longer ride it**: each cron fires
   eight hours before a fixed slot or round and the run waits
   (`scripts/wait_for_round.py`, decision 61), so they land on time at any
-  lateness up to eight hours.
+  lateness up to eight hours. **The line-movement capture fires eleven hours
+  before its round since 2026-12-24** (`--lead-hours 11`, decision 136),
+  because its morning crons ran 7.6-9.8 hours late in December.
 
 ## How the hard rules are enforced, and where they are not
 
