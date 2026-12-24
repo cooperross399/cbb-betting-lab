@@ -33,15 +33,16 @@ on:
     # 19:00 ET block, and late in the evening slate. THOSE ARE THE ROUNDS:
     # 14:13, 18:13, 23:13 and 03:13 UTC.
     #
-    # EACH CRON FIRES EIGHT HOURS BEFORE ITS ROUND, and the `wait` jobs below
-    # hold the run until the round (scripts/wait_for_round.py). GitHub starts
+    # EACH CRON FIRES ITS LEAD BEFORE ITS ROUND (eleven hours; see below),
+    # and the `wait` jobs below hold the run until the round
+    # (scripts/wait_for_round.py). GitHub starts
     # this account's scheduled runs hours late: these crons, written at their
     # rounds, ran a median 3.1 h and at worst 6.6 h late over 86 runs from
     # 2026-09-08 to 09-29. At that lateness the 23:13 round landed after the
     # 19:00 ET block had tipped and the 03:13 round after the whole night had
     # finished, and a quote captured after tip-off is no price. Lateness up to
-    # eight hours now costs nothing. Moving a round means moving its cron to
-    # eight hours before it, and each cron must name one minute and one hour,
+    # the lead now costs nothing. Moving a round means moving its cron to
+    # the lead before it, and each cron must name one minute and one hour,
     # because the wait reads them back to find its round.
     # `tests/test_a_late_capture_still_lands_on_its_round.py` pins all of it.
     #
@@ -52,7 +53,19 @@ on:
     # (11:13 to 22:13 ET in winter), thirteen a day at six credits each. The
     # original four are all still rounds. The price-shop step runs after
     # every capture.
+    #
+    # ELEVEN HOURS EARLY SINCE 2026-12-24, NOT EIGHT. In December the morning
+    # crons ran past the eight-hour lead: the 06:13 cron for the 14:13 round
+    # started 9.1 h, 7.8 h and 7.6 h late on 21, 22 and 23 December, and on
+    # the 21st every round from 14:13 to 21:13 captured after its time. Every
+    # cron below is the round minus eleven hours, and both waits pass
+    # `--lead-hours 11` so the wait reads the round back the same way. The
+    # two 340-minute budgets (680 minutes) still cover the lead. A run more
+    # than eleven hours late still captures at once, as before.
+    - cron: "13 3 * * *"
+    - cron: "13 5 * * *"
     - cron: "13 6 * * *"
+    - cron: "13 7 * * *"
     - cron: "13 8 * * *"
     - cron: "13 9 * * *"
     - cron: "13 10 * * *"
@@ -62,9 +75,6 @@ on:
     - cron: "13 14 * * *"
     - cron: "13 15 * * *"
     - cron: "13 16 * * *"
-    - cron: "13 17 * * *"
-    - cron: "13 18 * * *"
-    - cron: "13 19 * * *"
 
 permissions:
   # Writes the capture store to its own ref. A capture must never be able to
@@ -75,7 +85,7 @@ permissions:
 
 jobs:
   # Hold a scheduled run until its round. Two jobs, because one may run for at
-  # most six hours and a round can be eight away; each waits at most 340
+  # most six hours and a round can be eleven away; each waits at most 340
   # minutes and the second recomputes the round from the same cron. They check
   # out the repository for the script and nothing else: no install, no secret,
   # no credit. A manual dispatch has no schedule and does not wait.
@@ -90,7 +100,7 @@ jobs:
       - name: Wait for the round
         env:
           SCHEDULE: ${{ github.event.schedule }}
-        run: python3 scripts/wait_for_round.py --schedule "$SCHEDULE" --budget-minutes 340
+        run: python3 scripts/wait_for_round.py --schedule "$SCHEDULE" --budget-minutes 340 --lead-hours 11
 
   wait-more:
     name: Wait for the round (continued)
@@ -107,7 +117,7 @@ jobs:
       - name: Wait for the round
         env:
           SCHEDULE: ${{ github.event.schedule }}
-        run: python3 scripts/wait_for_round.py --schedule "$SCHEDULE" --budget-minutes 340
+        run: python3 scripts/wait_for_round.py --schedule "$SCHEDULE" --budget-minutes 340 --lead-hours 11
 
   capture:
     name: Line Movement

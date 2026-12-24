@@ -3,8 +3,8 @@ starts it.
 
 These crons, written at their rounds, ran a median 3.1 h and at worst 6.6 h
 late over 86 runs from 2026-09-08 to 09-29, so the 23:13 UTC round landed
-after the 19:00 ET block had tipped. Each cron now fires `ROUND_LEAD` before
-its round and the run waits (`scripts/wait_for_round.py`). These tests pin the
+after the 19:00 ET block had tipped. Each cron now fires `LEAD` (eleven
+hours since 2026-12-24) before its round and the run waits (`scripts/wait_for_round.py`). These tests pin the
 arithmetic the wait rests on and the wiring that puts it in front of the
 capture: a correct script the capture does not wait for fixes nothing, and a
 wait whose failure skips the capture is worse than no wait.
@@ -49,6 +49,17 @@ def _document() -> dict:
     return yaml.safe_load(WORKFLOW.read_text(encoding="utf-8"))
 
 
+#: How far before its round each Line Movement cron fires. Eleven hours since
+#: 2026-12-24, longer than `wait_for_round.ROUND_LEAD` (eight), which the card
+#: and Nightly Results still use: the morning crons ran 7.6-9.8 h late on
+#: 21-23 December. Both waits pass it as `--lead-hours`.
+LEAD = timedelta(hours=11)
+
+
+def _lead_of(run: str) -> timedelta:
+    return timedelta(hours=float(run.split("--lead-hours")[1].split()[0]))
+
+
 def _crons() -> list[str]:
     document = _document()
     triggers = document.get("on", document.get(True))
@@ -65,7 +76,7 @@ def _crons() -> list[str]:
 def test_every_cron_plus_the_lead_is_one_of_the_rounds() -> None:
     """The set of rounds, both ways: no cron lands off a round, and no round
     lost its cron. A cron left at its round would land eight hours late."""
-    lead = int(wfr.ROUND_LEAD.total_seconds() // 60)
+    lead = int(LEAD.total_seconds() // 60)
     landed = set()
     for cron in _crons():
         minute, hour = cron.split()[:2]
@@ -89,32 +100,43 @@ def test_every_cron_names_a_single_minute_and_hour_on_every_day() -> None:
 
 
 def test_the_lead_covers_the_lateness_this_workflow_has_seen() -> None:
-    assert wfr.ROUND_LEAD >= timedelta(hours=7.4)
+    """9.8 h: the 08:13 cron's run on 2026-12-21. The card's lead is not
+    raised with it; the card has its own contract."""
+    assert LEAD >= timedelta(hours=9.8)
+    assert LEAD > wfr.ROUND_LEAD
 
 
-@pytest.mark.parametrize("late_h", [0.0, 0.01, 1.0, 3.1, 6.6, 7.38, 7.99])
+@pytest.mark.parametrize("late_h", [0.0, 0.01, 1.0, 3.1, 6.6, 7.38, 7.99, 9.13, 9.76, 10.99])
 @pytest.mark.parametrize("round_h", sorted(ROUNDS))
 def test_a_run_started_up_to_the_lead_late_waits_for_its_round(round_h, late_h) -> None:
     hour, minute = round_h
-    cron_at = datetime(2026, 11, 2, hour, minute, tzinfo=timezone.utc) - wfr.ROUND_LEAD
+    cron_at = datetime(2026, 11, 2, hour, minute, tzinfo=timezone.utc) - LEAD
     cron = f"{cron_at.minute} {cron_at.hour} * * *"
     started = cron_at + timedelta(hours=late_h)
-    target = wfr.round_for(cron, started)
+    target = wfr.round_for(cron, started, LEAD)
     assert target == datetime(2026, 11, 2, hour, minute, tzinfo=timezone.utc)
     assert target >= started
 
 
 def test_the_late_evening_round_crosses_midnight_utc() -> None:
-    """19:13 UTC fires for 03:13 UTC the NEXT day, and a run started after
+    """16:13 UTC fires for 03:13 UTC the NEXT day, and a run started after
     midnight UTC still finds the cron on the day before."""
     after_midnight = datetime(2026, 11, 3, 1, 0, tzinfo=timezone.utc)
-    assert wfr.round_for("13 19 * * *", after_midnight) == datetime(
+    assert wfr.round_for("13 16 * * *", after_midnight, LEAD) == datetime(
         2026, 11, 3, 3, 13, tzinfo=timezone.utc
     )
     before_midnight = datetime(2026, 11, 2, 22, 0, tzinfo=timezone.utc)
-    assert wfr.round_for("13 19 * * *", before_midnight) == datetime(
+    assert wfr.round_for("13 16 * * *", before_midnight, LEAD) == datetime(
         2026, 11, 3, 3, 13, tzinfo=timezone.utc
     )
+
+
+def test_the_lead_option_moves_the_round_and_the_default_does_not() -> None:
+    """The card and Nightly Results pass no `--lead-hours` and keep the
+    eight-hour lead; Line Movement's eleven reads the same cron differently."""
+    now = datetime(2026, 12, 24, 4, 0, tzinfo=timezone.utc)
+    assert wfr.round_for("13 3 * * *", now) == datetime(2026, 12, 24, 11, 13, tzinfo=timezone.utc)
+    assert wfr.round_for("13 3 * * *", now, LEAD) == datetime(2026, 12, 24, 14, 13, tzinfo=timezone.utc)
 
 
 def test_a_run_later_than_the_lead_captures_at_once() -> None:
@@ -159,6 +181,19 @@ def test_the_wait_is_split_across_two_budgets(monkeypatch) -> None:
     assert code == 0 and clock.slept == [340 * 60]
     code, clock = _run(monkeypatch, fired + timedelta(minutes=340), ["--schedule", "13 15 * * *", "--budget-minutes", "340"])
     assert code == 0 and clock.slept == [(480 - 340) * 60 - 30]
+
+
+def test_the_eleven_hour_lead_is_split_across_two_budgets(monkeypatch) -> None:
+    """An on-time 03:13 run waits for 14:13: 340 minutes, then the rest."""
+    argv = ["--schedule", "13 3 * * *", "--budget-minutes", "340", "--lead-hours", "11"]
+    fired = datetime(2026, 12, 24, 3, 13, tzinfo=timezone.utc)
+    code, clock = _run(monkeypatch, fired, argv)
+    assert code == 0 and clock.slept == [340 * 60]
+    code, clock = _run(monkeypatch, fired + timedelta(minutes=340), argv)
+    assert code == 0 and clock.slept == [(660 - 340) * 60]
+    # A run 9.1 h late, as the old 06:13 cron's was on 2026-12-21, still waits.
+    code, clock = _run(monkeypatch, datetime(2026, 12, 21, 12, 20, tzinfo=timezone.utc), argv)
+    assert code == 0 and clock.slept == [113 * 60]
 
 
 def test_a_manual_dispatch_and_a_late_run_do_not_wait(monkeypatch) -> None:
@@ -217,7 +252,9 @@ def test_both_waits_read_the_cron_that_fired_the_run() -> None:
         float(_wait_step(jobs[name])["run"].split("--budget-minutes")[1].split()[0])
         for name in ("wait", "wait-more")
     ]
-    assert timedelta(minutes=sum(budgets)) >= wfr.ROUND_LEAD
+    assert timedelta(minutes=sum(budgets)) >= LEAD
+    for name in ("wait", "wait-more"):
+        assert _lead_of(_wait_step(jobs[name])["run"]) == LEAD, name
 
 
 def test_concurrency_is_on_the_capture_job_not_the_workflow() -> None:

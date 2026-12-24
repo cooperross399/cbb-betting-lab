@@ -33,6 +33,12 @@ nothing; beyond it, the run captures as soon as it starts, which is what every
 run did before. A run is never held past its round and never captures early
 because GitHub started it early.
 
+**Line Movement fires eleven hours early, since 2026-12-24.** Its morning
+crons drifted to 7.6-9.8 h late in December (the 06:13 UTC cron for the 14:13
+round started at 15:20, 13:59 and 13:48 on 21-23 December), so it passes
+``--lead-hours 11``. Nothing else does: the card and Nightly Results keep
+:data:`ROUND_LEAD`, which `schedule_contract.WAIT_LEAD_H` is held equal to.
+
 A job may run for at most six hours, so the wait is split across two jobs,
 each waiting at most `--budget-minutes`; the second picks up where the first
 stopped, because the round is recomputed from the same cron each time.
@@ -59,8 +65,8 @@ from datetime import datetime, timedelta, timezone
 ROUND_LEAD = timedelta(hours=8)
 
 
-def round_for(schedule: str, now: datetime) -> datetime:
-    """The round a run fired by `schedule` is for."""
+def round_for(schedule: str, now: datetime, lead: timedelta = ROUND_LEAD) -> datetime:
+    """The round a run fired by `schedule` is for, `lead` after the cron."""
     fields = schedule.split()
     if len(fields) != 5:
         raise ValueError(f"not a five-field cron: {schedule!r}")
@@ -68,13 +74,19 @@ def round_for(schedule: str, now: datetime) -> datetime:
     fired = now.replace(hour=hour, minute=minute, second=0, microsecond=0)
     if fired > now:
         fired -= timedelta(days=1)
-    return fired + ROUND_LEAD
+    return fired + lead
 
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("--schedule", default="", help="github.event.schedule")
     parser.add_argument("--budget-minutes", type=float, default=340.0)
+    parser.add_argument(
+        "--lead-hours",
+        type=float,
+        default=ROUND_LEAD.total_seconds() / 3600,
+        help="how far before its round the cron fires (default: ROUND_LEAD)",
+    )
     args = parser.parse_args(argv)
 
     if not args.schedule.strip():
@@ -82,7 +94,7 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     now = datetime.now(timezone.utc)
     try:
-        target = round_for(args.schedule, now)
+        target = round_for(args.schedule, now, timedelta(hours=args.lead_hours))
     except ValueError as exc:
         print(f"::error::{exc}")
         return 2
