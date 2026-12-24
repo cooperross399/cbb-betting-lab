@@ -1,7 +1,7 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-24T00:19+00:00",
+  "as_of": "2026-12-24T01:21+00:00",
   "captures": 766,
   "cells": [
     {
@@ -38,13 +38,13 @@
       "ungraded": 35
     },
     {
-      "beat_close": 0.8,
-      "games": 4,
-      "graded": 5,
+      "beat_close": 0.875,
+      "games": 5,
+      "graded": 8,
       "high": null,
       "low": null,
-      "mean": 0.009641947613628554,
-      "shops": 8,
+      "mean": 0.017084495978233083,
+      "shops": 11,
       "tier": "unplaced",
       "ungraded": 3
     }
