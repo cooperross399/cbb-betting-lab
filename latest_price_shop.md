@@ -1,6 +1,6 @@
 # CBB price shop
 
-As of 2026-12-24T03:21+00:00. Every main-market side where one book's price beats the market's fair price (the median of 3+ books' own no-vig quotes) by at least 2%. No model is read: this is a slow book, not an opinion about the game. Advice only; the card does not read it.
+As of 2026-12-24T13:48+00:00. Every main-market side where one book's price beats the market's fair price (the median of 3+ books' own no-vig quotes) by at least 2%. No model is read: this is a slow book, not an opinion about the game. Advice only; the card does not read it.
 
 ## Right now
 
@@ -12,9 +12,9 @@ Each side's first shop, graded against the fair price of the same side at the sa
 
 | Tier | Shops | Graded | Games | Mean CLV | Corrected | Beat the close | Line gone at close |
 |:---|---:|---:|---:|---:|:---|---:|---:|
-| high-major | 162 | 108 | 94 | +0.5% | -1.8% to +2.9% (no demonstrated edge) | 60% | 54 |
+| high-major | 165 | 111 | 95 | +0.6% | -1.7% to +2.9% (no demonstrated edge) | 61% | 54 |
 | mid-major | 250 | 177 | 153 | +1.3% | -0.2% to +2.7% (no demonstrated edge) | 61% | 73 |
-| low-major | 133 | 98 | 85 | +0.7% | -1.2% to +2.6% (no demonstrated edge) | 65% | 35 |
-| unplaced | 11 | 8 | 5 | +1.7% | — | 88% | 3 |
+| low-major | 134 | 98 | 85 | +0.7% | -1.2% to +2.6% (no demonstrated edge) | 65% | 36 |
+| unplaced | 7 | 5 | 4 | +1.0% | — | 80% | 2 |
 
 Line gone at close: the side's line was no longer quoted by enough books at the last capture, so it is ungraded rather than guessed. Unplaced games are ones the forward ledger never froze.
