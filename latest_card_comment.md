@@ -1,5 +1,5 @@
-**NCAA Division I men's basketball — 2026-12-24, morning slot.** Decision: `no-slate`. The card itself rendered without a problem; `latest_status.json` carries the run's health, which this process cannot see.
-# CBB card — 2026-12-24 (morning)
+**NCAA Division I men's basketball — 2026-12-24, evening slot.** Decision: `no-slate`. The card itself rendered without a problem; `latest_status.json` carries the run's health, which this process cannot see.
+# CBB card — 2026-12-24 (evening)
 
 This card is **accumulating evidence, not making recommendations.**
 
@@ -36,7 +36,7 @@ The unit is a **wager**, plus the price rows on this slate day that could not be
 | a position is already taken on this game | 0 | gated |
 | the slate's declared position cap is already full | 0 | gated |
 
-2 staged row(s) belong to a slate day other than 2026-12-24 and were not considered here. The bulk endpoint returns every upcoming game, not tonight's; a row for tomorrow frozen under today's date would look unfrozen tomorrow and be priced twice.
+42 staged row(s) belong to a slate day other than 2026-12-24 and were not considered here. The bulk endpoint returns every upcoming game, not tonight's; a row for tomorrow frozen under today's date would look unfrozen tomorrow and be priced twice.
 
 ## The gates, each of which fails closed
 
@@ -50,7 +50,7 @@ It is judged twice — once when the bars are applied and once again on a freshl
 
 **Venue.** A game whose venue state is unknown or contradictory is quarantined rather than defaulted to neutral. Venue has three values in this sport and not two: of 709 games flagged neutral in 2025-26, 39 were in a participant's own city and 7 in their own arena.
 
-**Tier.** Tiers from season(s) [2024, 2025, 2026], strictly before this one: high_major=1. A game takes the higher of its two sides' tiers, because the board's attention follows the stronger programme.
+**Tier.** Tiers from season(s) [2024, 2025, 2026], strictly before this one: high_major=5. A game takes the higher of its two sides' tiers, because the board's attention follows the stronger programme.
 
 No pooled headline across the whole of Division I is ever reported. High-major, mid-major and low-major are different distributions, and `unplaced` is a state reported separately rather than folded into a tier's number.
 
@@ -58,13 +58,13 @@ No pooled headline across the whole of Division I is ever reported. High-major, 
 
 Source: the provider.
 
-0 game(s) priced on this slate day, out of 1 the read saw — the board carries every upcoming game, not tonight's. 2 staged quote(s) over 1 event block(s).
+0 game(s) priced on this slate day, out of 5 the read saw — the board carries every upcoming game, not tonight's. 42 staged quote(s) over 5 event block(s).
 
-1 event(s), 1 bookmaker block(s), 2 outcome(s) = 2 staged + 0 unwired market + 0 unknown selection + 0 unreadable price + 0 unplaceable event (reconciles).
+5 event(s), 10 bookmaker block(s), 42 outcome(s) = 42 staged + 0 unwired market + 0 unknown selection + 0 unreadable price + 0 unplaceable event (reconciles).
 
 Every outcome in this response was staged.
 
-9 credit(s) actually spent over 2 request(s); the pessimistic pre-flight bound was 9; 4770772 remaining.
+9 credit(s) actually spent over 2 request(s); the pessimistic pre-flight bound was 9; 4768841 remaining.
 
 The cap is enforced inside the provider adapter before every request, against the **measured** running total from the response headers, never against the pre-flight estimate.
 
@@ -74,7 +74,7 @@ Reference prices: 0 quote(s) from `pinnacle`, read for the fair price only.
 
 Nothing new was frozen from 0 wager(s) offered: every one of them was already frozen for this slate day, or none could be. A snapshot that already stands is not rewritten.
 
-The whole board, every book, was written to `/home/runner/work/cbb-betting-lab/cbb-betting-lab/data/staging/cbb/2026-12-24_morning.csv` — which the card cannot read. Line shopping and price survival are measured from there; the freeze keeps one row per wager at the best price, which is the price this card would have taken.
+The whole board, every book, was written to `/home/runner/work/cbb-betting-lab/cbb-betting-lab/data/staging/cbb/2026-12-24_evening.csv` — which the card cannot read. Line shopping and price survival are measured from there; the freeze keeps one row per wager at the best price, which is the price this card would have taken.
 
 ## Each book's ladder against itself
 
@@ -82,7 +82,7 @@ No line-bearing quote was on this board, so no ladder was checked.
 
 ## What the model said
 
-Model `cbb_betting_lab.models.ratings:matchups_for` asked about 1 event(s) on 2026-12-24: 0 resolved to a scheduled game, 1 named no game on the schedule that day, 0 name(s) did not resolve. It returned 0 matchup(s), 0 priceable. History: 43,164 team-game row(s) strictly before 2026-12-24, through 2026-12-23, from `/home/runner/work/cbb-betting-lab/cbb-betting-lab/data/processed/cbb_team_games.csv`.
+Model `cbb_betting_lab.models.ratings:matchups_for` asked about 5 event(s) on 2026-12-24: 0 resolved to a scheduled game, 5 named no game on the schedule that day, 0 name(s) did not resolve. It returned 0 matchup(s), 0 priceable. History: 43,164 team-game row(s) strictly before 2026-12-24, through 2026-12-23, from `/home/runner/work/cbb-betting-lab/cbb-betting-lab/data/processed/cbb_team_games.csv`.
 
 0 of 0 priced wager(s) carry a modelled opinion. An absent opinion is **not** a probability of zero: it is the model declining, or never being asked.
 
@@ -111,4 +111,4 @@ No earlier card for this slate day was available to this run, so nothing is clai
 * Every market above was allowlisted by a reviewed policy with a human acceptance receipt behind it — verified when the policy was loaded, not asserted: a receipt file naming the market, citing an evidence record whose sha256 still matches the file on disk, signed by a person who is not Claude, and dated. A policy with one allowlisted market lacking any of that loads manual-only in its entirety. Claude may withdraw an allowlist and may never grant one.
 
 ---
-Run: https://github.com/cooperross399/cbb-betting-lab/actions/runs/51571950480
+Run: https://github.com/cooperross399/cbb-betting-lab/actions/runs/51641429159

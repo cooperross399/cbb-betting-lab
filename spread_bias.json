@@ -168,15 +168,15 @@
     },
     "2026-12-24": {
       "high_major": -4.0,
-      "low_major": -0.9,
-      "mid_major": -0.963
+      "low_major": -0.875,
+      "mid_major": -0.995
     }
   },
   "clamp": 4.0,
   "games": {
-    "high_major": 193,
-    "low_major": 109,
-    "mid_major": 221
+    "high_major": 197,
+    "low_major": 110,
+    "mid_major": 225
   },
   "min_games": 20,
   "sigma": 11.0,
