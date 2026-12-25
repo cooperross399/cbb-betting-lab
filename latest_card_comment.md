@@ -1,5 +1,5 @@
-**NCAA Division I men's basketball — 2026-12-25, morning slot.** Decision: `no-slate`. The card itself rendered without a problem; `latest_status.json` carries the run's health, which this process cannot see.
-# CBB card — 2026-12-25 (morning)
+**NCAA Division I men's basketball — 2026-12-25, evening slot.** Decision: `no-slate`. The card itself rendered without a problem; `latest_status.json` carries the run's health, which this process cannot see.
+# CBB card — 2026-12-25 (evening)
 
 This card is **accumulating evidence, not making recommendations.**
 
@@ -64,7 +64,7 @@ Source: the provider.
 
 Every outcome in this response was staged.
 
-9 credit(s) actually spent over 2 request(s); the pessimistic pre-flight bound was 9; 4767176 remaining.
+9 credit(s) actually spent over 2 request(s); the pessimistic pre-flight bound was 9; 4765926 remaining.
 
 The cap is enforced inside the provider adapter before every request, against the **measured** running total from the response headers, never against the pre-flight estimate.
 
@@ -74,7 +74,7 @@ Reference prices: 0 quote(s) from `pinnacle`, read for the fair price only.
 
 Nothing new was frozen from 0 wager(s) offered: every one of them was already frozen for this slate day, or none could be. A snapshot that already stands is not rewritten.
 
-The whole board, every book, was written to `/home/runner/work/cbb-betting-lab/cbb-betting-lab/data/staging/cbb/2026-12-25_morning.csv` — which the card cannot read. Line shopping and price survival are measured from there; the freeze keeps one row per wager at the best price, which is the price this card would have taken.
+The whole board, every book, was written to `/home/runner/work/cbb-betting-lab/cbb-betting-lab/data/staging/cbb/2026-12-25_evening.csv` — which the card cannot read. Line shopping and price survival are measured from there; the freeze keeps one row per wager at the best price, which is the price this card would have taken.
 
 ## Each book's ladder against itself
 
@@ -111,4 +111,4 @@ No earlier card for this slate day was available to this run, so nothing is clai
 * Every market above was allowlisted by a reviewed policy with a human acceptance receipt behind it — verified when the policy was loaded, not asserted: a receipt file naming the market, citing an evidence record whose sha256 still matches the file on disk, signed by a person who is not Claude, and dated. A policy with one allowlisted market lacking any of that loads manual-only in its entirety. Claude may withdraw an allowlist and may never grant one.
 
 ---
-Run: https://github.com/cooperross399/cbb-betting-lab/actions/runs/51776386925
+Run: https://github.com/cooperross399/cbb-betting-lab/actions/runs/51827456058

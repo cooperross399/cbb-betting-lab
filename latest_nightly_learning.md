@@ -31,14 +31,14 @@ Median share of each rating still carried by the preseason prior: offence 13% â†
 |:---|:---|---:|---:|---:|
 | Ohio | mid-major | +0.06 | +1.18 | +1.11 |
 | Santa Clara | mid-major | +15.04 | +16.09 | +1.05 |
-| New Mexico | mid-major | +16.00 | +16.84 | +0.84 |
+| New Mexico | mid-major | +16.00 | +16.83 | +0.83 |
 | UConn | high-major | +27.71 | +28.42 | +0.71 |
 | NJIT | low-major | -20.15 | -19.81 | +0.34 |
-| Butler | high-major | +11.85 | +12.12 | +0.26 |
+| Butler | high-major | +11.86 | +12.12 | +0.26 |
 | Idaho | low-major | -0.97 | -0.77 | +0.20 |
 | St. John's | high-major | +27.63 | +27.81 | +0.18 |
-| New Mexico State | mid-major | +0.46 | +0.59 | +0.13 |
-| Utah Tech | low-major | -5.34 | -5.22 | +0.12 |
+| New Mexico State | mid-major | +0.42 | +0.55 | +0.13 |
+| Utah Tech | low-major | -5.34 | -5.22 | +0.11 |
 
 **Biggest fallers** (net rating, points per 100 on a neutral floor):
 
@@ -46,14 +46,14 @@ Median share of each rating still carried by the preseason prior: offence 13% â†
 |:---|:---|---:|---:|---:|
 | Oregon State | mid-major | +14.75 | +13.82 | -0.93 |
 | Robert Morris | low-major | -13.72 | -14.58 | -0.86 |
-| Boise State | mid-major | +14.70 | +13.91 | -0.79 |
+| Boise State | mid-major | +14.70 | +13.92 | -0.79 |
 | Georgetown | high-major | +10.24 | +9.56 | -0.68 |
-| Wagner | low-major | -14.23 | -14.55 | -0.32 |
+| Wagner | low-major | -14.24 | -14.56 | -0.32 |
 | Marquette | high-major | +27.85 | +27.57 | -0.28 |
 | Arizona State | high-major | +15.75 | +15.49 | -0.26 |
 | Seton Hall | high-major | +15.48 | +15.27 | -0.21 |
 | Lamar | low-major | +0.61 | +0.49 | -0.12 |
-| SE Louisiana | low-major | -9.62 | -9.73 | -0.12 |
+| SE Louisiana | low-major | -9.62 | -9.74 | -0.12 |
 
 ## The other two learners
 
