@@ -1,24 +1,8 @@
 {
   "alert_edge": 0.03,
-  "alerts": [
-    {
-      "american": -300,
-      "away_team": "West Florida Argonauts",
-      "book": "betmgm",
-      "books": 7,
-      "commence": "2026-12-29T01:00:00+00:00",
-      "edge": 0.0337,
-      "event_id": "187caecaf091f8458d10647c13cb7c38",
-      "fair_american": -345,
-      "game": "West Florida Argonauts at Tarleton State Texans",
-      "home_team": "Tarleton State Texans",
-      "line": null,
-      "market": "moneyline",
-      "selection": "home"
-    }
-  ],
-  "as_of": "2026-12-27T16:21+00:00",
-  "captures": 803,
+  "alerts": [],
+  "as_of": "2026-12-27T17:21+00:00",
+  "captures": 804,
   "cells": [
     {
       "beat_close": 0.6126126126126126,
@@ -66,24 +50,8 @@
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [
-    {
-      "american": -300,
-      "away_team": "West Florida Argonauts",
-      "book": "betmgm",
-      "books": 7,
-      "commence": "2026-12-29T01:00:00+00:00",
-      "edge": 0.0337,
-      "event_id": "187caecaf091f8458d10647c13cb7c38",
-      "fair_american": -345,
-      "game": "West Florida Argonauts at Tarleton State Texans",
-      "home_team": "Tarleton State Texans",
-      "line": null,
-      "market": "moneyline",
-      "selection": "home"
-    }
-  ],
-  "latest_capture": "2026-12-27T16:14:09+00:00",
+  "current": [],
+  "latest_capture": "2026-12-27T17:14:34+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
