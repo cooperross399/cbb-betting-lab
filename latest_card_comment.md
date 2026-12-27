@@ -1,9 +1,9 @@
-**NCAA Division I men's basketball — 2026-12-27, morning slot.** Decision: `no-slate`. The card itself rendered with problems.
+**NCAA Division I men's basketball — 2026-12-27, evening slot.** Decision: `no-slate`. The card itself rendered with problems.
 
 What went wrong:
 
 * The cached schedule lists 4 game(s) on 2026-12-27 and this run priced none. That is not a night without basketball: it is a board that came back empty while the schedule says it should not have. Nothing was frozen, so the night is unrecoverable if this is not investigated before the games tip.
-# CBB card — 2026-12-27 (morning)
+# CBB card — 2026-12-27 (evening)
 
 This card is **accumulating evidence, not making recommendations.**
 
@@ -40,7 +40,7 @@ The unit is a **wager**, plus the price rows on this slate day that could not be
 | a position is already taken on this game | 0 | gated |
 | the slate's declared position cap is already full | 0 | gated |
 
-660 staged row(s) belong to a slate day other than 2026-12-27 and were not considered here. The bulk endpoint returns every upcoming game, not tonight's; a row for tomorrow frozen under today's date would look unfrozen tomorrow and be priced twice.
+986 staged row(s) belong to a slate day other than 2026-12-27 and were not considered here. The bulk endpoint returns every upcoming game, not tonight's; a row for tomorrow frozen under today's date would look unfrozen tomorrow and be priced twice.
 
 ## The gates, each of which fails closed
 
@@ -62,13 +62,13 @@ No pooled headline across the whole of Division I is ever reported. High-major, 
 
 Source: the provider.
 
-0 game(s) priced on this slate day, out of 16 the read saw — the board carries every upcoming game, not tonight's. 660 staged quote(s) over 16 event block(s).
+0 game(s) priced on this slate day, out of 16 the read saw — the board carries every upcoming game, not tonight's. 986 staged quote(s) over 16 event block(s).
 
-16 event(s), 140 bookmaker block(s), 660 outcome(s) = 660 staged + 0 unwired market + 0 unknown selection + 0 unreadable price + 0 unplaceable event (reconciles).
+16 event(s), 198 bookmaker block(s), 986 outcome(s) = 986 staged + 0 unwired market + 0 unknown selection + 0 unreadable price + 0 unplaceable event (reconciles).
 
 Every outcome in this response was staged.
 
-9 credit(s) actually spent over 2 request(s); the pessimistic pre-flight bound was 9; 4754436 remaining.
+9 credit(s) actually spent over 2 request(s); the pessimistic pre-flight bound was 9; 4752656 remaining.
 
 The cap is enforced inside the provider adapter before every request, against the **measured** running total from the response headers, never against the pre-flight estimate.
 
@@ -78,7 +78,7 @@ Reference prices: 0 quote(s) from `pinnacle`, read for the fair price only.
 
 Nothing new was frozen from 0 wager(s) offered: every one of them was already frozen for this slate day, or none could be. A snapshot that already stands is not rewritten.
 
-The whole board, every book, was written to `/home/runner/work/cbb-betting-lab/cbb-betting-lab/data/staging/cbb/2026-12-27_morning.csv` — which the card cannot read. Line shopping and price survival are measured from there; the freeze keeps one row per wager at the best price, which is the price this card would have taken.
+The whole board, every book, was written to `/home/runner/work/cbb-betting-lab/cbb-betting-lab/data/staging/cbb/2026-12-27_evening.csv` — which the card cannot read. Line shopping and price survival are measured from there; the freeze keeps one row per wager at the best price, which is the price this card would have taken.
 
 ## Each book's ladder against itself
 
@@ -115,4 +115,4 @@ No earlier card for this slate day was available to this run, so nothing is clai
 * Every market above was allowlisted by a reviewed policy with a human acceptance receipt behind it — verified when the policy was loaded, not asserted: a receipt file naming the market, citing an evidence record whose sha256 still matches the file on disk, signed by a person who is not Claude, and dated. A policy with one allowlisted market lacking any of that loads manual-only in its entirety. Claude may withdraw an allowlist and may never grant one.
 
 ---
-Run: https://github.com/cooperross399/cbb-betting-lab/actions/runs/52101984595
+Run: https://github.com/cooperross399/cbb-betting-lab/actions/runs/52146907934
