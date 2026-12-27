@@ -68,7 +68,7 @@ Source: the provider.
 
 Every outcome in this response was staged.
 
-9 credit(s) actually spent over 2 request(s); the pessimistic pre-flight bound was 9; 4752656 remaining.
+9 credit(s) actually spent over 2 request(s); the pessimistic pre-flight bound was 9; 4752219 remaining.
 
 The cap is enforced inside the provider adapter before every request, against the **measured** running total from the response headers, never against the pre-flight estimate.
 
@@ -115,4 +115,4 @@ No earlier card for this slate day was available to this run, so nothing is clai
 * Every market above was allowlisted by a reviewed policy with a human acceptance receipt behind it — verified when the policy was loaded, not asserted: a receipt file naming the market, citing an evidence record whose sha256 still matches the file on disk, signed by a person who is not Claude, and dated. A policy with one allowlisted market lacking any of that loads manual-only in its entirety. Claude may withdraw an allowlist and may never grant one.
 
 ---
-Run: https://github.com/cooperross399/cbb-betting-lab/actions/runs/52146907934
+Run: https://github.com/cooperross399/cbb-betting-lab/actions/runs/52151224822
