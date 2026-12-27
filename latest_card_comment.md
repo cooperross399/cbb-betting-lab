@@ -40,7 +40,7 @@ The unit is a **wager**, plus the price rows on this slate day that could not be
 | a position is already taken on this game | 0 | gated |
 | the slate's declared position cap is already full | 0 | gated |
 
-654 staged row(s) belong to a slate day other than 2026-12-27 and were not considered here. The bulk endpoint returns every upcoming game, not tonight's; a row for tomorrow frozen under today's date would look unfrozen tomorrow and be priced twice.
+660 staged row(s) belong to a slate day other than 2026-12-27 and were not considered here. The bulk endpoint returns every upcoming game, not tonight's; a row for tomorrow frozen under today's date would look unfrozen tomorrow and be priced twice.
 
 ## The gates, each of which fails closed
 
@@ -62,13 +62,13 @@ No pooled headline across the whole of Division I is ever reported. High-major, 
 
 Source: the provider.
 
-0 game(s) priced on this slate day, out of 16 the read saw — the board carries every upcoming game, not tonight's. 654 staged quote(s) over 16 event block(s).
+0 game(s) priced on this slate day, out of 16 the read saw — the board carries every upcoming game, not tonight's. 660 staged quote(s) over 16 event block(s).
 
-16 event(s), 139 bookmaker block(s), 654 outcome(s) = 654 staged + 0 unwired market + 0 unknown selection + 0 unreadable price + 0 unplaceable event (reconciles).
+16 event(s), 140 bookmaker block(s), 660 outcome(s) = 660 staged + 0 unwired market + 0 unknown selection + 0 unreadable price + 0 unplaceable event (reconciles).
 
 Every outcome in this response was staged.
 
-9 credit(s) actually spent over 2 request(s); the pessimistic pre-flight bound was 9; 4755961 remaining.
+9 credit(s) actually spent over 2 request(s); the pessimistic pre-flight bound was 9; 4754436 remaining.
 
 The cap is enforced inside the provider adapter before every request, against the **measured** running total from the response headers, never against the pre-flight estimate.
 
@@ -115,4 +115,4 @@ No earlier card for this slate day was available to this run, so nothing is clai
 * Every market above was allowlisted by a reviewed policy with a human acceptance receipt behind it — verified when the policy was loaded, not asserted: a receipt file naming the market, citing an evidence record whose sha256 still matches the file on disk, signed by a person who is not Claude, and dated. A policy with one allowlisted market lacking any of that loads manual-only in its entirety. Claude may withdraw an allowlist and may never grant one.
 
 ---
-Run: https://github.com/cooperross399/cbb-betting-lab/actions/runs/52097758664
+Run: https://github.com/cooperross399/cbb-betting-lab/actions/runs/52101984595
