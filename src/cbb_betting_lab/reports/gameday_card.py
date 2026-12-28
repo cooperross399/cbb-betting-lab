@@ -156,7 +156,7 @@ from cbb_betting_lab.models import rung_cap
 from cbb_betting_lab.models import sizing
 from cbb_betting_lab.models import timing
 from cbb_betting_lab.models import trust as trust_model
-from cbb_betting_lab.population import VenueState
+from cbb_betting_lab.population import VenueState, division_one_team_ids
 from cbb_betting_lab.providers import staging, team_names
 from cbb_betting_lab.providers.odds_api import (
     BULK_SAFE_MARKETS,
@@ -1047,6 +1047,18 @@ def games_the_schedule_lists(
     no conversion, and no second opinion about which night a late tip belongs
     to. Reading `date` (UTC, a string) instead would put every 20:00 ET tip on
     tomorrow, which is the bug `season.slate_date` exists to prevent.
+
+    **Only games between two Division I schools are counted** (decision 137).
+    A game against NAIA, D-II or D-III opposition is never carded and no US
+    book hangs a line on it, so an empty board on a night that holds nothing
+    else is the truth. On 2026-12-27 the schedule held four such games and
+    nothing more (Cleary at Duquesne, Missouri Baptist at Saint Louis, Our
+    Lady of the Lake at Sam Houston, McDaniel at George Mason), and both card
+    runs published `degraded=true` and turned CBB Gameday Refresh red over a
+    board that was complete. Membership is
+    :func:`population.division_one_team_ids` over the season's own schedule;
+    a schedule without conference columns cannot say who is D-I, so it is
+    counted whole rather than read as zero.
     """
     frame = schedules.get(season)
     if frame is None or frame.empty or "game_date" not in frame.columns:
@@ -1054,6 +1066,9 @@ def games_the_schedule_lists(
     on_the_day = frame["game_date"].astype("string").str.slice(0, 10) == day
     if "status_type_name" in frame.columns:
         on_the_day &= ~frame["status_type_name"].isin(hoopr.NOT_PLAYED_STATUSES)
+    members = division_one_team_ids(frame)
+    if members and {"home_id", "away_id"} <= set(frame.columns):
+        on_the_day &= frame["home_id"].isin(members) & frame["away_id"].isin(members)
     return int(on_the_day.sum())
 
 

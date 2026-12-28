@@ -1499,6 +1499,17 @@ five-minute step; they have their own step now, and the April rule labels price
 survival only where it can change an outcome. No outcome, gate or bar moves,
 nothing is registered and no receipt is touched.
 
+### 2026-12-27: a night of games against non-D-I schools is not an empty board (decision 137)
+
+The weekly review. On 2026-12-27 the only games scheduled were four D-I
+hosts against NAIA and D-III visitors, which no book prices, and both card
+runs called the empty board a fault: `degraded=true`, a *"What went wrong"*
+section on the card in the chat, and four red Gameday Refresh runs. The
+schedule-contradiction guard now counts only games between two D-I schools
+(`gameday_card.games_the_schedule_lists`, membership by
+`population.division_one_team_ids`). A health check, not a model change:
+nothing priced, selected, registered or signed moves.
+
 ## Contract strings — never change these
 
 Cooper's scheduled routines hard-code these. Renaming any of them silently
