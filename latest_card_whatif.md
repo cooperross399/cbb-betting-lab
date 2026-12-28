@@ -2,7 +2,7 @@
 
 Each slot's candidates (every wager that cleared the flat 2% bar and every gate except the stricter bars) replayed through the card's rules as they stand today, and again with each rule switched the other way, one at a time. Graded by the forward ledger's settlement at the candidate's own price, sized on the record's 1u ladder. **Per tier; the column under each rule is what switching it would have changed**, in units. A small sample, and not a demonstrated effect either way.
 
-**Window:** 2026-11-26 to 2026-12-23 (28 slate day(s), 1,205 candidate(s)).
+**Window:** 2026-11-26 to 2026-12-28 (29 slate day(s), 1,207 candidate(s)).
 
 | Variant | high-major | mid-major | low-major |
 |:---|---:|---:|---:|
@@ -17,7 +17,7 @@ Each slot's candidates (every wager that cleared the flat 2% bar and every gate 
 | Without: 5% bar on first-half totals (decision 126) | 8-12-0 +0.23u (+1.3%, n=20) | 32-25-0 +10.57u (+14.8%, n=57) | 28-25-0 +0.94u (+1.4%, n=53) |
 | Without: 5% bar on first-half spreads (decision 128) | 8-11-0 +1.36u (+8.3%, n=19) | 29-27-0 +5.50u (+7.8%, n=56) | 27-23-0 +2.44u (+3.8%, n=50) |
 | Without: 7% bar on mid-major alt spreads (decision 131) | 8-10-0 +2.36u (+15.3%, n=18) | 33-25-0 +7.28u (+8.9%, n=58) | 27-23-0 +2.44u (+3.8%, n=50) |
-| Without: 4% floor on high-major picks (decision 131) | 19-20-0 +4.28u (+11.3%, n=39) | 28-22-0 +9.55u (+14.9%, n=50) | 27-23-0 +2.44u (+3.8%, n=50) |
+| Without: 4% floor on high-major picks (decision 131) | 19-20-0 +4.28u (+11.3%, n=39, 2 pending) | 28-22-0 +9.55u (+14.9%, n=50) | 27-23-0 +2.44u (+3.8%, n=50) |
 
 **Units each switch would have changed against today's card** (positive: the switch would have earned more).
 
