@@ -1,8 +1,24 @@
 {
   "alert_edge": 0.03,
-  "alerts": [],
-  "as_of": "2026-12-28T22:22+00:00",
-  "captures": 824,
+  "alerts": [
+    {
+      "american": 500,
+      "away_team": "Virginia Cavaliers",
+      "book": "ballybet",
+      "books": 15,
+      "commence": "2026-12-29T17:00:00+00:00",
+      "edge": 0.0871,
+      "event_id": "a510424cdc0771e98b35466d95527fb2",
+      "fair_american": 452,
+      "game": "Virginia Cavaliers at Clemson Tigers",
+      "home_team": "Clemson Tigers",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    }
+  ],
+  "as_of": "2026-12-28T23:21+00:00",
+  "captures": 825,
   "cells": [
     {
       "beat_close": 0.6126126126126126,
@@ -52,22 +68,22 @@
   "correction_factor": 1.8980067319667684,
   "current": [
     {
-      "american": 106,
-      "away_team": "Harvard Crimson",
-      "book": "courtside",
-      "books": 11,
-      "commence": "2026-12-29T19:00:00+00:00",
-      "edge": 0.0278,
-      "event_id": "80cf1893365d9d6196176172432033cb",
-      "fair_american": 100,
-      "game": "Harvard Crimson at Bryant Bulldogs",
-      "home_team": "Bryant Bulldogs",
-      "line": -1.5,
-      "market": "spread",
-      "selection": "away"
+      "american": 500,
+      "away_team": "Virginia Cavaliers",
+      "book": "ballybet",
+      "books": 15,
+      "commence": "2026-12-29T17:00:00+00:00",
+      "edge": 0.0871,
+      "event_id": "a510424cdc0771e98b35466d95527fb2",
+      "fair_american": 452,
+      "game": "Virginia Cavaliers at Clemson Tigers",
+      "home_team": "Clemson Tigers",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-28T22:13:48+00:00",
+  "latest_capture": "2026-12-28T23:13:48+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
