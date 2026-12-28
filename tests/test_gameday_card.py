@@ -997,6 +997,7 @@ def test_a_run_that_freezes_nothing_still_leaves_a_record_that_it_ran(day, tmp_p
 
 A_NIGHT_WITH_GAMES = "2027-02-13"
 A_NIGHT_WITH_NONE = "2026-12-24"
+A_NIGHT_OF_ONLY_NON_D1 = "2026-12-27"
 
 
 def _empty_board_run(day, *, raw_dir, tmp_path):
@@ -1043,6 +1044,28 @@ def test_a_night_the_schedule_says_is_empty_is_not_degraded(fixture_raw_dir, tmp
     run = _empty_board_run(A_NIGHT_WITH_NONE, raw_dir=fixture_raw_dir, tmp_path=tmp_path)
 
     assert run.placement.games_scheduled == 0
+    assert not run.schedule_contradiction
+    assert not run.is_degraded
+    assert run.decision is GC.Decision.NO_SLATE
+
+
+def test_a_night_of_only_non_division_one_visitors_is_not_degraded(
+    fixture_raw_dir, tmp_path
+):
+    """No book prices a D-I host against NAIA, D-II or D-III opposition.
+
+    2026-12-27 holds one such game in the tracked schedule and nothing else
+    (four in the live one). Counting it made both card runs that day publish
+    `degraded=true` over a board that was complete (decision 137).
+    """
+    run = _empty_board_run(
+        A_NIGHT_OF_ONLY_NON_D1, raw_dir=fixture_raw_dir, tmp_path=tmp_path
+    )
+
+    assert run.placement.games_scheduled == 0, (
+        "a game against a non-D-I school was counted as one the board "
+        "should have priced"
+    )
     assert not run.schedule_contradiction
     assert not run.is_degraded
     assert run.decision is GC.Decision.NO_SLATE
