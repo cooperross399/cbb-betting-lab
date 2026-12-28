@@ -3,7 +3,7 @@
   "slate_date": "2026-12-28",
   "decision": "no-selections",
   "degraded": "false",
-  "trigger": "schedule",
-  "run_url": "https://github.com/cooperross399/cbb-betting-lab/actions/runs/52297483700",
-  "card_slot": "morning"
+  "trigger": "workflow_dispatch",
+  "run_url": "https://github.com/cooperross399/cbb-betting-lab/actions/runs/52381288111",
+  "card_slot": "evening"
 }
