@@ -1,8 +1,24 @@
 {
   "alert_edge": 0.03,
-  "alerts": [],
-  "as_of": "2026-12-29T22:23+00:00",
-  "captures": 837,
+  "alerts": [
+    {
+      "american": 163,
+      "away_team": "Siena Saints",
+      "book": "betparx",
+      "books": 20,
+      "commence": "2026-12-30T00:00:00+00:00",
+      "edge": 0.0411,
+      "event_id": "a419c69099277bf2919715fd240568e1",
+      "fair_american": 153,
+      "game": "Siena Saints at Fairfield Stags",
+      "home_team": "Fairfield Stags",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    }
+  ],
+  "as_of": "2026-12-29T23:20+00:00",
+  "captures": 838,
   "cells": [
     {
       "beat_close": 0.6126126126126126,
@@ -50,8 +66,54 @@
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [],
-  "latest_capture": "2026-12-29T22:14:02+00:00",
+  "current": [
+    {
+      "american": 163,
+      "away_team": "Siena Saints",
+      "book": "betparx",
+      "books": 20,
+      "commence": "2026-12-30T00:00:00+00:00",
+      "edge": 0.0411,
+      "event_id": "a419c69099277bf2919715fd240568e1",
+      "fair_american": 153,
+      "game": "Siena Saints at Fairfield Stags",
+      "home_team": "Fairfield Stags",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    },
+    {
+      "american": 105,
+      "away_team": "Denver Pioneers",
+      "book": "fanatics",
+      "books": 13,
+      "commence": "2026-12-30T01:00:00+00:00",
+      "edge": 0.025,
+      "event_id": "0f7d26fc3feaefcf4af8de21b00bdc72",
+      "fair_american": -100,
+      "game": "Denver Pioneers at Colorado Buffaloes",
+      "home_team": "Colorado Buffaloes",
+      "line": -14.5,
+      "market": "spread",
+      "selection": "home"
+    },
+    {
+      "american": 126,
+      "away_team": "IUPUI Jaguars",
+      "book": "williamhill_us",
+      "books": 7,
+      "commence": "2026-12-31T00:00:00+00:00",
+      "edge": 0.0253,
+      "event_id": "0678f1aa2dd861b3b69bf765dbbe6d00",
+      "fair_american": 120,
+      "game": "IUPUI Jaguars at Northern Kentucky Norse",
+      "home_team": "Northern Kentucky Norse",
+      "line": null,
+      "market": "moneyline",
+      "selection": "away"
+    }
+  ],
+  "latest_capture": "2026-12-29T23:14:04+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
