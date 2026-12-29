@@ -1,8 +1,24 @@
 {
   "alert_edge": 0.03,
-  "alerts": [],
-  "as_of": "2026-12-29T01:22+00:00",
-  "captures": 827,
+  "alerts": [
+    {
+      "american": -110,
+      "away_team": "Air Force Falcons",
+      "book": "espnbet",
+      "books": 7,
+      "commence": "2026-12-30T03:00:00+00:00",
+      "edge": 0.037,
+      "event_id": "46773eaac67bf0807379e790a989ad85",
+      "fair_american": -119,
+      "game": "Air Force Falcons at Utah Utes",
+      "home_team": "Utah Utes",
+      "line": -11.5,
+      "market": "spread",
+      "selection": "home"
+    }
+  ],
+  "as_of": "2026-12-29T02:24+00:00",
+  "captures": 828,
   "cells": [
     {
       "beat_close": 0.6126126126126126,
@@ -50,8 +66,54 @@
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [],
-  "latest_capture": "2026-12-29T01:14:09+00:00",
+  "current": [
+    {
+      "american": 100,
+      "away_team": "Harvard Crimson",
+      "book": "espnbet",
+      "books": 13,
+      "commence": "2026-12-29T19:00:00+00:00",
+      "edge": 0.0232,
+      "event_id": "80cf1893365d9d6196176172432033cb",
+      "fair_american": -105,
+      "game": "Harvard Crimson at Bryant Bulldogs",
+      "home_team": "Bryant Bulldogs",
+      "line": 1.5,
+      "market": "spread",
+      "selection": "home"
+    },
+    {
+      "american": 100,
+      "away_team": "Quinnipiac Bobcats",
+      "book": "espnbet",
+      "books": 9,
+      "commence": "2026-12-30T00:00:00+00:00",
+      "edge": 0.0232,
+      "event_id": "3f552bb911233527cf368212bb4ad74a",
+      "fair_american": -105,
+      "game": "Quinnipiac Bobcats at Rider Broncs",
+      "home_team": "Rider Broncs",
+      "line": 5.5,
+      "market": "spread",
+      "selection": "home"
+    },
+    {
+      "american": -110,
+      "away_team": "Air Force Falcons",
+      "book": "espnbet",
+      "books": 7,
+      "commence": "2026-12-30T03:00:00+00:00",
+      "edge": 0.037,
+      "event_id": "46773eaac67bf0807379e790a989ad85",
+      "fair_american": -119,
+      "game": "Air Force Falcons at Utah Utes",
+      "home_team": "Utah Utes",
+      "line": -11.5,
+      "market": "spread",
+      "selection": "home"
+    }
+  ],
+  "latest_capture": "2026-12-29T02:13:53+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
