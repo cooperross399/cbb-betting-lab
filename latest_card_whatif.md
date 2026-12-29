@@ -2,14 +2,14 @@
 
 Each slot's candidates (every wager that cleared the flat 2% bar and every gate except the stricter bars) replayed through the card's rules as they stand today, and again with each rule switched the other way, one at a time. Graded by the forward ledger's settlement at the candidate's own price, sized on the record's 1u ladder. **Per tier; the column under each rule is what switching it would have changed**, in units. A small sample, and not a demonstrated effect either way.
 
-**Window:** 2026-11-26 to 2026-12-29 (30 slate day(s), 1,215 candidate(s)).
+**Window:** 2026-11-26 to 2026-12-29 (30 slate day(s), 1,227 candidate(s)).
 
 | Variant | high-major | mid-major | low-major |
 |:---|---:|---:|---:|
 | Today's card | 8-10-0 +2.36u (+15.3%, n=18) | 29-22-0 +10.55u (+16.1%, n=51, 1 pending) | 27-23-0 +2.44u (+3.8%, n=50) |
 | Without: 5% bar on alt ladders and team totals (decision 116) | 14-11-0 +8.11u (+29.8%, n=25) | 31-25-0 +8.83u (+12.5%, n=56, 1 pending) | 70-53-0 -19.13u (-8.1%, n=123) |
 | With: 4% bar at -150 or shorter (decision 116, off since 120) | 8-10-0 +2.36u (+15.3%, n=18) | 20-19-0 +6.19u (+16.2%, n=39, 1 pending) | 25-21-0 +5.99u (+11.3%, n=46) |
-| Without: 6% bar on the evening card's new games (decisions 116, 130) | 10-12-0 +2.56u (+14.8%, n=22) | 35-30-0 +9.34u (+12.6%, n=65, 1 pending) | 37-29-0 +4.00u (+5.5%, n=66) |
+| Without: 6% bar on the evening card's new games (decisions 116, 130) | 10-12-0 +2.56u (+14.8%, n=22, 2 pending) | 35-30-0 +9.34u (+12.6%, n=65, 2 pending) | 37-29-0 +4.00u (+5.5%, n=66) |
 | Without: evening re-lists only at the morning's number (decision 116) | 8-10-0 +2.36u (+15.3%, n=18) | 29-22-0 +10.55u (+16.1%, n=51, 1 pending) | 27-23-0 +2.44u (+3.8%, n=50) |
 | Without: 7% bar on alt spreads at +200 or longer (decision 120) | 9-15-0 +1.26u (+6.8%, n=24) | 29-22-0 +10.55u (+16.1%, n=51, 1 pending) | 28-24-0 +4.29u (+6.7%, n=52) |
 | Without: big edges shrunk, moneylines first, for a game's slot (decision 120) | 8-10-0 +2.36u (+15.3%, n=18) | 29-22-0 +10.55u (+16.1%, n=51, 1 pending) | 27-23-0 +2.39u (+3.8%, n=50) |
