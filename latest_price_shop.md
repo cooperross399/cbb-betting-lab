@@ -1,19 +1,14 @@
 # CBB price shop
 
-As of 2026-12-29T14:22+00:00. Every main-market side where one book's price beats the market's fair price (the median of 3+ books' own no-vig quotes) by at least 2%. No model is read: this is a slow book, not an opinion about the game. Advice only; the card does not read it.
+As of 2026-12-29T16:25+00:00. Every main-market side where one book's price beats the market's fair price (the median of 3+ books' own no-vig quotes) by at least 2%. No model is read: this is a slow book, not an opinion about the game. Advice only; the card does not read it.
 
 ## Right now
 
-From the capture of 2026-12-29T14:13:52+00:00.
-
-| Tip (UTC) | Game | Side | Book | Price | Fair | Edge |
-|:---|:---|:---|:---|---:|---:|---:|
-| 2026-12-29 19:00 | Harvard Crimson at Bryant Bulldogs | home +1.5 | espnbet | +100 | -106 | +2.9% |
-| 2026-12-30 03:00 | Air Force Falcons at Utah Utes | away +12.5 | espnbet | -110 | -122 | +4.9% |
+Nothing clears the bar in the capture of 2026-12-29T16:13:48+00:00.
 
 ## Did the shops beat the close?
 
-Each side's first shop, graded against the fair price of the same side at the same line at the last capture before tip (830 capture(s) read). Per tier, clustered by game, corrected across 251 cumulative hypotheses (x1.8980); a tier needs 30 graded sides for an interval. Closing-line value is not a return.
+Each side's first shop, graded against the fair price of the same side at the same line at the last capture before tip (831 capture(s) read). Per tier, clustered by game, corrected across 251 cumulative hypotheses (x1.8980); a tier needs 30 graded sides for an interval. Closing-line value is not a return.
 
 | Tier | Shops | Graded | Games | Mean CLV | Corrected | Beat the close | Line gone at close |
 |:---|---:|---:|---:|---:|:---|---:|---:|
