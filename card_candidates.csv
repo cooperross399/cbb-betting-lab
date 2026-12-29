@@ -1210,3 +1210,7 @@ slate_date,card_slot,event_id,commence_time,home_team,away_team,market,segment,p
 2026-12-28,evening,d98dd78f86ea6c6296b9191a1f193391,2026-12-29T02:00:00Z,Arizona Wildcats,Incarnate Word Cardinals,team_total_h1,h1,,away_under,26.5,high_major,-115.0,hardrockbet,0.551544003608095,0.03114748500643838
 2026-12-28,evening,d98dd78f86ea6c6296b9191a1f193391,2026-12-29T02:00:00Z,Arizona Wildcats,Incarnate Word Cardinals,total_points_h1,h1,,over,70.5,high_major,-150.0,bovada,0.6142186085129935,0.023697680854989134
 2026-12-28,evening,d98dd78f86ea6c6296b9191a1f193391,2026-12-29T02:00:00Z,Arizona Wildcats,Incarnate Word Cardinals,total_points_h1,h1,,over,74.5,high_major,130.0,bovada,0.44539920867455307,0.024418179951471997
+2026-12-29,morning,80cf1893365d9d6196176172432033cb,2026-12-29T19:00:00Z,Bryant Bulldogs,Harvard Crimson,spread,game,,home,1.5,mid_major,100.0,espnbet,0.5103950258899136,0.02079005177982718
+2026-12-29,morning,86ad8bae0bf3dfb728a52198c5255303,2026-12-30T01:00:00Z,Minnesota Golden Gophers,UTSA Roadrunners,spread,game,,home,-21.5,high_major,100.0,espnbet,0.5104034851836637,0.020806970367327482
+2026-12-29,morning,0b8173b1fe345d3ee0f3a8527d357455,2026-12-29T22:00:00Z,Cincinnati Bearcats,Bethune-Cookman Wildcats,spread_h1,h1,,away,12.5,high_major,110.0,bovada,0.4932194754463701,0.0357608984373774
+2026-12-29,morning,ea1d74f219cf53aeb9855223398917da,2026-12-30T00:00:00Z,Tennessee Volunteers,Norfolk St Spartans,alternate_total_points,game,,under,143.5,high_major,-120.0,hardrockbet,0.567266452918831,0.039988497017857005

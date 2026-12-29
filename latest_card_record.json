@@ -1,9 +1,10 @@
 {
- "as_of": "2026-12-28",
- "picks": 623,
+ "as_of": "2026-12-29",
+ "picks": 624,
  "comments_read": 1,
  "outcomes": {
   "lost": 378,
+  "pending": 1,
   "unsettleable": 1,
   "won": 244
  },
@@ -13718,6 +13719,28 @@
    "result": "win",
    "closeProbability": null,
    "clv": null
+  },
+  {
+   "date": "2026-12-29",
+   "slot": "morning",
+   "eventId": "80cf1893365d9d6196176172432033cb",
+   "home": "Bryant Bulldogs",
+   "away": "Harvard Crimson",
+   "market": "spread",
+   "segment": "game",
+   "category": "ATS",
+   "selection": "home",
+   "line": 1.5,
+   "price": 100.0,
+   "betDownTo": 100.0,
+   "book": "espnbet",
+   "model": 0.5483668779174888,
+   "edge": 0.02079005177982718,
+   "tier": "mid_major",
+   "outcome": "pending",
+   "result": null,
+   "closeProbability": 0.5,
+   "clv": 0.0
   }
  ],
  "notes": [
