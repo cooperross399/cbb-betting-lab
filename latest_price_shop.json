@@ -1,24 +1,8 @@
 {
   "alert_edge": 0.03,
-  "alerts": [
-    {
-      "american": -110,
-      "away_team": "Air Force Falcons",
-      "book": "espnbet",
-      "books": 7,
-      "commence": "2026-12-30T03:00:00+00:00",
-      "edge": 0.037,
-      "event_id": "46773eaac67bf0807379e790a989ad85",
-      "fair_american": -119,
-      "game": "Air Force Falcons at Utah Utes",
-      "home_team": "Utah Utes",
-      "line": -11.5,
-      "market": "spread",
-      "selection": "home"
-    }
-  ],
-  "as_of": "2026-12-29T02:24+00:00",
-  "captures": 828,
+  "alerts": [],
+  "as_of": "2026-12-29T03:22+00:00",
+  "captures": 829,
   "cells": [
     {
       "beat_close": 0.6126126126126126,
@@ -69,21 +53,6 @@
   "current": [
     {
       "american": 100,
-      "away_team": "Harvard Crimson",
-      "book": "espnbet",
-      "books": 13,
-      "commence": "2026-12-29T19:00:00+00:00",
-      "edge": 0.0232,
-      "event_id": "80cf1893365d9d6196176172432033cb",
-      "fair_american": -105,
-      "game": "Harvard Crimson at Bryant Bulldogs",
-      "home_team": "Bryant Bulldogs",
-      "line": 1.5,
-      "market": "spread",
-      "selection": "home"
-    },
-    {
-      "american": 100,
       "away_team": "Quinnipiac Bobcats",
       "book": "espnbet",
       "books": 9,
@@ -98,22 +67,22 @@
       "selection": "home"
     },
     {
-      "american": -110,
+      "american": 110,
       "away_team": "Air Force Falcons",
-      "book": "espnbet",
-      "books": 7,
+      "book": "hardrockbet",
+      "books": 11,
       "commence": "2026-12-30T03:00:00+00:00",
-      "edge": 0.037,
+      "edge": 0.0201,
       "event_id": "46773eaac67bf0807379e790a989ad85",
-      "fair_american": -119,
+      "fair_american": 106,
       "game": "Air Force Falcons at Utah Utes",
       "home_team": "Utah Utes",
-      "line": -11.5,
+      "line": 11.5,
       "market": "spread",
-      "selection": "home"
+      "selection": "away"
     }
   ],
-  "latest_capture": "2026-12-29T02:13:53+00:00",
+  "latest_capture": "2026-12-29T03:13:56+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
