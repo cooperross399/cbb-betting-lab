@@ -1,8 +1,24 @@
 {
   "alert_edge": 0.03,
-  "alerts": [],
-  "as_of": "2026-12-29T03:22+00:00",
-  "captures": 829,
+  "alerts": [
+    {
+      "american": -110,
+      "away_team": "Air Force Falcons",
+      "book": "espnbet",
+      "books": 6,
+      "commence": "2026-12-30T03:00:00+00:00",
+      "edge": 0.0488,
+      "event_id": "46773eaac67bf0807379e790a989ad85",
+      "fair_american": -122,
+      "game": "Air Force Falcons at Utah Utes",
+      "home_team": "Utah Utes",
+      "line": 12.5,
+      "market": "spread",
+      "selection": "away"
+    }
+  ],
+  "as_of": "2026-12-29T14:22+00:00",
+  "captures": 830,
   "cells": [
     {
       "beat_close": 0.6126126126126126,
@@ -27,62 +43,62 @@
       "ungraded": 73
     },
     {
-      "beat_close": 0.6530612244897959,
-      "games": 85,
-      "graded": 98,
-      "high": 0.025884187570079237,
-      "low": -0.011648145116540545,
-      "mean": 0.007118021226769347,
-      "shops": 134,
+      "beat_close": 0.6565656565656566,
+      "games": 86,
+      "graded": 99,
+      "high": 0.025781457409006146,
+      "low": -0.011380397606052754,
+      "mean": 0.007200529901476696,
+      "shops": 136,
       "tier": "low_major",
-      "ungraded": 36
+      "ungraded": 37
     },
     {
-      "beat_close": 0.8333333333333334,
-      "games": 5,
-      "graded": 6,
+      "beat_close": 0.8,
+      "games": 4,
+      "graded": 5,
       "high": null,
       "low": null,
-      "mean": 0.010582686348489948,
-      "shops": 9,
+      "mean": 0.009641947613628554,
+      "shops": 7,
       "tier": "unplaced",
-      "ungraded": 3
+      "ungraded": 2
     }
   ],
   "correction_factor": 1.8980067319667684,
   "current": [
     {
       "american": 100,
-      "away_team": "Quinnipiac Bobcats",
+      "away_team": "Harvard Crimson",
       "book": "espnbet",
-      "books": 9,
-      "commence": "2026-12-30T00:00:00+00:00",
-      "edge": 0.0232,
-      "event_id": "3f552bb911233527cf368212bb4ad74a",
-      "fair_american": -105,
-      "game": "Quinnipiac Bobcats at Rider Broncs",
-      "home_team": "Rider Broncs",
-      "line": 5.5,
+      "books": 13,
+      "commence": "2026-12-29T19:00:00+00:00",
+      "edge": 0.0285,
+      "event_id": "80cf1893365d9d6196176172432033cb",
+      "fair_american": -106,
+      "game": "Harvard Crimson at Bryant Bulldogs",
+      "home_team": "Bryant Bulldogs",
+      "line": 1.5,
       "market": "spread",
       "selection": "home"
     },
     {
-      "american": 110,
+      "american": -110,
       "away_team": "Air Force Falcons",
-      "book": "hardrockbet",
-      "books": 11,
+      "book": "espnbet",
+      "books": 6,
       "commence": "2026-12-30T03:00:00+00:00",
-      "edge": 0.0201,
+      "edge": 0.0488,
       "event_id": "46773eaac67bf0807379e790a989ad85",
-      "fair_american": 106,
+      "fair_american": -122,
       "game": "Air Force Falcons at Utah Utes",
       "home_team": "Utah Utes",
-      "line": 11.5,
+      "line": 12.5,
       "market": "spread",
       "selection": "away"
     }
   ],
-  "latest_capture": "2026-12-29T03:13:56+00:00",
+  "latest_capture": "2026-12-29T14:13:52+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
