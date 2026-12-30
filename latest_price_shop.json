@@ -1,24 +1,8 @@
 {
   "alert_edge": 0.03,
-  "alerts": [
-    {
-      "american": 149,
-      "away_team": "Milwaukee Panthers",
-      "book": "betonlineag",
-      "books": 20,
-      "commence": "2026-12-31T00:00:00+00:00",
-      "edge": 0.0305,
-      "event_id": "c2c9b60cd7575501352c9509eb74c523",
-      "fair_american": 142,
-      "game": "Milwaukee Panthers at Detroit Mercy Titans",
-      "home_team": "Detroit Mercy Titans",
-      "line": null,
-      "market": "moneyline",
-      "selection": "home"
-    }
-  ],
-  "as_of": "2026-12-30T22:23+00:00",
-  "captures": 850,
+  "alerts": [],
+  "as_of": "2026-12-30T23:22+00:00",
+  "captures": 851,
   "cells": [
     {
       "beat_close": 0.6086956521739131,
@@ -54,13 +38,13 @@
       "ungraded": 39
     },
     {
-      "beat_close": 0.8571428571428571,
-      "games": 6,
-      "graded": 7,
+      "beat_close": 0.8888888888888888,
+      "games": 8,
+      "graded": 9,
       "high": null,
       "low": null,
-      "mean": 0.04946079924685457,
-      "shops": 9,
+      "mean": 0.060272325647399566,
+      "shops": 11,
       "tier": "unplaced",
       "ungraded": 2
     }
@@ -68,22 +52,37 @@
   "correction_factor": 1.8980067319667684,
   "current": [
     {
-      "american": 149,
-      "away_team": "Milwaukee Panthers",
-      "book": "betonlineag",
+      "american": 210,
+      "away_team": "Saint Louis Billikens",
+      "book": "hardrockbet",
       "books": 20,
       "commence": "2026-12-31T00:00:00+00:00",
-      "edge": 0.0305,
-      "event_id": "c2c9b60cd7575501352c9509eb74c523",
-      "fair_american": 142,
-      "game": "Milwaukee Panthers at Detroit Mercy Titans",
-      "home_team": "Detroit Mercy Titans",
+      "edge": 0.0272,
+      "event_id": "b3c8f58056fd5598d4112165c6e6546b",
+      "fair_american": 202,
+      "game": "Saint Louis Billikens at Fordham Rams",
+      "home_team": "Fordham Rams",
       "line": null,
       "market": "moneyline",
       "selection": "home"
+    },
+    {
+      "american": 240,
+      "away_team": "Rhode Island Rams",
+      "book": "hardrockbet",
+      "books": 20,
+      "commence": "2026-12-31T00:00:00+00:00",
+      "edge": 0.0219,
+      "event_id": "9ff8549dec644c513535e258297155bc",
+      "fair_american": 233,
+      "game": "Rhode Island Rams at Saint Joseph's Hawks",
+      "home_team": "Saint Joseph's Hawks",
+      "line": null,
+      "market": "moneyline",
+      "selection": "away"
     }
   ],
-  "latest_capture": "2026-12-30T22:13:42+00:00",
+  "latest_capture": "2026-12-30T23:13:48+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
