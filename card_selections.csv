@@ -626,3 +626,5 @@ slate_date,card_slot,event_id,commence_time,home_team,away_team,market,segment,p
 2026-12-30,morning,836f799712f830b9b358c7b5be9b69ef,2026-12-30T23:00:00Z,Wofford Terriers,Tennessee Tech Golden Eagles,moneyline,game,,home,,510.0,487.0,betparx,0.2015667031122664,0.06143642524173942,low_major,state
 2026-12-30,morning,7597e7ce31ae87b2bdb91812e87cfaf6,2026-12-31T01:00:00Z,Georgetown Hoyas,Xavier Musketeers,moneyline,game,,home,,120.0,118.0,hardrockbet,0.5999230800838329,0.05232917292702788,high_major,state
 2026-12-30,morning,91c1c3f8692bfac9d560925201843624,2026-12-30T23:00:00Z,Mercer Bears,East Tennessee St Buccaneers,team_total_h1,h1,,home_over,35.5,-118.0,-125.0,fanduel,0.5711631752127148,0.05052563185314063,low_major,state
+2026-12-30,evening,fdb88538dbdb99b3b20d4597662d98dc,2026-12-31T02:00:00Z,Tenn-Martin Skyhawks,Morehead St Eagles,total_points_h1,h1,,under,66.5,140.0,133.0,fanduel,0.4639582409171371,0.09457765040270427,low_major,state
+2026-12-30,evening,deccfbce2c7a184ec3803890ef7b91da,2026-12-30T23:00:00Z,VMI Keydets,Furman Paladins,alternate_spread,game,,away,-11.5,240.0,239.0,hardrockbet,0.33343139854803633,0.07414222430627859,low_major,state

@@ -1,10 +1,10 @@
 {
  "as_of": "2026-12-30",
- "picks": 627,
+ "picks": 629,
  "comments_read": 1,
  "outcomes": {
   "lost": 379,
-  "pending": 3,
+  "pending": 5,
   "unsettleable": 1,
   "won": 244
  },
@@ -13783,8 +13783,8 @@
    "tier": "low_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.2051,
-   "clv": 0.0412
+   "closeProbability": 0.1785,
+   "clv": 0.0145
   },
   {
    "date": "2026-12-30",
@@ -13805,8 +13805,52 @@
    "tier": "high_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.4322,
-   "clv": -0.0224
+   "closeProbability": 0.4783,
+   "clv": 0.0237
+  },
+  {
+   "date": "2026-12-30",
+   "slot": "evening",
+   "eventId": "deccfbce2c7a184ec3803890ef7b91da",
+   "home": "VMI Keydets",
+   "away": "Furman Paladins",
+   "market": "alternate_spread",
+   "segment": "game",
+   "category": "ATS",
+   "selection": "away",
+   "line": -11.5,
+   "price": 240.0,
+   "betDownTo": 239.0,
+   "book": "hardrockbet",
+   "model": 0.33343139854803633,
+   "edge": 0.07414222430627859,
+   "tier": "low_major",
+   "outcome": "pending",
+   "result": null,
+   "closeProbability": 0.3247,
+   "clv": 0.0306
+  },
+  {
+   "date": "2026-12-30",
+   "slot": "evening",
+   "eventId": "fdb88538dbdb99b3b20d4597662d98dc",
+   "home": "Tenn-Martin Skyhawks",
+   "away": "Morehead St Eagles",
+   "market": "total_points_h1",
+   "segment": "h1",
+   "category": "Totals",
+   "selection": "under",
+   "line": 66.5,
+   "price": 140.0,
+   "betDownTo": 133.0,
+   "book": "fanduel",
+   "model": 0.4639582409171371,
+   "edge": 0.09457765040270427,
+   "tier": "low_major",
+   "outcome": "pending",
+   "result": null,
+   "closeProbability": null,
+   "clv": null
   }
  ],
  "notes": [
