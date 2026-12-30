@@ -1,8 +1,24 @@
 {
   "alert_edge": 0.03,
-  "alerts": [],
-  "as_of": "2026-12-30T21:21+00:00",
-  "captures": 849,
+  "alerts": [
+    {
+      "american": 149,
+      "away_team": "Milwaukee Panthers",
+      "book": "betonlineag",
+      "books": 20,
+      "commence": "2026-12-31T00:00:00+00:00",
+      "edge": 0.0305,
+      "event_id": "c2c9b60cd7575501352c9509eb74c523",
+      "fair_american": 142,
+      "game": "Milwaukee Panthers at Detroit Mercy Titans",
+      "home_team": "Detroit Mercy Titans",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    }
+  ],
+  "as_of": "2026-12-30T22:23+00:00",
+  "captures": 850,
   "cells": [
     {
       "beat_close": 0.6086956521739131,
@@ -50,8 +66,24 @@
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [],
-  "latest_capture": "2026-12-30T21:14:03+00:00",
+  "current": [
+    {
+      "american": 149,
+      "away_team": "Milwaukee Panthers",
+      "book": "betonlineag",
+      "books": 20,
+      "commence": "2026-12-31T00:00:00+00:00",
+      "edge": 0.0305,
+      "event_id": "c2c9b60cd7575501352c9509eb74c523",
+      "fair_american": 142,
+      "game": "Milwaukee Panthers at Detroit Mercy Titans",
+      "home_team": "Detroit Mercy Titans",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    }
+  ],
+  "latest_capture": "2026-12-30T22:13:42+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
