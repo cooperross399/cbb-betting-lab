@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-30T16:22+00:00",
-  "captures": 844,
+  "as_of": "2026-12-30T17:20+00:00",
+  "captures": 845,
   "cells": [
     {
       "beat_close": 0.6086956521739131,
@@ -50,24 +50,8 @@
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [
-    {
-      "american": -200,
-      "away_team": "Saint Louis Billikens",
-      "book": "circasports",
-      "books": 20,
-      "commence": "2026-12-31T00:00:00+00:00",
-      "edge": 0.0234,
-      "event_id": "b3c8f58056fd5598d4112165c6e6546b",
-      "fair_american": -215,
-      "game": "Saint Louis Billikens at Fordham Rams",
-      "home_team": "Fordham Rams",
-      "line": null,
-      "market": "moneyline",
-      "selection": "away"
-    }
-  ],
-  "latest_capture": "2026-12-30T16:14:01+00:00",
+  "current": [],
+  "latest_capture": "2026-12-30T17:13:50+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
