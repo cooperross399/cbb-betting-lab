@@ -1,8 +1,24 @@
 {
   "alert_edge": 0.03,
-  "alerts": [],
-  "as_of": "2026-12-30T19:22+00:00",
-  "captures": 847,
+  "alerts": [
+    {
+      "american": -105,
+      "away_team": "Louisville Cardinals",
+      "book": "williamhill_us",
+      "books": 21,
+      "commence": "2026-12-31T01:00:00+00:00",
+      "edge": 0.03,
+      "event_id": "d97bd6e3adb2652a3e83ae69b18e92bb",
+      "fair_american": -112,
+      "game": "Louisville Cardinals at Virginia Tech Hokies",
+      "home_team": "Virginia Tech Hokies",
+      "line": null,
+      "market": "moneyline",
+      "selection": "away"
+    }
+  ],
+  "as_of": "2026-12-30T20:20+00:00",
+  "captures": 848,
   "cells": [
     {
       "beat_close": 0.6086956521739131,
@@ -50,8 +66,24 @@
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [],
-  "latest_capture": "2026-12-30T19:13:58+00:00",
+  "current": [
+    {
+      "american": -105,
+      "away_team": "Louisville Cardinals",
+      "book": "williamhill_us",
+      "books": 21,
+      "commence": "2026-12-31T01:00:00+00:00",
+      "edge": 0.03,
+      "event_id": "d97bd6e3adb2652a3e83ae69b18e92bb",
+      "fair_american": -112,
+      "game": "Louisville Cardinals at Virginia Tech Hokies",
+      "home_team": "Virginia Tech Hokies",
+      "line": null,
+      "market": "moneyline",
+      "selection": "away"
+    }
+  ],
+  "latest_capture": "2026-12-30T20:13:44+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
