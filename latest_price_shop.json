@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-30T23:22+00:00",
-  "captures": 851,
+  "as_of": "2026-12-31T00:19+00:00",
+  "captures": 852,
   "cells": [
     {
       "beat_close": 0.6086956521739131,
@@ -38,51 +38,20 @@
       "ungraded": 39
     },
     {
-      "beat_close": 0.8888888888888888,
-      "games": 8,
-      "graded": 9,
+      "beat_close": 0.8461538461538461,
+      "games": 12,
+      "graded": 13,
       "high": null,
       "low": null,
-      "mean": 0.060272325647399566,
-      "shops": 11,
+      "mean": 0.05418363094771082,
+      "shops": 17,
       "tier": "unplaced",
-      "ungraded": 2
+      "ungraded": 4
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [
-    {
-      "american": 210,
-      "away_team": "Saint Louis Billikens",
-      "book": "hardrockbet",
-      "books": 20,
-      "commence": "2026-12-31T00:00:00+00:00",
-      "edge": 0.0272,
-      "event_id": "b3c8f58056fd5598d4112165c6e6546b",
-      "fair_american": 202,
-      "game": "Saint Louis Billikens at Fordham Rams",
-      "home_team": "Fordham Rams",
-      "line": null,
-      "market": "moneyline",
-      "selection": "home"
-    },
-    {
-      "american": 240,
-      "away_team": "Rhode Island Rams",
-      "book": "hardrockbet",
-      "books": 20,
-      "commence": "2026-12-31T00:00:00+00:00",
-      "edge": 0.0219,
-      "event_id": "9ff8549dec644c513535e258297155bc",
-      "fair_american": 233,
-      "game": "Rhode Island Rams at Saint Joseph's Hawks",
-      "home_team": "Saint Joseph's Hawks",
-      "line": null,
-      "market": "moneyline",
-      "selection": "away"
-    }
-  ],
-  "latest_capture": "2026-12-30T23:13:48+00:00",
+  "current": [],
+  "latest_capture": "2026-12-31T00:13:43+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
