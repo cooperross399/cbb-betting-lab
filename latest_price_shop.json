@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-31T21:23+00:00",
-  "captures": 862,
+  "as_of": "2026-12-31T22:21+00:00",
+  "captures": 863,
   "cells": [
     {
       "beat_close": 0.6153846153846154,
@@ -50,8 +50,39 @@
     }
   ],
   "correction_factor": 1.8995372120975975,
-  "current": [],
-  "latest_capture": "2026-12-31T21:13:46+00:00",
+  "current": [
+    {
+      "american": -385,
+      "away_team": "UConn Huskies",
+      "book": "fanduel",
+      "books": 21,
+      "commence": "2027-01-01T00:00:00+00:00",
+      "edge": 0.0202,
+      "event_id": "1897c2517ad2317c6755043cffe0476f",
+      "fair_american": -426,
+      "game": "UConn Huskies at Butler Bulldogs",
+      "home_team": "Butler Bulldogs",
+      "line": null,
+      "market": "moneyline",
+      "selection": "away"
+    },
+    {
+      "american": 185,
+      "away_team": "Niagara Purple Eagles",
+      "book": "betrivers",
+      "books": 12,
+      "commence": "2027-01-01T19:00:00+00:00",
+      "edge": 0.0207,
+      "event_id": "8ac5a8398bd1a495f71ebd50357ecf93",
+      "fair_american": 179,
+      "game": "Niagara Purple Eagles at Sacred Heart Pioneers",
+      "home_team": "Sacred Heart Pioneers",
+      "line": null,
+      "market": "moneyline",
+      "selection": "away"
+    }
+  ],
+  "latest_capture": "2026-12-31T22:13:42+00:00",
   "looks": 254,
   "min_books": 3,
   "shop_edge": 0.02
