@@ -35,6 +35,21 @@ declared here before any audit ran.
 `card_factors.load_layer_audit` refuses an audit dated after the day being
 priced, so the audit never prices a past day with its own verdict and the price
 backtest prices history on the declared defaults.
+
+**The audit also sets each layer's weight, per tier (decision 138).** Cooper,
+2026-12-31: *"so it should be fixing things and changing the model to
+improve"*. Switching a layer on or off is the coarse half of learning; the fine
+half is how hard each layer pushes. `tune` fits, per tier and on D-I against D-I
+games only, the multiple of every layer on the next card's move that best fits
+the window's finals (a ridge regression of margin and total on the layers'
+moves, shrunk toward x1.00, the layer as built, and clamped to
+`SCALE_MIN`-`SCALE_MAX`). The fitted multiples reach the card only when a
+walk-forward check passes: each day of the window from the point a tier has
+`MIN_GAMES` earlier games is predicted with multiples fitted on the days before
+it alone, and the tier's multiples are written only if that cut the squared
+error. A tier that fails the check, or has too few games, prices every layer at
+x1.00. `card_factors.load_layer_scales` reads them under the same date rules as
+the switches, so the price backtest still prices history on the declared card.
 """
 
 from __future__ import annotations
@@ -59,6 +74,17 @@ MIN_GAMES = 200
 MIN_DAYS = 5
 DROP_Z = -2.0
 ADD_Z = 2.0
+#: The tuned multiple of a layer's move is held to this range; x1.00 is the
+#: layer as built.
+SCALE_MIN = 0.25
+SCALE_MAX = 2.0
+#: Ridge strength toward x1.00, as a share of each layer's own sum of squared
+#: moves: 1.0 takes half of what the window alone would fit on an isolated
+#: layer, the "round toward the old weight" of decisions 112 and 116.
+SCALE_RIDGE = 1.0
+#: The tiers that get their own multiples; a game is tuned on, and scaled,
+#: only when both sides are placed in one of them.
+SCALE_TIERS = ("high_major", "mid_major", "low_major")
 
 
 @dataclass(frozen=True)
@@ -100,12 +126,18 @@ def game_moves(matchup, *, day: str, game_id, actual_margin: float, actual_total
         return None
     final = layers[-1]
     pred_margin, pred_total = _margin_total(final["home"], final["away"], final["possessions"])
+    home_tier = str(getattr(matchup, "home_tier", "") or "")
+    away_tier = str(getattr(matchup, "away_tier", "") or "")
+    both_placed = home_tier in SCALE_TIERS and away_tier in SCALE_TIERS
     record = {
         "day": str(day), "game_id": game_id,
         "actual_margin": float(actual_margin), "actual_total": float(actual_total),
         "pred_margin": pred_margin, "pred_total": pred_total,
+        "tier": min((home_tier, away_tier), key=SCALE_TIERS.index) if both_placed else "unplaced",
     }
-    shadow = (getattr(matchup, "context", None) or {}).get("shadow") or {}
+    context = getattr(matchup, "context", None) or {}
+    applied = context.get("scales") or {}
+    shadow = context.get("shadow") or {}
     previous = None
     for layer in layers:
         here = _margin_total(layer["home"], layer["away"], layer["possessions"])
@@ -114,6 +146,7 @@ def game_moves(matchup, *, day: str, game_id, actual_margin: float, actual_total
             record[f"{key}:margin"] = here[0] - previous[0]
             record[f"{key}:total"] = here[1] - previous[1]
             record[f"{key}:on"] = True
+            record[f"{key}:scale"] = float(applied.get(key, 1.0) or 1.0)
         previous = here
     for key, move in shadow.items():
         if key not in CF.SWITCHABLE:
@@ -125,6 +158,7 @@ def game_moves(matchup, *, day: str, game_id, actual_margin: float, actual_total
         record[f"{key}:margin"] = moved[0] - pred_margin
         record[f"{key}:total"] = moved[1] - pred_total
         record[f"{key}:on"] = False
+        record[f"{key}:scale"] = 1.0
     return record
 
 
@@ -232,9 +266,130 @@ def judge(frame: pd.DataFrame) -> list[LayerVerdict]:
     return out
 
 
+def _design(rows: pd.DataFrame, keys: list[str]) -> tuple[np.ndarray, np.ndarray]:
+    """Margin and total stacked: the target with every tuned layer taken out,
+    and each tuned layer's move as built (x1.00), one column per layer."""
+    n = len(rows)
+    pred = np.concatenate([rows["pred_margin"].to_numpy(float), rows["pred_total"].to_numpy(float)])
+    actual = np.concatenate([rows["actual_margin"].to_numpy(float), rows["actual_total"].to_numpy(float)])
+    base = pred.copy()
+    for key in CF.SWITCHABLE:
+        on_col = f"{key}:on"
+        if on_col not in rows.columns:
+            continue
+        on = rows[on_col].fillna(False).astype(bool).to_numpy()
+        move = np.concatenate([
+            rows[f"{key}:margin"].fillna(0.0).to_numpy(float),
+            rows[f"{key}:total"].fillna(0.0).to_numpy(float),
+        ])
+        base -= np.where(np.concatenate([on, on]), move, 0.0)
+    columns = []
+    for key in keys:
+        scale = rows.get(f"{key}:scale", pd.Series(1.0, index=rows.index)).fillna(1.0).to_numpy(float)
+        scale = np.where(scale > 0, scale, 1.0)
+        move = np.concatenate([
+            (rows[f"{key}:margin"].fillna(0.0).to_numpy(float) / scale),
+            (rows[f"{key}:total"].fillna(0.0).to_numpy(float) / scale),
+        ])
+        columns.append(move)
+    X = np.column_stack(columns) if columns else np.zeros((2 * n, 0))
+    return X, actual - base
+
+
+def fit_scales(rows: pd.DataFrame, keys: list[str]) -> dict:
+    """The ridge multiple of each layer's move, shrunk toward x1.00 and clamped."""
+    if rows.empty or not keys:
+        return {}
+    X, y = _design(rows, keys)
+    gram = X.T @ X
+    penalty = SCALE_RIDGE * np.diag(np.maximum(np.diag(gram), 1e-9))
+    try:
+        s = np.linalg.solve(gram + penalty, X.T @ y + penalty @ np.ones(len(keys)))
+    except np.linalg.LinAlgError:
+        return {}
+    return {k: float(np.clip(v, SCALE_MIN, SCALE_MAX)) for k, v in zip(keys, s)}
+
+
+def _sse(rows: pd.DataFrame, keys: list[str], scales: Mapping) -> np.ndarray:
+    """Per game, margin² + total² of the error at `scales` (x1.00 where absent)."""
+    X, y = _design(rows, keys)
+    s = np.array([float(scales.get(k, 1.0)) for k in keys])
+    err = y - (X @ s if len(keys) else 0.0)
+    n = len(rows)
+    return err[:n] ** 2 + err[n:] ** 2
+
+
+def tune(frame: pd.DataFrame, verdicts: Iterable[LayerVerdict]) -> dict:
+    """Per tier: the layer multiples for the next card and the walk-forward check.
+
+    Only the layers the next card carries (`verdict.on`) are tuned, each over
+    the tier's D-I against D-I games. A layer that moved fewer than
+    `MIN_GAMES` of them stays at x1.00. `scales` is written only for a tier
+    whose walk-forward check cut the squared error.
+    """
+    on_keys = [v.key for v in verdicts if v.on]
+    out: dict = {}
+    if frame.empty or "tier" not in frame.columns:
+        return out
+    for tier in SCALE_TIERS:
+        rows = frame[frame["tier"] == tier]
+        keys = []
+        for key in on_keys:
+            cols = [f"{key}:margin", f"{key}:total"]
+            if not set(cols) <= set(rows.columns):
+                continue
+            moved = (rows[cols[0]].fillna(0.0).abs() + rows[cols[1]].fillna(0.0).abs()) > MOVE_FLOOR
+            if int(moved.sum()) >= MIN_GAMES:
+                keys.append(key)
+        entry = {"games": int(len(rows)), "layers": keys, "scales": {}, "applied": False,
+                 "check_games": 0, "check_days": 0, "gain_per_game": None,
+                 "standard_error": None, "z": None}
+        if len(rows) < MIN_GAMES or not keys:
+            entry["reason"] = (f"{len(rows):,} D-I game(s) and {len(keys)} layer(s) with "
+                               f"{MIN_GAMES} moves; every layer at x1.00")
+            out[tier] = entry
+            continue
+        gains, clusters = [], []
+        for day in sorted(rows["day"].unique()):
+            before = rows[rows["day"] < day]
+            if len(before) < MIN_GAMES:
+                continue
+            today = rows[rows["day"] == day]
+            fitted = fit_scales(before, keys)
+            if not fitted:
+                continue
+            gain = _sse(today, keys, {}) - _sse(today, keys, fitted)
+            gains.extend(gain.tolist())
+            clusters.extend([day] * len(gain))
+        fitted = fit_scales(rows, keys)
+        entry["scales"] = {k: round(v, 4) for k, v in fitted.items()}
+        if gains:
+            mean, se = clustered_mean(pd.Series(gains), pd.Series(clusters))
+            entry.update(check_games=len(gains), check_days=len(set(clusters)),
+                         gain_per_game=mean, standard_error=se,
+                         z=None if not se else mean / se)
+        days = entry["check_days"]
+        if entry["check_games"] < MIN_GAMES // 2 or days < MIN_DAYS:
+            entry["reason"] = (f"the walk-forward check had {entry['check_games']:,} game(s) over "
+                               f"{days} day(s), under the {MIN_GAMES // 2} and {MIN_DAYS} it needs; "
+                               "every layer at x1.00")
+        elif entry["gain_per_game"] <= 0:
+            entry["reason"] = (f"walk-forward the fitted weights did worse ({entry['gain_per_game']:+.2f} "
+                               "per game); every layer at x1.00")
+        else:
+            entry["applied"] = True
+            entry["reason"] = (f"walk-forward the fitted weights cut the squared error by "
+                               f"{entry['gain_per_game']:+.2f} per game over {entry['check_games']:,} "
+                               f"game(s); applied to the next card")
+        out[tier] = entry
+    return out
+
+
 def payload(verdicts: Iterable[LayerVerdict], *, as_of: str, frame: pd.DataFrame,
-            days_priced: list[str], notes: list[str] | None = None) -> dict:
+            days_priced: list[str], notes: list[str] | None = None,
+            tuning: Mapping | None = None) -> dict:
     verdicts = list(verdicts)
+    tuning = dict(tuning if tuning is not None else tune(frame, verdicts))
     return {
         "as_of": str(as_of)[:10],
         "window": {
@@ -248,6 +403,8 @@ def payload(verdicts: Iterable[LayerVerdict], *, as_of: str, frame: pd.DataFrame
         },
         "switches": {v.key: v.on for v in verdicts},
         "layers": [asdict(v) for v in verdicts],
+        "tuning": tuning,
+        "scales": {t: dict(e["scales"]) for t, e in tuning.items() if e.get("applied")},
         "notes": list(notes or []),
     }
 
@@ -273,14 +430,33 @@ def render(record: Mapping) -> str:
             f"| {v['label']} | {'on' if v['on'] else 'off'} | {'on' if v['default'] else 'off'} "
             f"| {v['games']:,} | {v['days']} | {gain} | {z} | {k} | {v['reason']} |"
         )
+    tuning = record.get("tuning") or {}
+    if tuning:
+        keys = sorted({k for e in tuning.values() for k in e.get("scales", {})})
+        labels = [CF.LABELS.get(k, k) for k in keys]
+        lines += [
+            "",
+            "## The weights the next card carries, per tier (decision 138)",
+            "",
+            "Each layer's move as built is x1.00. The multiples are fitted on the "
+            "tier's D-I against D-I games, shrunk toward x1.00, and reach the card "
+            "only when a walk-forward check over the window cut the squared error.",
+            "",
+            "| Tier | Applied | " + " | ".join(labels) + " | Check |",
+            "|:--|:--|" + "--:|" * len(keys) + ":--|",
+        ]
+        for tier, e in tuning.items():
+            cells = [f"x{e['scales'][k]:.2f}" if k in e.get("scales", {}) else "—" for k in keys]
+            lines.append(f"| {tier.replace('_', '-')} | {'yes' if e.get('applied') else 'no'} | "
+                         + " | ".join(cells) + f" | {e.get('reason', '')} |")
     for note in record.get("notes") or []:
         lines += ["", f"- {note}"]
     lines += [
         "",
         "**Best scale** is the multiple of each layer's move that would have "
         "fitted this window's finals best (x1.00 is the layer as built, x0.00 "
-        "is the layer off). It is a diagnostic: it switches nothing and "
-        "changes no weight.",
+        "is the layer off), one layer at a time over every tier. It is a "
+        "diagnostic; the weights the card carries are the per-tier table above.",
         "",
         "Judged on results, not prices. Nothing here is a claim that a layer "
         "beats the market; that is the price backtest's question.",
