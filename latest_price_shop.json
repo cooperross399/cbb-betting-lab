@@ -1,8 +1,24 @@
 {
   "alert_edge": 0.03,
-  "alerts": [],
-  "as_of": "2026-12-31T00:19+00:00",
-  "captures": 852,
+  "alerts": [
+    {
+      "american": -139,
+      "away_team": "Florida Int'l Golden Panthers",
+      "book": "ballybet",
+      "books": 11,
+      "commence": "2026-12-31T21:00:00+00:00",
+      "edge": 0.0304,
+      "event_id": "bd770d90129fb31afe57bceb1c04d3ae",
+      "fair_american": -150,
+      "game": "Florida Int'l Golden Panthers at New Mexico St Aggies",
+      "home_team": "New Mexico St Aggies",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    }
+  ],
+  "as_of": "2026-12-31T01:22+00:00",
+  "captures": 853,
   "cells": [
     {
       "beat_close": 0.6086956521739131,
@@ -38,20 +54,36 @@
       "ungraded": 39
     },
     {
-      "beat_close": 0.8461538461538461,
-      "games": 12,
-      "graded": 13,
+      "beat_close": 0.8571428571428571,
+      "games": 13,
+      "graded": 14,
       "high": null,
       "low": null,
-      "mean": 0.05418363094771082,
-      "shops": 17,
+      "mean": 0.05185211612568769,
+      "shops": 18,
       "tier": "unplaced",
       "ungraded": 4
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [],
-  "latest_capture": "2026-12-31T00:13:43+00:00",
+  "current": [
+    {
+      "american": -139,
+      "away_team": "Florida Int'l Golden Panthers",
+      "book": "ballybet",
+      "books": 11,
+      "commence": "2026-12-31T21:00:00+00:00",
+      "edge": 0.0304,
+      "event_id": "bd770d90129fb31afe57bceb1c04d3ae",
+      "fair_american": -150,
+      "game": "Florida Int'l Golden Panthers at New Mexico St Aggies",
+      "home_team": "New Mexico St Aggies",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    }
+  ],
+  "latest_capture": "2026-12-31T01:13:47+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
