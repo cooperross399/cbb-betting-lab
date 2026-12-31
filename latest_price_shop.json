@@ -2,23 +2,23 @@
   "alert_edge": 0.03,
   "alerts": [
     {
-      "american": -139,
-      "away_team": "Florida Int'l Golden Panthers",
+      "american": 330,
+      "away_team": "Tennessee St Tigers",
       "book": "ballybet",
       "books": 11,
-      "commence": "2026-12-31T21:00:00+00:00",
-      "edge": 0.0304,
-      "event_id": "bd770d90129fb31afe57bceb1c04d3ae",
-      "fair_american": -150,
-      "game": "Florida Int'l Golden Panthers at New Mexico St Aggies",
-      "home_team": "New Mexico St Aggies",
+      "commence": "2027-01-01T01:30:00+00:00",
+      "edge": 0.0328,
+      "event_id": "65842e86ae38e18c9b410e662081fa5b",
+      "fair_american": 316,
+      "game": "Tennessee St Tigers at Southern Indiana Screaming Eagles",
+      "home_team": "Southern Indiana Screaming Eagles",
       "line": null,
       "market": "moneyline",
       "selection": "home"
     }
   ],
-  "as_of": "2026-12-31T01:22+00:00",
-  "captures": 853,
+  "as_of": "2026-12-31T02:24+00:00",
+  "captures": 854,
   "cells": [
     {
       "beat_close": 0.6086956521739131,
@@ -81,9 +81,24 @@
       "line": null,
       "market": "moneyline",
       "selection": "home"
+    },
+    {
+      "american": 330,
+      "away_team": "Tennessee St Tigers",
+      "book": "ballybet",
+      "books": 11,
+      "commence": "2027-01-01T01:30:00+00:00",
+      "edge": 0.0328,
+      "event_id": "65842e86ae38e18c9b410e662081fa5b",
+      "fair_american": 316,
+      "game": "Tennessee St Tigers at Southern Indiana Screaming Eagles",
+      "home_team": "Southern Indiana Screaming Eagles",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
     }
   ],
-  "latest_capture": "2026-12-31T01:13:47+00:00",
+  "latest_capture": "2026-12-31T02:13:52+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
