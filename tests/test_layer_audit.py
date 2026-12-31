@@ -292,3 +292,107 @@ def test_best_scale_recovers_the_multiple_of_the_move_the_finals_wanted():
     assert verdict.gain_at_best_scale > verdict.gain_per_game
     record = LA.payload([verdict], as_of="2026-11-16", frame=pd.DataFrame(rows), days_priced=["2026-11-01"])
     assert "x2.00" in LA.render(record)
+
+
+# --- decision 138: the audit sets each layer's weight per tier ---------------
+
+
+def _synthetic_frame(true_scale: float, *, days: int = 20, per_day: int = 40, seed: int = 7,
+                     tier: str = "mid_major") -> pd.DataFrame:
+    """Games whose finals follow `true_scale` x the rest layer's move, as built."""
+    rng = np.random.default_rng(seed)
+    rows = []
+    for d in range(days):
+        day = f"2026-12-{d + 1:02d}"
+        for g in range(per_day):
+            move_m, move_t = rng.normal(0, 3), rng.normal(0, 3)
+            base_m, base_t = rng.normal(0, 8), 140 + rng.normal(0, 8)
+            rows.append({
+                "day": day, "game_id": d * 1000 + g, "tier": tier,
+                "pred_margin": base_m + move_m, "pred_total": base_t + move_t,
+                "actual_margin": base_m + true_scale * move_m + rng.normal(0, 2),
+                "actual_total": base_t + true_scale * move_t + rng.normal(0, 2),
+                "rest:margin": move_m, "rest:total": move_t, "rest:on": True, "rest:scale": 1.0,
+            })
+    return pd.DataFrame(rows)
+
+
+def _verdicts(keys):
+    return [LA.LayerVerdict(k, CF.LABELS[k], True, True, 0, 0, None, None, None, "") for k in keys]
+
+
+def test_the_audit_fits_a_layer_that_pushes_too_softly_and_applies_it_when_walk_forward_holds():
+    tuning = LA.tune(_synthetic_frame(1.8), _verdicts(["rest"]))
+    entry = tuning["mid_major"]
+    assert entry["applied"] is True, entry["reason"]
+    # Shrunk toward x1.00, so between the build and the truth.
+    assert 1.2 < entry["scales"]["rest"] < 1.8
+    assert entry["gain_per_game"] > 0
+    assert tuning["high_major"]["applied"] is False, "a tier with no games is never tuned"
+
+
+def test_a_layer_as_built_is_left_near_one_and_the_clamp_holds():
+    near = LA.tune(_synthetic_frame(1.0), _verdicts(["rest"]))["mid_major"]["scales"]["rest"]
+    assert abs(near - 1.0) < 0.1
+    wild = LA.tune(_synthetic_frame(9.0), _verdicts(["rest"]))["mid_major"]["scales"]["rest"]
+    assert wild == LA.SCALE_MAX
+
+
+def test_the_audit_does_not_tune_games_against_non_division_one_sides():
+    frame = _synthetic_frame(1.8, tier="unplaced")
+    tuning = LA.tune(frame, _verdicts(["rest"]))
+    assert not any(e["applied"] for e in tuning.values())
+    record = LA.payload(_verdicts(["rest"]), as_of=DAY, frame=frame, days_priced=[DAY])
+    assert record["scales"] == {}
+
+
+def test_weights_that_fail_the_walk_forward_check_are_not_written():
+    frame = _synthetic_frame(1.8)
+    tuning = LA.tune(frame, _verdicts(["rest"]))
+    tuning["mid_major"].update(applied=False)
+    record = LA.payload(_verdicts(["rest"]), as_of=DAY, frame=frame, days_priced=[DAY], tuning=tuning)
+    assert record["scales"] == {}
+    assert "decision 138" in LA.render(record)
+
+
+def _write_scales(lab: Path, as_of: str, scales: dict) -> None:
+    path = CF.layer_audit_path(lab / "data" / "raw")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps({"as_of": as_of, "switches": {}, "scales": scales}))
+
+
+@pytest.mark.parametrize("as_of, read", [(DAY, True), ("2026-03-13", False), ("2026-03-01", False)])
+def test_weights_are_read_under_the_switches_date_rules(tmp_path, as_of, read):
+    _write_scales(tmp_path, as_of, {"mid_major": {"rest": 1.5}})
+    scales = CF.load_layer_scales(tmp_path / "data" / "raw", day=DAY)
+    assert (scales == {"mid_major": {"rest": 1.5}}) is read
+
+
+def test_a_weight_outside_the_clamp_or_for_an_unknown_layer_or_tier_is_refused(tmp_path):
+    _write_scales(tmp_path, DAY, {"mid_major": {"rest": 5.0, "astrology": 1.2, "form": 0.5},
+                                  "unplaced": {"rest": 1.2}})
+    assert CF.load_layer_scales(tmp_path / "data" / "raw", day=DAY) == {"mid_major": {"form": 0.5}}
+
+
+def test_the_card_multiplies_a_layers_move_by_its_tier_weight(lab, frames):
+    before = {k: m for k, m in _priced(lab, frames).items() if m.priceable}
+    tiers = set(LA.SCALE_TIERS)
+    layers = ("home_court", "form", "rest")
+    _write_scales(lab, DAY, {t: {k: 1.5 for k in layers} for t in tiers})
+    after = {k: m for k, m in _priced(lab, frames).items() if m.priceable}
+    scaled = 0
+    for key, game in after.items():
+        both = game.home_tier in tiers and game.away_tier in tiers
+        keys = [layer["key"] for layer in game.layers]
+        for layer in layers:
+            at = keys.index(layer)
+            for side in ("home", "away"):
+                old = before[key].layers[at][side] - before[key].layers[at - 1][side]
+                new = game.layers[at][side] - game.layers[at - 1][side]
+                if both and abs(old) > 1e-9:
+                    assert new == pytest.approx(1.5 * old, rel=1e-6, abs=1e-6)
+                    assert game.context["scales"][layer] == 1.5
+                    scaled += 1
+                elif not both:
+                    assert new == pytest.approx(old, rel=1e-6, abs=1e-6)
+    assert scaled, "no D-I game moved on these layers, so the weight is untested"

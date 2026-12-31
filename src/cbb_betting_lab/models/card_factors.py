@@ -444,12 +444,24 @@ class DayContext:
     #: layer key -> on the card or not; `default_switches` unless an audit
     #: dated within `LAYER_AUDIT_MAX_AGE_DAYS` of the day said otherwise.
     switches: dict = field(default_factory=default_switches)
+    #: tier -> layer key -> the multiple of the layer's move the audit fitted
+    #: and checked walk-forward (decision 138); x1.00 wherever absent.
+    scales: dict = field(default_factory=dict)
     audit_as_of: str | None = None
     #: Why a layer is absent, in sentences a log can print.
     notes: list = field(default_factory=list)
 
     def is_on(self, key: str) -> bool:
         return bool(self.switches.get(key, default_switches().get(key, False)))
+
+    def scale_of(self, key: str, tier: str | None) -> float:
+        """The audit's multiple of `key`'s move in `tier`; 1.0 when it set none."""
+        value = (self.scales.get(str(tier)) or {}).get(key) if tier else None
+        try:
+            value = float(value)
+        except (TypeError, ValueError):
+            return 1.0
+        return value if np.isfinite(value) and value > 0 else 1.0
 
     def rest_bucket(self, team_id) -> str | None:
         days = self.rest_days.get(team_id)
@@ -1158,14 +1170,8 @@ def layer_audit_path(raw_dir: Path | str | None) -> Path:
     return base / CBB.data_dir_segment / LAYER_AUDIT_DIR / LAYER_AUDIT_FILE
 
 
-def load_layer_audit(raw_dir: Path | str | None, *, day: str) -> tuple[dict | None, str, str]:
-    """The audit's switches for `day`, its date, and why it was not read.
-
-    Refused when absent, unreadable, dated after the day, or older than
-    `LAYER_AUDIT_MAX_AGE_DAYS`; the card then prices on `default_switches`.
-    A key the audit does not name keeps its default, and a key it names that
-    this module does not know is ignored.
-    """
+def _read_layer_audit(raw_dir: Path | str | None, *, day: str) -> tuple[dict | None, str, str]:
+    """The audit payload for `day`, its date, and why it was not read."""
     if not READ_LAYER_AUDIT:
         return None, "", "the layer audit is re-pricing, so it reads no earlier verdict"
     path = layer_audit_path(raw_dir)
@@ -1190,11 +1196,53 @@ def load_layer_audit(raw_dir: Path | str | None, *, day: str) -> tuple[dict | No
             f"the layer audit on disk is dated {as_of}, more than "
             f"{LAYER_AUDIT_MAX_AGE_DAYS} days before {day}"
         )
+    return payload or {}, as_of, ""
+
+
+def load_layer_audit(raw_dir: Path | str | None, *, day: str) -> tuple[dict | None, str, str]:
+    """The audit's switches for `day`, its date, and why it was not read.
+
+    Refused when absent, unreadable, dated after the day, or older than
+    `LAYER_AUDIT_MAX_AGE_DAYS`; the card then prices on `default_switches`.
+    A key the audit does not name keeps its default, and a key it names that
+    this module does not know is ignored.
+    """
+    payload, as_of, reason = _read_layer_audit(raw_dir, day=day)
+    if payload is None:
+        return None, as_of, reason
     switches = default_switches()
-    for key, value in ((payload or {}).get("switches") or {}).items():
+    for key, value in (payload.get("switches") or {}).items():
         if key in switches and isinstance(value, bool):
             switches[key] = value
     return switches, as_of, ""
+
+
+def load_layer_scales(raw_dir: Path | str | None, *, day: str) -> dict:
+    """The audit's per-tier layer multiples for `day` (decision 138).
+
+    Read under exactly the date rules of `load_layer_audit`, so a walk-forward
+    price of a past day never carries a later audit's weights. Only known
+    layers, and only multiples inside the audit's own clamp, are kept; anything
+    else prices at x1.00.
+    """
+    from cbb_betting_lab.models import layer_audit as LA
+
+    payload, _, _ = _read_layer_audit(raw_dir, day=day)
+    out: dict = {}
+    for tier, scales in ((payload or {}).get("scales") or {}).items():
+        if tier not in LA.SCALE_TIERS or not isinstance(scales, Mapping):
+            continue
+        kept = {}
+        for key, value in scales.items():
+            try:
+                value = float(value)
+            except (TypeError, ValueError):
+                continue
+            if key in SWITCHABLE and np.isfinite(value) and LA.SCALE_MIN <= value <= LA.SCALE_MAX:
+                kept[key] = value
+        if kept:
+            out[tier] = kept
+    return out
 
 
 def load_market_ratings(raw_dir, schedule, *, day: str):
@@ -1373,6 +1421,7 @@ def build_context(
     if switches is not None:
         context.switches = switches
         context.audit_as_of = as_of
+        context.scales = load_layer_scales(raw_dir, day=day)
     return context
 
 
@@ -1428,10 +1477,26 @@ def apply(
     # page's order never changes, and its move goes to the shadow, which is
     # what the next audit judges it on.
     shadow: dict = {}
+    # The audit's per-tier weights (decision 138) apply only to a game whose two
+    # sides are both placed in a D-I tier, the games they were fitted on.
+    from cbb_betting_lab.models import layer_audit as LA
+
+    home_tier = str(getattr(base, "home_tier", "") or "")
+    away_tier = str(getattr(base, "away_tier", "") or "")
+    scale_tier = (
+        min((home_tier, away_tier), key=LA.SCALE_TIERS.index)
+        if home_tier in LA.SCALE_TIERS and away_tier in LA.SCALE_TIERS
+        else None
+    )
+    applied_scales: dict = {}
 
     def take(key: str, move: tuple[float, float, float]) -> None:
         nonlocal home, away, possessions
         if context.is_on(key):
+            factor = context.scale_of(key, scale_tier)
+            if factor != 1.0:
+                move = (move[0] * factor, move[1] * factor, move[2] * factor)
+                applied_scales[key] = factor
             home += move[0]
             away += move[1]
             possessions += move[2]
@@ -1728,6 +1793,7 @@ def apply(
         take("spread_bias", move)
 
     detail["switches"] = {key: context.is_on(key) for key in SWITCHABLE}
+    detail["scales"] = applied_scales
     detail["audit_as_of"] = context.audit_as_of
     detail["shadow"] = shadow
 

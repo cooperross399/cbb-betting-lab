@@ -8,9 +8,9 @@ Generated 2026-09-17T16:22:16Z.
 
 **145,739 graded bets** from 465,378 graded wagers offered, seasons 2021-2026, across 26,615 games and 791 slate days, at an edge threshold of 2% declared in advance.
 
-**Family correction: 251 cumulative hypotheses** in the experiment ledger, widening every 95% interval by x1.90. That is the ledger's cumulative count and never the day's — correcting today's findings across today's tests is a lie if more were tested last week.
+**Family correction: 254 cumulative hypotheses** in the experiment ledger, widening every 95% interval by x1.90. That is the ledger's cumulative count and never the day's — correcting today's findings across today's tests is a lie if more were tested last week.
 
-**The verdicts below are stated at the ledger's count as of this render, not the one this run was scored at.** The run itself was scored at 130 cumulative hypotheses (x1.8115), and `cbb_price_backtest.json` still records that — it is the measurement and it does not move. Every corrected interval and every verdict below is re-derived from that run's own point estimates and standard errors at 251 hypotheses (x1.8980), the ledger's cumulative count at render time. Nothing was re-measured to do it, and a wider correction can only ever retract a claim — never make one.
+**The verdicts below are stated at the ledger's count as of this render, not the one this run was scored at.** The run itself was scored at 130 cumulative hypotheses (x1.8115), and `cbb_price_backtest.json` still records that — it is the measurement and it does not move. Every corrected interval and every verdict below is re-derived from that run's own point estimates and standard errors at 254 hypotheses (x1.8995), the ledger's cumulative count at render time. Nothing was re-measured to do it, and a wider correction can only ever retract a claim — never make one.
 
 **Below 200 bets there is no number**, only the words *not enough evidence*. That floor was declared before any price was bought.
 
@@ -21,7 +21,7 @@ Generated 2026-09-17T16:22:16Z.
 | Tier | Market | Blind side | Bets | Clusters | ROI | 95% interval | Family-corrected | Could detect | Verdict |
 |:---|:---|:---|---:|---:|---:|:---|:---|---:|:---|
 | high_major | moneyline | always home | 6,213 | 6,213 games | -0.1% | -2.2% to +2.0% | -4.2% to +4.0% | ±4.1% | no demonstrated edge |
-| high_major | moneyline | always away | 6,213 | 695 days | -19.5% | -24.8% to -14.1% | -29.7% to -9.3% | ±10.2% | demonstrated deficit |
+| high_major | moneyline | always away | 6,213 | 695 days | -19.5% | -24.8% to -14.1% | -29.7% to -9.2% | ±10.2% | demonstrated deficit |
 | high_major | moneyline | always the favourite | 6,219 | 695 days | +0.2% | -1.3% to +1.8% | -2.6% to +3.1% | ±2.9% | no demonstrated edge |
 | high_major | moneyline | always the underdog | 6,207 | 695 days | -19.8% | -25.6% to -14.1% | -30.7% to -8.9% | ±10.9% | demonstrated deficit |
 | high_major | spread | always home | 15,267 | 6,299 games | -3.6% | -6.0% to -1.1% | -8.3% to +1.1% | ±4.7% | no demonstrated edge |
@@ -32,18 +32,18 @@ Generated 2026-09-17T16:22:16Z.
 | high_major | team_total | always under | 8,526 | 353 days | -7.3% | -10.5% to -4.1% | -13.3% to -1.2% | ±6.1% | demonstrated deficit |
 | high_major | team_total | always the favourite | 9,091 | 351 days | -4.8% | -6.2% to -3.4% | -7.5% to -2.1% | ±2.7% | demonstrated deficit |
 | high_major | team_total | always the underdog | 7,177 | 2,841 games | -6.1% | -7.9% to -4.2% | -9.6% to -2.5% | ±3.5% | demonstrated deficit |
-| high_major | total_points | always over | 23,252 | 797 days | -2.7% | -5.0% to -0.4% | -7.0% to +1.7% | ±4.3% | no demonstrated edge |
+| high_major | total_points | always over | 23,252 | 797 days | -2.7% | -5.0% to -0.4% | -7.0% to +1.7% | ±4.4% | no demonstrated edge |
 | high_major | total_points | always under | 23,252 | 797 days | -5.0% | -7.3% to -2.7% | -9.4% to -0.6% | ±4.4% | demonstrated deficit |
 | high_major | total_points | always the favourite | 32,227 | 7,773 games | -3.8% | -4.4% to -3.2% | -5.0% to -2.6% | ±1.2% | demonstrated deficit |
 | high_major | total_points | always the underdog | 14,277 | 7,270 games | -3.9% | -5.4% to -2.4% | -6.7% to -1.1% | ±2.8% | demonstrated deficit |
 | mid_major | moneyline | always home | 12,309 | 734 days | -1.2% | -3.1% to +0.6% | -4.7% to +2.3% | ±3.5% | no demonstrated edge |
-| mid_major | moneyline | always away | 12,309 | 734 days | -8.9% | -12.1% to -5.7% | -15.0% to -2.9% | ±6.1% | demonstrated deficit |
-| mid_major | moneyline | always the favourite | 12,334 | 734 days | -0.7% | -1.8% to +0.4% | -2.9% to +1.4% | ±2.1% | no demonstrated edge |
+| mid_major | moneyline | always away | 12,309 | 734 days | -8.9% | -12.1% to -5.7% | -15.0% to -2.8% | ±6.1% | demonstrated deficit |
+| mid_major | moneyline | always the favourite | 12,334 | 734 days | -0.7% | -1.8% to +0.4% | -2.9% to +1.4% | ±2.2% | no demonstrated edge |
 | mid_major | moneyline | always the underdog | 12,284 | 734 days | -9.4% | -13.0% to -5.9% | -16.2% to -2.7% | ±6.7% | demonstrated deficit |
 | mid_major | spread | always home | 30,048 | 734 days | -3.4% | -5.3% to -1.6% | -6.9% to +0.0% | ±3.5% | no demonstrated edge |
 | mid_major | spread | always away | 30,048 | 734 days | -3.3% | -5.2% to -1.5% | -6.8% to +0.1% | ±3.5% | no demonstrated edge |
 | mid_major | spread | always the favourite | 1,322 | 392 games | -6.9% | -11.2% to -2.6% | -15.1% to +1.3% | ±8.2% | no demonstrated edge |
-| mid_major | spread | always the underdog | 728 | 309 games | +1.0% | -7.1% to +9.0% | -14.3% to +16.3% | ±15.3% | no demonstrated edge |
+| mid_major | spread | always the underdog | 728 | 309 games | +1.0% | -7.1% to +9.0% | -14.4% to +16.3% | ±15.3% | no demonstrated edge |
 | mid_major | team_total | always over | 19,741 | 6,748 games | -2.9% | -4.8% to -1.0% | -6.5% to +0.6% | ±3.6% | no demonstrated edge |
 | mid_major | team_total | always under | 19,741 | 6,748 games | -8.1% | -10.0% to -6.2% | -11.7% to -4.5% | ±3.6% | demonstrated deficit |
 | mid_major | team_total | always the favourite | 20,855 | 380 days | -3.9% | -4.8% to -2.9% | -5.6% to -2.1% | ±1.8% | demonstrated deficit |

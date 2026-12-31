@@ -2324,6 +2324,40 @@ HYPOTHESES: tuple[E.Hypothesis, ...] = (
         predicted_direction="higher",
         stage="discovery",
     ),
+    # ---------------------------------------------------------------------
+    E.Hypothesis(
+        search="layer_scales_2026_12_31",
+        name=(
+            "high-major: the decision-138 per-tier layer weights (models/layer_audit.tune, each on-card layer's move scaled by a ridge fit on the 28-day audit window's D-I finals, shrunk toward x1.00, clamped 0.25-2.0, applied only when a walk-forward check cut the squared error) raise the return of the card's team selections against the card-time price (forward ledger only)"
+        ),
+        tested_on="2026-12-31",
+        seasons=FORWARD,
+        outcome="pending",
+        predicted_direction="higher",
+        stage="discovery",
+    ),
+    E.Hypothesis(
+        search="layer_scales_2026_12_31",
+        name=(
+            "mid-major: the decision-138 per-tier layer weights (models/layer_audit.tune, each on-card layer's move scaled by a ridge fit on the 28-day audit window's D-I finals, shrunk toward x1.00, clamped 0.25-2.0, applied only when a walk-forward check cut the squared error) raise the return of the card's team selections against the card-time price (forward ledger only)"
+        ),
+        tested_on="2026-12-31",
+        seasons=FORWARD,
+        outcome="pending",
+        predicted_direction="higher",
+        stage="discovery",
+    ),
+    E.Hypothesis(
+        search="layer_scales_2026_12_31",
+        name=(
+            "low-major: the decision-138 per-tier layer weights (models/layer_audit.tune, each on-card layer's move scaled by a ridge fit on the 28-day audit window's D-I finals, shrunk toward x1.00, clamped 0.25-2.0, applied only when a walk-forward check cut the squared error) raise the return of the card's team selections against the card-time price (forward ledger only)"
+        ),
+        tested_on="2026-12-31",
+        seasons=FORWARD,
+        outcome="pending",
+        predicted_direction="higher",
+        stage="discovery",
+    ),
 )
 
 

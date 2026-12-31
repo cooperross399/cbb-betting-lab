@@ -4,11 +4,11 @@
 
 College basketball's large sample makes this **more** urgent, not less. A bigger n narrows every interval, including the intervals of the hypotheses that are wrong. Sample size buys power, never innocence.
 
-**251 distinct hypotheses tested.** Any new 95% interval must be widened by **x1.90** before it means what it says.
+**254 distinct hypotheses tested.** Any new 95% interval must be widened by **x1.90** before it means what it says.
 
 **Alpha budget: 6 new hypotheses a week**, declared 2026-09-01. Six new hypotheses a week, declared before the season opened and before a single price had been measured. Six is what a weekly refit-and-measure can genuinely pre-register with a falsifiable direction for each; the queue that feeds it is `data/manual/weekly_search_queue.json`, which the loop reads and never writes. When that queue is empty the loop spends nothing, which is the steady state — re-measuring a hypothesis already in this ledger on another week's data is the same look, not a new one, and `Hypothesis.key()` makes that structural rather than a promise.
 
-**210 discovery, 41 holdout.** Putting a discovery finding to the holdout is a second look and is counted as one.
+**213 discovery, 41 holdout.** Putting a discovery finding to the holdout is a second look and is counted as one.
 
 | Search | Hypotheses |
 |:---|---:|
@@ -59,6 +59,7 @@ College basketball's large sample makes this **more** urgent, not less. A bigger
 | projection_lean_2026_12_09 | 3 |
 | spread_bias_off_2026_12_09 | 3 |
 | tier_bars_2026_12_09 | 3 |
+| layer_scales_2026_12_31 | 3 |
 | november_prior | 2 |
 | reachability | 1 |
 | champion_challenger | 1 |
@@ -318,6 +319,9 @@ College basketball's large sample makes this **more** urgent, not less. A bigger
 | 249 | tier_bars_2026_12_09 | high-major: the decision-131 tier bars (models/card_bars.py rules mid_alt, a 7% bar on mid-major full-game alternate spreads that went 21-41 -12.8u over 62 picks, and high_floor, a 4% floor on high-major picks whose sub-4% claims lost 6.1u over 74) raise the return of the card's team selections against the card-time price (forward ledger only) | discovery | higher | — | 2027, 2028, 2029 | 2026-12-09 | pending |
 | 250 | tier_bars_2026_12_09 | mid-major: the decision-131 tier bars (models/card_bars.py rules mid_alt, a 7% bar on mid-major full-game alternate spreads that went 21-41 -12.8u over 62 picks, and high_floor, a 4% floor on high-major picks whose sub-4% claims lost 6.1u over 74) raise the return of the card's team selections against the card-time price (forward ledger only) | discovery | higher | — | 2027, 2028, 2029 | 2026-12-09 | pending |
 | 251 | tier_bars_2026_12_09 | low-major: the decision-131 tier bars (models/card_bars.py rules mid_alt, a 7% bar on mid-major full-game alternate spreads that went 21-41 -12.8u over 62 picks, and high_floor, a 4% floor on high-major picks whose sub-4% claims lost 6.1u over 74) raise the return of the card's team selections against the card-time price (forward ledger only) | discovery | higher | — | 2027, 2028, 2029 | 2026-12-09 | pending |
+| 252 | layer_scales_2026_12_31 | high-major: the decision-138 per-tier layer weights (models/layer_audit.tune, each on-card layer's move scaled by a ridge fit on the 28-day audit window's D-I finals, shrunk toward x1.00, clamped 0.25-2.0, applied only when a walk-forward check cut the squared error) raise the return of the card's team selections against the card-time price (forward ledger only) | discovery | higher | — | 2027, 2028, 2029 | 2026-12-31 | pending |
+| 253 | layer_scales_2026_12_31 | mid-major: the decision-138 per-tier layer weights (models/layer_audit.tune, each on-card layer's move scaled by a ridge fit on the 28-day audit window's D-I finals, shrunk toward x1.00, clamped 0.25-2.0, applied only when a walk-forward check cut the squared error) raise the return of the card's team selections against the card-time price (forward ledger only) | discovery | higher | — | 2027, 2028, 2029 | 2026-12-31 | pending |
+| 254 | layer_scales_2026_12_31 | low-major: the decision-138 per-tier layer weights (models/layer_audit.tune, each on-card layer's move scaled by a ridge fit on the 28-day audit window's D-I finals, shrunk toward x1.00, clamped 0.25-2.0, applied only when a walk-forward check cut the squared error) raise the return of the card's team selections against the card-time price (forward ledger only) | discovery | higher | — | 2027, 2028, 2029 | 2026-12-31 | pending |
 
 ## 7 quantities declared descriptive-only
 
