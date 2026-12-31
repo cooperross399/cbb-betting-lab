@@ -1,6 +1,6 @@
 # CBB closing-line alarm
 
-As of 2026-12-31. Whether the model's leans (frozen full-game team rows with an edge of at least 2%) beat the closing line, per tier and main market, from the settled forward ledger and the line-movement captures (879 capture(s) read). Intervals are clustered by game and corrected across 251 cumulative hypotheses (x1.8980). Closing-line value is not a return, and a lean that beat the close can still lose.
+As of 2026-12-31. Whether the model's leans (frozen full-game team rows with an edge of at least 2%) beat the closing line, per tier and main market, from the settled forward ledger and the line-movement captures (884 capture(s) read). Intervals are clustered by game and corrected across 254 cumulative hypotheses (x1.8995). Closing-line value is not a return, and a lean that beat the close can still lose.
 
 **Alarm: high_major / alternate_spread, high_major / alternate_total_points, high_major / team_total, mid_major / alternate_spread, mid_major / alternate_total_points, mid_major / team_total, low_major / alternate_spread, low_major / alternate_total_points, low_major / team_total.** The corrected interval of closing-line value lies entirely below zero over enough leans and games. Each is a candidate for withdrawal from the allowlist; this report withdraws nothing, and the closing-line gate takes the cell off the card while the alarm holds.
 
@@ -19,7 +19,7 @@ As of 2026-12-31. Whether the model's leans (frozen full-game team rows with an 
 | mid-major | alternate_total_points | 17,974 | 766 | -2.7% | -3.2% to -2.1% | 20% | 0 / 0 / 17,974 |
 | mid-major | team_total | 3,065 | 838 | -3.4% | -3.9% to -2.8% | 17% | 0 / 0 / 3,065 |
 | low-major | moneyline | 368 | 368 | -0.0% | -0.7% to +0.6% | 47% | 146 / 107 / 115 |
-| low-major | spread | 801 | 384 | +0.25 | -0.01 to +0.50 | 44% | 344 / 211 / 246 |
+| low-major | spread | 801 | 384 | +0.25 | -0.01 to +0.51 | 44% | 344 / 211 / 246 |
 | low-major | total_points | 919 | 387 | -0.11 | -0.56 to +0.35 | 41% | 414 / 245 / 260 |
 | low-major | alternate_spread | 7,607 | 403 | -1.5% | -2.3% to -0.8% | 33% | 0 / 0 / 7,607 |
 | low-major | alternate_total_points | 9,192 | 393 | -2.7% | -3.5% to -1.8% | 21% | 0 / 0 / 9,192 |
