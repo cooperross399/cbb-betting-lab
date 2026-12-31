@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "by_day": {
     "2026-11-21": {
       "high_major": -1.937,
@@ -200,13 +200,18 @@
       "high_major": -3.662,
       "low_major": -0.609,
       "mid_major": -0.667
+    },
+    "2026-12-31": {
+      "high_major": -3.66,
+      "low_major": -0.499,
+      "mid_major": -0.804
     }
   },
   "clamp": 4.0,
   "games": {
-    "high_major": 168,
-    "low_major": 81,
-    "mid_major": 155
+    "high_major": 149,
+    "low_major": 75,
+    "mid_major": 136
   },
   "min_games": 20,
   "sigma": 11.0,
