@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-31T19:22+00:00",
-  "captures": 860,
+  "as_of": "2026-12-31T20:19+00:00",
+  "captures": 861,
   "cells": [
     {
       "beat_close": 0.6153846153846154,
@@ -50,24 +50,8 @@
     }
   ],
   "correction_factor": 1.8995372120975975,
-  "current": [
-    {
-      "american": 190,
-      "away_team": "Northern Arizona Lumberjacks",
-      "book": "betparx",
-      "books": 20,
-      "commence": "2026-12-31T21:00:00+00:00",
-      "edge": 0.0225,
-      "event_id": "a55332ac3c7c814b83238fffb88c24d1",
-      "fair_american": 184,
-      "game": "Northern Arizona Lumberjacks at Weber State Wildcats",
-      "home_team": "Weber State Wildcats",
-      "line": null,
-      "market": "moneyline",
-      "selection": "home"
-    }
-  ],
-  "latest_capture": "2026-12-31T19:13:41+00:00",
+  "current": [],
+  "latest_capture": "2026-12-31T20:13:34+00:00",
   "looks": 254,
   "min_books": 3,
   "shop_edge": 0.02
