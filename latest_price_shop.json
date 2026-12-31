@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2026-12-31T14:22+00:00",
-  "captures": 856,
+  "as_of": "2026-12-31T16:19+00:00",
+  "captures": 857,
   "cells": [
     {
       "beat_close": 0.6153846153846154,
@@ -50,24 +50,8 @@
     }
   ],
   "correction_factor": 1.8980067319667684,
-  "current": [
-    {
-      "american": -245,
-      "away_team": "North Carolina A&T Aggies",
-      "book": "fanduel",
-      "books": 18,
-      "commence": "2026-12-31T19:00:00+00:00",
-      "edge": 0.0251,
-      "event_id": "97730fb83023e1b378cbd0b44b0a85a4",
-      "fair_american": -268,
-      "game": "North Carolina A&T Aggies at Elon Phoenix",
-      "home_team": "Elon Phoenix",
-      "line": null,
-      "market": "moneyline",
-      "selection": "home"
-    }
-  ],
-  "latest_capture": "2026-12-31T14:13:40+00:00",
+  "current": [],
+  "latest_capture": "2026-12-31T16:13:44+00:00",
   "looks": 251,
   "min_books": 3,
   "shop_edge": 0.02
