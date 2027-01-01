@@ -1,24 +1,8 @@
 {
   "alert_edge": 0.03,
-  "alerts": [
-    {
-      "american": 260,
-      "away_team": "Gardner-Webb Bulldogs",
-      "book": "hardrockbet",
-      "books": 15,
-      "commence": "2027-01-01T19:00:00+00:00",
-      "edge": 0.0898,
-      "event_id": "7368957faaec1b4bf8524ebfb168a02f",
-      "fair_american": 230,
-      "game": "Gardner-Webb Bulldogs at Winthrop Eagles",
-      "home_team": "Winthrop Eagles",
-      "line": null,
-      "market": "moneyline",
-      "selection": "away"
-    }
-  ],
-  "as_of": "2027-01-01T16:23+00:00",
-  "captures": 870,
+  "alerts": [],
+  "as_of": "2027-01-01T17:22+00:00",
+  "captures": 871,
   "cells": [
     {
       "beat_close": 0.6186440677966102,
@@ -68,22 +52,22 @@
   "correction_factor": 1.8995372120975975,
   "current": [
     {
-      "american": 260,
-      "away_team": "Gardner-Webb Bulldogs",
-      "book": "hardrockbet",
+      "american": 105,
+      "away_team": "UNC Asheville Bulldogs",
+      "book": "circasports",
       "books": 15,
       "commence": "2027-01-01T19:00:00+00:00",
-      "edge": 0.0898,
-      "event_id": "7368957faaec1b4bf8524ebfb168a02f",
-      "fair_american": 230,
-      "game": "Gardner-Webb Bulldogs at Winthrop Eagles",
-      "home_team": "Winthrop Eagles",
+      "edge": 0.025,
+      "event_id": "306adbec2cbf01e7840bccf442acfb2d",
+      "fair_american": -100,
+      "game": "UNC Asheville Bulldogs at South Carolina Upstate Spartans",
+      "home_team": "South Carolina Upstate Spartans",
       "line": null,
       "market": "moneyline",
-      "selection": "away"
+      "selection": "home"
     }
   ],
-  "latest_capture": "2027-01-01T16:13:57+00:00",
+  "latest_capture": "2027-01-01T17:13:37+00:00",
   "looks": 254,
   "min_books": 3,
   "shop_edge": 0.02
