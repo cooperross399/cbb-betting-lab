@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2027-01-01T00:20+00:00",
-  "captures": 865,
+  "as_of": "2027-01-01T01:24+00:00",
+  "captures": 866,
   "cells": [
     {
       "beat_close": 0.6153846153846154,
@@ -51,7 +51,7 @@
   ],
   "correction_factor": 1.8995372120975975,
   "current": [],
-  "latest_capture": "2027-01-01T00:13:39+00:00",
+  "latest_capture": "2027-01-01T01:13:38+00:00",
   "looks": 254,
   "min_books": 3,
   "shop_edge": 0.02
