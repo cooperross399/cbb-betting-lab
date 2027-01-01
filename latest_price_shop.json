@@ -1,8 +1,24 @@
 {
   "alert_edge": 0.03,
-  "alerts": [],
-  "as_of": "2027-01-01T17:22+00:00",
-  "captures": 871,
+  "alerts": [
+    {
+      "american": 175,
+      "away_team": "Saint Peter's Peacocks",
+      "book": "ballybet",
+      "books": 20,
+      "commence": "2027-01-01T19:00:00+00:00",
+      "edge": 0.0544,
+      "event_id": "f46cf046471187472bcfddb6cfd70b0b",
+      "fair_american": 161,
+      "game": "Saint Peter's Peacocks at Quinnipiac Bobcats",
+      "home_team": "Quinnipiac Bobcats",
+      "line": null,
+      "market": "moneyline",
+      "selection": "away"
+    }
+  ],
+  "as_of": "2027-01-01T18:22+00:00",
+  "captures": 872,
   "cells": [
     {
       "beat_close": 0.6186440677966102,
@@ -52,9 +68,24 @@
   "correction_factor": 1.8995372120975975,
   "current": [
     {
+      "american": 175,
+      "away_team": "Saint Peter's Peacocks",
+      "book": "ballybet",
+      "books": 20,
+      "commence": "2027-01-01T19:00:00+00:00",
+      "edge": 0.0544,
+      "event_id": "f46cf046471187472bcfddb6cfd70b0b",
+      "fair_american": 161,
+      "game": "Saint Peter's Peacocks at Quinnipiac Bobcats",
+      "home_team": "Quinnipiac Bobcats",
+      "line": null,
+      "market": "moneyline",
+      "selection": "away"
+    },
+    {
       "american": 105,
       "away_team": "UNC Asheville Bulldogs",
-      "book": "circasports",
+      "book": "betmgm",
       "books": 15,
       "commence": "2027-01-01T19:00:00+00:00",
       "edge": 0.025,
@@ -65,9 +96,24 @@
       "line": null,
       "market": "moneyline",
       "selection": "home"
+    },
+    {
+      "american": 230,
+      "away_team": "Niagara Purple Eagles",
+      "book": "betrivers",
+      "books": 20,
+      "commence": "2027-01-01T19:00:00+00:00",
+      "edge": 0.0233,
+      "event_id": "8ac5a8398bd1a495f71ebd50357ecf93",
+      "fair_american": 222,
+      "game": "Niagara Purple Eagles at Sacred Heart Pioneers",
+      "home_team": "Sacred Heart Pioneers",
+      "line": null,
+      "market": "moneyline",
+      "selection": "away"
     }
   ],
-  "latest_capture": "2027-01-01T17:13:37+00:00",
+  "latest_capture": "2027-01-01T18:13:40+00:00",
   "looks": 254,
   "min_books": 3,
   "shop_edge": 0.02
