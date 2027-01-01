@@ -1,20 +1,20 @@
 # CBB price shop
 
-As of 2027-01-01T03:21+00:00. Every main-market side where one book's price beats the market's fair price (the median of 3+ books' own no-vig quotes) by at least 2%. No model is read: this is a slow book, not an opinion about the game. Advice only; the card does not read it.
+As of 2027-01-01T14:20+00:00. Every main-market side where one book's price beats the market's fair price (the median of 3+ books' own no-vig quotes) by at least 2%. No model is read: this is a slow book, not an opinion about the game. Advice only; the card does not read it.
 
 ## Right now
 
-Nothing clears the bar in the capture of 2027-01-01T03:13:44+00:00.
+Nothing clears the bar in the capture of 2027-01-01T14:13:34+00:00.
 
 ## Did the shops beat the close?
 
-Each side's first shop, graded against the fair price of the same side at the same line at the last capture before tip (868 capture(s) read). Per tier, clustered by game, corrected across 254 cumulative hypotheses (x1.8995); a tier needs 30 graded sides for an interval. Closing-line value is not a return.
+Each side's first shop, graded against the fair price of the same side at the same line at the last capture before tip (869 capture(s) read). Per tier, clustered by game, corrected across 254 cumulative hypotheses (x1.8995); a tier needs 30 graded sides for an interval. Closing-line value is not a return.
 
 | Tier | Shops | Graded | Games | Mean CLV | Corrected | Beat the close | Line gone at close |
 |:---|---:|---:|---:|---:|:---|---:|---:|
-| high-major | 172 | 117 | 100 | +0.6% | -1.6% to +2.8% (no demonstrated edge) | 62% | 55 |
-| mid-major | 255 | 180 | 155 | +1.3% | -0.2% to +2.7% (no demonstrated edge) | 62% | 75 |
-| low-major | 144 | 105 | 92 | +1.3% | -0.8% to +3.4% (no demonstrated edge) | 67% | 39 |
-| unplaced | 13 | 10 | 9 | -0.9% | — | 60% | 3 |
+| high-major | 173 | 118 | 101 | +0.6% | -1.6% to +2.8% (no demonstrated edge) | 62% | 55 |
+| mid-major | 258 | 182 | 157 | +1.2% | -0.2% to +2.7% (no demonstrated edge) | 61% | 76 |
+| low-major | 146 | 107 | 94 | +1.1% | -1.0% to +3.3% (no demonstrated edge) | 66% | 39 |
+| unplaced | 7 | 5 | 4 | +1.0% | — | 80% | 2 |
 
 Line gone at close: the side's line was no longer quoted by enough books at the last capture, so it is ungraded rather than guessed. Unplaced games are ones the forward ledger never froze.
