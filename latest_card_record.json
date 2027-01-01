@@ -1,17 +1,17 @@
 {
- "as_of": "2026-12-31",
- "picks": 633,
+ "as_of": "2027-01-01",
+ "picks": 634,
  "comments_read": 1,
  "outcomes": {
-  "lost": 382,
-  "pending": 4,
+  "lost": 383,
+  "pending": 1,
   "unsettleable": 1,
-  "won": 246
+  "won": 249
  },
  "clv": {
-  "picks": 379,
-  "mean": 0.001,
-  "beatClosePct": 52.8
+  "picks": 382,
+  "mean": 0.0008,
+  "beatClosePct": 52.4
  },
  "rows": [
   {
@@ -13869,10 +13869,10 @@
    "model": 0.42443054543180336,
    "edge": 0.020721859754379457,
    "tier": "mid_major",
-   "outcome": "pending",
-   "result": null,
-   "closeProbability": 0.425,
-   "clv": -0.0195
+   "outcome": "won",
+   "result": "win",
+   "closeProbability": 0.4255,
+   "clv": -0.0189
   },
   {
    "date": "2026-12-31",
@@ -13891,8 +13891,8 @@
    "model": 0.583591193107972,
    "edge": 0.024632646013056148,
    "tier": "low_major",
-   "outcome": "pending",
-   "result": null,
+   "outcome": "won",
+   "result": "win",
    "closeProbability": null,
    "clv": null
   },
@@ -13913,8 +13913,8 @@
    "model": 0.8873114619267811,
    "edge": 0.02074916369270663,
    "tier": "mid_major",
-   "outcome": "pending",
-   "result": null,
+   "outcome": "lost",
+   "result": "loss",
    "closeProbability": 0.7693,
    "clv": -0.0245
   },
@@ -13935,10 +13935,32 @@
    "model": 0.7654431628960844,
    "edge": 0.021309175851191187,
    "tier": "low_major",
-   "outcome": "pending",
-   "result": null,
+   "outcome": "won",
+   "result": "win",
    "closeProbability": 0.6581,
    "clv": -0.037
+  },
+  {
+   "date": "2027-01-01",
+   "slot": "morning",
+   "eventId": "02b88c739a71904e3d56b4d8a114e37d",
+   "home": "Longwood Lancers",
+   "away": "Charleston Southern Buccaneers",
+   "market": "spread",
+   "segment": "game",
+   "category": "ATS",
+   "selection": "home",
+   "line": -2.5,
+   "price": -106.0,
+   "betDownTo": -111.0,
+   "book": "lowvig",
+   "model": 0.6274094756906117,
+   "edge": 0.04380532603717491,
+   "tier": "low_major",
+   "outcome": "pending",
+   "result": null,
+   "closeProbability": 0.6075,
+   "clv": 0.0929
   }
  ],
  "notes": [

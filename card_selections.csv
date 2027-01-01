@@ -632,3 +632,4 @@ slate_date,card_slot,event_id,commence_time,home_team,away_team,market,segment,p
 2026-12-31,morning,585deb2b0a8024a5720abcaec350c64c,2026-12-31T18:00:00Z,Appalachian St Mountaineers,Troy Trojans,moneyline,game,,home,,-385.0,-386.0,fanduel,0.8873114619267811,0.02074916369270663,mid_major,state
 2026-12-31,morning,3de253ddbb2553556bde3adc7a86c49f,2026-12-31T23:00:00Z,Florida Atlantic Owls,Charlotte 49ers,moneyline,game,,home,,125.0,125.0,hardrockbet,0.42443054543180336,0.020721859754379457,mid_major,state
 2026-12-31,morning,65842e86ae38e18c9b410e662081fa5b,2027-01-01T01:30:00Z,Southern Indiana Screaming Eagles,Tennessee St Tigers,team_total_h1,h1,,home_under,33.5,-120.0,-121.0,espnbet,0.583591193107972,0.024632646013056148,low_major,state
+2027-01-01,morning,02b88c739a71904e3d56b4d8a114e37d,2027-01-01T22:00:00Z,Longwood Lancers,Charleston Southern Buccaneers,spread,game,,home,-2.5,-106.0,-111.0,lowvig,0.6274094756906117,0.04380532603717491,low_major,state

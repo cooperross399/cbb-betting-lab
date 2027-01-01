@@ -1,71 +1,70 @@
-# What the model learned from 2026-12-30
+# What the model learned from 2026-12-31
 
-**51 finished game(s) graded**, each priced walk-forward through the card's own seam and layers, fitted only on games before 2026-12-30. Error is final minus projection, home side, in points.
+**47 finished game(s) graded**, each priced walk-forward through the card's own seam and layers, fitted only on games before 2026-12-31. Error is final minus projection, home side, in points.
 
 ## How last night's projections did
 
 | Tier | Games | Margin miss (avg) | Margin bias | Total miss (avg) | Total bias | Winner called |
 |:---|---:|---:|---:|---:|---:|---:|
-| high-major | 9 | 7.8 | +6.2 | 13.5 | -1.4 | 55.6% |
-| mid-major | 15 | 8.6 | +1.9 | 14.0 | +3.3 | 73.3% |
-| low-major | 27 | 10.9 | -5.2 | 12.1 | +5.0 | 77.8% |
+| high-major | 2 | 7.0 | +1.4 | 22.0 | +5.1 | 100.0% |
+| mid-major | 22 | 11.2 | -3.6 | 14.0 | +5.5 | 63.6% |
+| low-major | 23 | 8.5 | -4.4 | 15.1 | -3.3 | 78.3% |
 
 Per tier, never pooled. These are forecast-accuracy figures on free data: they say how close the projections were, not whether any bet had an edge. Bets are graded on the Record tab and in the forward ledger.
 
 **Biggest misses:**
-- Thomas at Florida A&M: projected +27.6 (home), finished -10; total 151.1 projected, 158 scored.
-- Minnesota Morris at North Dakota: projected +35.3 (home), finished +61; total 162.0 projected, 197 scored.
-- Talladega at Alabama State: projected +26.6 (home), finished +2; total 148.4 projected, 142 scored.
-- St. John's at Providence: projected -3.0 (home), finished +21; total 147.7 projected, 137 scored.
-- Wright State at Cleveland State: projected -10.2 (home), finished -34; total 148.0 projected, 166 scored.
+- Missouri State at Sam Houston: projected +16.7 (home), finished -6; total 142.1 projected, 146 scored.
+- Southeast Missouri State at Eastern Illinois: projected -2.7 (home), finished -24; total 145.1 projected, 152 scored.
+- Sarah Lawrence at Columbia: projected +38.9 (home), finished +60; total 155.1 projected, 164 scored.
+- Cornell at Gonzaga: projected +25.5 (home), finished +46; total 159.7 projected, 178 scored.
+- Louisiana Tech at Coastal Carolina: projected +2.1 (home), finished -18; total 133.7 projected, 154 scored.
 
 ## What the ratings took from it
 
-Refitted on 2,221 game(s) this season, through 2026-12-30 (was 2,180, through 2026-12-29). 197 team(s) moved by 0.05 points per 100 or more.
+Refitted on 2,259 game(s) this season, through 2026-12-31 (was 2,221, through 2026-12-30). 235 team(s) moved by 0.05 points per 100 or more.
 
-Median share of each rating still carried by the preseason prior: offence 12% → 12%, defence 28% → 27%, tempo 13% → 13%. This falls as the season's results take over.
+Median share of each rating still carried by the preseason prior: offence 12% → 12%, defence 27% → 27%, tempo 13% → 13%. This falls as the season's results take over.
 
 **Biggest risers** (net rating, points per 100 on a neutral floor):
 
 | Team | Tier | Before | After | Change |
 |:---|:---|---:|---:|---:|
-| Providence | high-major | +14.43 | +16.20 | +1.77 |
-| Davidson | mid-major | +12.64 | +14.26 | +1.61 |
-| Army | low-major | -16.81 | -15.22 | +1.60 |
-| St. Bonaventure | mid-major | +3.89 | +5.32 | +1.43 |
-| Wright State | low-major | +9.31 | +10.70 | +1.40 |
-| Colgate | low-major | -0.48 | +0.77 | +1.26 |
-| Oakland | low-major | -9.17 | -8.02 | +1.15 |
-| Fordham | mid-major | +4.27 | +5.40 | +1.13 |
-| Saint Joseph's | mid-major | +6.33 | +7.25 | +0.92 |
-| Akron | mid-major | +8.25 | +9.16 | +0.91 |
+| Missouri State | mid-major | -8.88 | -7.03 | +1.84 |
+| Troy | mid-major | -6.84 | -5.04 | +1.80 |
+| Southeast Missouri State | low-major | -10.41 | -8.81 | +1.59 |
+| Jacksonville | low-major | -10.81 | -9.29 | +1.52 |
+| Gonzaga | mid-major | +29.67 | +31.18 | +1.51 |
+| Louisiana Tech | mid-major | -2.16 | -0.67 | +1.50 |
+| North Carolina A&T | mid-major | -11.15 | -9.67 | +1.48 |
+| North Alabama | low-major | -12.81 | -11.42 | +1.39 |
+| Florida International | mid-major | +0.08 | +1.46 | +1.38 |
+| Cal State Northridge | low-major | -0.30 | +0.88 | +1.18 |
 
 **Biggest fallers** (net rating, points per 100 on a neutral floor):
 
 | Team | Tier | Before | After | Change |
 |:---|:---|---:|---:|---:|
-| Duquesne | mid-major | -0.03 | -1.78 | -1.75 |
-| Holy Cross | low-major | -18.75 | -20.48 | -1.73 |
-| St. John's | high-major | +27.80 | +26.11 | -1.69 |
-| Cleveland State | low-major | -17.01 | -18.64 | -1.63 |
-| VCU | mid-major | +16.74 | +15.16 | -1.57 |
-| Bucknell | low-major | -13.18 | -14.58 | -1.40 |
-| Green Bay | low-major | -2.68 | -4.04 | -1.36 |
-| Saint Louis | mid-major | +19.20 | +18.08 | -1.12 |
-| Purdue Fort Wayne | low-major | -13.36 | -14.36 | -1.00 |
-| Oregon | high-major | +15.95 | +14.96 | -0.99 |
+| Sam Houston | mid-major | +7.79 | +6.17 | -1.62 |
+| Eastern Illinois | low-major | -20.50 | -22.08 | -1.58 |
+| UT Arlington | low-major | -4.90 | -6.39 | -1.49 |
+| App State | mid-major | +3.38 | +1.93 | -1.46 |
+| Bellarmine | low-major | -7.32 | -8.75 | -1.43 |
+| Elon | mid-major | -3.35 | -4.76 | -1.41 |
+| Cornell | mid-major | -1.41 | -2.70 | -1.29 |
+| Austin Peay | low-major | -4.34 | -5.58 | -1.24 |
+| Sacramento State | low-major | -4.53 | -5.73 | -1.20 |
+| Coastal Carolina | mid-major | -5.04 | -6.21 | -1.17 |
 
 ## The other two learners
 
-- Trust in the model against the price, per tier (0 is the market, 1 is the model as it stands): high-major 0.039 (seed 0.046, 272,858 settled forward row(s), 127,598 closing-line row(s)); low-major 0.092 (seed 0.011, 140,770 settled forward row(s), 65,302 closing-line row(s)); mid-major 0.028 (seed 0.032, 296,140 settled forward row(s), 137,626 closing-line row(s)). Every wager's probability is pulled to market + trust x (model - market) before the edge bar; a wager with no two-sided price carries no trusted opinion.
-- Layer audit (2026-12-31): on the card: Home court, Last five games, Rest, Who is missing, Second opinion, Travel and time zones, Ratings from the betting lines, KenPom's projection, Margin stretch, Spread bias against the market.
+- Trust in the model against the price, per tier (0 is the market, 1 is the model as it stands): high-major 0.037 (seed 0.046, 273,680 settled forward row(s), 128,366 closing-line row(s)); low-major 0.087 (seed 0.011, 147,036 settled forward row(s), 68,906 closing-line row(s)); mid-major 0.017 (seed 0.032, 303,178 settled forward row(s), 141,326 closing-line row(s)). Every wager's probability is pulled to market + trust x (model - market) before the edge bar; a wager with no two-sided price carries no trusted opinion.
+- Layer audit (2027-01-01): on the card: Home court, Last five games, Rest, Who is missing, Second opinion, Travel and time zones, Ratings from the betting lines, KenPom's projection, Margin stretch, Spread bias against the market.
 - Switched from the declared card: Travel and time zones, Margin stretch, Spread bias against the market.
 
 ## The season so far
 
 | Night | Games | Margin miss | Total miss | Winner called | Prior share |
 |:---|---:|---:|---:|---:|---:|
-| 2026-12-14 | 16 | 9.24 | 13.96 | 81.2% | 16% |
 | 2026-12-15 | 45 | 8.83 | 12.51 | 91.1% | 16% |
 | 2026-12-16 | 53 | 10.40 | 16.04 | 88.7% | 15% |
 | 2026-12-17 | 18 | 15.63 | 12.18 | 83.3% | 15% |
@@ -79,3 +78,4 @@ Median share of each rating still carried by the preseason prior: offence 12% �
 | 2026-12-28 | 35 | 12.09 | 11.25 | 100.0% | 14% |
 | 2026-12-29 | 77 | 12.13 | 14.72 | 87.0% | 13% |
 | 2026-12-30 | 51 | 9.66 | 12.88 | 72.5% | 13% |
+| 2026-12-31 | 47 | 9.70 | 14.89 | 72.3% | 13% |
