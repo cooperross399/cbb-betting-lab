@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2027-01-01T21:22+00:00",
-  "captures": 875,
+  "as_of": "2027-01-01T22:26+00:00",
+  "captures": 876,
   "cells": [
     {
       "beat_close": 0.6186440677966102,
@@ -50,8 +50,54 @@
     }
   ],
   "correction_factor": 1.8995372120975975,
-  "current": [],
-  "latest_capture": "2027-01-01T21:13:33+00:00",
+  "current": [
+    {
+      "american": -143,
+      "away_team": "Arizona Wildcats",
+      "book": "betparx",
+      "books": 14,
+      "commence": "2027-01-02T17:00:00+00:00",
+      "edge": 0.0273,
+      "event_id": "e3fb371cf52adbb3dc076d5a23db40c0",
+      "fair_american": -153,
+      "game": "Arizona Wildcats at Iowa State Cyclones",
+      "home_team": "Iowa State Cyclones",
+      "line": null,
+      "market": "moneyline",
+      "selection": "home"
+    },
+    {
+      "american": 105,
+      "away_team": "Alabama Crimson Tide",
+      "book": "betmgm",
+      "books": 9,
+      "commence": "2027-01-02T23:00:00+00:00",
+      "edge": 0.025,
+      "event_id": "f5c7e1f73ed8fccc4d8db8bc92a8c0e3",
+      "fair_american": 100,
+      "game": "Alabama Crimson Tide at Mississippi St Bulldogs",
+      "home_team": "Mississippi St Bulldogs",
+      "line": -1.5,
+      "market": "spread",
+      "selection": "away"
+    },
+    {
+      "american": -104,
+      "away_team": "Alabama Crimson Tide",
+      "book": "fanduel",
+      "books": 12,
+      "commence": "2027-01-02T23:00:00+00:00",
+      "edge": 0.0229,
+      "event_id": "f5c7e1f73ed8fccc4d8db8bc92a8c0e3",
+      "fair_american": -109,
+      "game": "Alabama Crimson Tide at Mississippi St Bulldogs",
+      "home_team": "Mississippi St Bulldogs",
+      "line": null,
+      "market": "moneyline",
+      "selection": "away"
+    }
+  ],
+  "latest_capture": "2027-01-01T22:13:58+00:00",
   "looks": 254,
   "min_books": 3,
   "shop_edge": 0.02
