@@ -13959,8 +13959,8 @@
    "tier": "low_major",
    "outcome": "pending",
    "result": null,
-   "closeProbability": 0.6075,
-   "clv": 0.0929
+   "closeProbability": 0.5721,
+   "clv": 0.0576
   }
  ],
  "notes": [
