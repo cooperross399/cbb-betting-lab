@@ -1,8 +1,24 @@
 {
   "alert_edge": 0.03,
-  "alerts": [],
-  "as_of": "2027-01-01T14:20+00:00",
-  "captures": 869,
+  "alerts": [
+    {
+      "american": 260,
+      "away_team": "Gardner-Webb Bulldogs",
+      "book": "hardrockbet",
+      "books": 15,
+      "commence": "2027-01-01T19:00:00+00:00",
+      "edge": 0.0898,
+      "event_id": "7368957faaec1b4bf8524ebfb168a02f",
+      "fair_american": 230,
+      "game": "Gardner-Webb Bulldogs at Winthrop Eagles",
+      "home_team": "Winthrop Eagles",
+      "line": null,
+      "market": "moneyline",
+      "selection": "away"
+    }
+  ],
+  "as_of": "2027-01-01T16:23+00:00",
+  "captures": 870,
   "cells": [
     {
       "beat_close": 0.6186440677966102,
@@ -50,8 +66,24 @@
     }
   ],
   "correction_factor": 1.8995372120975975,
-  "current": [],
-  "latest_capture": "2027-01-01T14:13:34+00:00",
+  "current": [
+    {
+      "american": 260,
+      "away_team": "Gardner-Webb Bulldogs",
+      "book": "hardrockbet",
+      "books": 15,
+      "commence": "2027-01-01T19:00:00+00:00",
+      "edge": 0.0898,
+      "event_id": "7368957faaec1b4bf8524ebfb168a02f",
+      "fair_american": 230,
+      "game": "Gardner-Webb Bulldogs at Winthrop Eagles",
+      "home_team": "Winthrop Eagles",
+      "line": null,
+      "market": "moneyline",
+      "selection": "away"
+    }
+  ],
+  "latest_capture": "2027-01-01T16:13:57+00:00",
   "looks": 254,
   "min_books": 3,
   "shop_edge": 0.02
