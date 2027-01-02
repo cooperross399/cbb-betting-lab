@@ -1,8 +1,8 @@
 {
   "alert_edge": 0.03,
   "alerts": [],
-  "as_of": "2027-01-01T23:26+00:00",
-  "captures": 877,
+  "as_of": "2027-01-02T00:20+00:00",
+  "captures": 878,
   "cells": [
     {
       "beat_close": 0.6186440677966102,
@@ -52,37 +52,22 @@
   "correction_factor": 1.8995372120975975,
   "current": [
     {
-      "american": -102,
-      "away_team": "Eastern Michigan Eagles",
+      "american": -142,
+      "away_team": "Stony Brook Seawolves",
       "book": "fanduel",
-      "books": 4,
+      "books": 12,
       "commence": "2027-01-02T19:00:00+00:00",
-      "edge": 0.0224,
-      "event_id": "7b528599a75118f917f35b41fec53640",
-      "fair_american": -107,
-      "game": "Eastern Michigan Eagles at Miami (OH) RedHawks",
-      "home_team": "Miami (OH) RedHawks",
-      "line": 7.5,
-      "market": "spread",
+      "edge": 0.0251,
+      "event_id": "0e03968bc01703c40b1022fdc5727071",
+      "fair_american": -151,
+      "game": "Stony Brook Seawolves at Hofstra Pride",
+      "home_team": "Hofstra Pride",
+      "line": null,
+      "market": "moneyline",
       "selection": "away"
-    },
-    {
-      "american": 105,
-      "away_team": "SIU-Edwardsville Cougars",
-      "book": "rebet",
-      "books": 6,
-      "commence": "2027-01-02T21:30:00+00:00",
-      "edge": 0.0228,
-      "event_id": "2d81daa3af207f0c14bb9a0eb76a7bdc",
-      "fair_american": 100,
-      "game": "SIU-Edwardsville Cougars at Western Illinois Leathernecks",
-      "home_team": "Western Illinois Leathernecks",
-      "line": 133.5,
-      "market": "total_points",
-      "selection": "over"
     }
   ],
-  "latest_capture": "2027-01-01T23:13:40+00:00",
+  "latest_capture": "2027-01-02T00:13:39+00:00",
   "looks": 254,
   "min_books": 3,
   "shop_edge": 0.02
